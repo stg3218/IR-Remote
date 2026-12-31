@@ -1,0 +1,66 @@
+#
+name: 470
+type: parsed
+protocol: NEC
+address: 44 00 00 00
+command: 1B 00 00 00
+#
+name: 471
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 1B 00 00 00
+#
+name: 472
+type: parsed
+protocol: NEC
+address: 46 00 00 00
+command: 1B 00 00 00
+#
+name: 473
+type: parsed
+protocol: NEC
+address: 47 00 00 00
+command: 1B 00 00 00
+#
+name: 474
+type: parsed
+protocol: Kaseikyo
+address: 78 02 20 03
+command: C0 00 00 00
+#
+name: 480
+type: parsed
+protocol: SIRC15
+address: B9 00 00 00
+command: 19 00 00 00
+#
+name: 3010
+type: parsed
+protocol: NECext
+address: 85 73 00 00
+command: 80 7F 00 00
+#
+name: 3014
+type: parsed
+protocol: NECext
+address: 85 76 00 00
+command: 1B E4 00 00
+#
+name: 3312
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 01 00 00 00
+#
+name: 3313
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 02 00 00 00
+#
+name: 4220
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 12 ED 00 00

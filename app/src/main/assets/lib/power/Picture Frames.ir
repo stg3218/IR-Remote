@@ -1,0 +1,18 @@
+#
+name: 1163,1164,1165
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0D 00 00 00
+#
+name: 1162
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 45 00 00 00
+#
+name: 1166
+type: parsed
+protocol: NECext
+address: 01 88 00 00
+command: 70 8F 00 00

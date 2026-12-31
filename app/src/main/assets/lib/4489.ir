@@ -1,0 +1,8 @@
+Filetype: IR signals file
+Version: 1
+#
+name: TAPE POSITION
+type: parsed
+protocol: Kaseikyo
+address: 95 02 20 00
+command: B0 02 00 00

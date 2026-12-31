@@ -1,0 +1,122 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 12 00 00 00
+#
+name: Ch prev
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 1F 00 00 00
+#
+name: Ch next
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 1B 00 00 00
+#
+name: Vol dn
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 305 14465 8953 4568 518 579 579 579 518 609 487 609 518 640 487 609 487 1736 518 609 548 1675 579 1675 548 1675 457 1797 487 1736 518 1705 518 609 518 1705 548 640 457 1736 487 1736 518 1736 518 1705 518 609 487 640 518 609 487 1736 548 579 487 609 518 640 487 670 457 1705 518 1736 518 1705 548 40290 8953 2314 518
+#
+name: Vol up
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 1A 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 10 00 00 00
+#
+name: VGA
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 3C 00 00 00
+#
+name: HDMI1
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 38 00 00 00
+#
+name: HDMI2
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 39 00 00 00
+#
+name: AV Side
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 33 00 00 00
+#
+name: Channel 0
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 00 00 00 00
+#
+name: Channel 1
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 01 00 00 00
+#
+name: Channel 2
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 02 00 00 00
+#
+name: Channel 3
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 03 00 00 00
+#
+name: Channel 4
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 04 00 00 00
+#
+name: Channel 5
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 05 00 00 00
+#
+name: Channel 6
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 06 00 00 00
+#
+name: Channel 7
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 07 00 00 00
+#
+name: Channel 8
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 08 00 00 00
+#
+name: Channel 9
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 09 00 00 00

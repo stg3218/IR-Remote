@@ -1,0 +1,434 @@
+Filetype: IR signals file
+Version: 1
+#
+name: PAUSE TOGGLE
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 00 00 00 00
+#
+name: DIGIT 1
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 01 00 00 00
+#
+name: DIGIT 2
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 02 00 00 00
+#
+name: DIGIT 3
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 03 00 00 00
+#
+name: DIGIT 4
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 04 00 00 00
+#
+name: DIGIT 5
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 05 00 00 00
+#
+name: DIGIT 6
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 06 00 00 00
+#
+name: DIGIT 7
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 07 00 00 00
+#
+name: DIGIT 8
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 08 00 00 00
+#
+name: DIGIT 9
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 09 00 00 00
+#
+name: DIGIT 0
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 0A 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 12 00 00 00
+#
+name: SCAN FORWARD
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 13 00 00 00
+#
+name: STOP OR CANCEL
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 14 00 00 00
+#
+name: PLAY
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 15 00 00 00
+#
+name: DISPLAY
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 16 00 00 00
+#
+name: SCAN REVERSE
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 19 00 00 00
+#
+name: DVD TOP MENU
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 20 00 00 00
+#
+name: SELECT
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 21 00 00 00
+#
+name: DVD RESUME
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 22 00 00 00
+#
+name: PAGE UP OR PREVIOUS
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 23 00 00 00
+#
+name: PAGE DOWN OR NEXT
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 24 00 00 00
+#
+name: AUDIO
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 27 00 00 00
+#
+name: NEXT ANGLE
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 29 00 00 00
+#
+name: SUBTITLE
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 2F 00 00 00
+#
+name: ARROW RIGHT
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 4D 00 00 00
+#
+name: ARROW LEFT
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 51 00 00 00
+#
+name: MUSIC REPEAT ON
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 60 00 00 00
+#
+name: MUSIC REPEAT OFF
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 61 00 00 00
+#
+name: MUSIC REPEAT TOGGLE
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 62 00 00 00
+#
+name: GO MUSIC LIST
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 63 00 00 00
+#
+name: GO ALBUM COVERS
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 64 00 00 00
+#
+name: GO MUSIC COLLECTIONS
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 65 00 00 00
+#
+name: GO NOW PLAYING
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 66 00 00 00
+#
+name: ARROW UP
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 80 00 00 00
+#
+name: ARROW DOWN
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 81 00 00 00
+#
+name: DVD OR KALEIDESCAPE
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 84 00 00 00
+#
+name: REPLAY
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: A0 00 00 00
+#
+name: SHUFFLE COVER ART
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: A1 00 00 00
+#
+name: SHOW DETAILS
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: A2 00 00 00
+#
+name: PARENTAL SAFE LVL
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: A4 00 00 00
+#
+name: PARENTAL DEFAULT LVL
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: A5 00 00 00
+#
+name: SET FAV SCENE START
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: A6 00 00 00
+#
+name: SET FAV SCENE END
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: A7 00 00 00
+#
+name: GO MOVIE COVER ART
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: A8 00 00 00
+#
+name: GO MOVIE LIST
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: A9 00 00 00
+#
+name: GO MOVIE COLLECTIONS
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: AA 00 00 00
+#
+name: GO SYSTEM STATUS
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: AB 00 00 00
+#
+name: GO PARENTAL CONTROL
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: AC 00 00 00
+#
+name: INTERMISSION TOGGLE
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: AD 00 00 00
+#
+name: INTERMISSION ON
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: AE 00 00 00
+#
+name: INTERMISSION OFF
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: AF 00 00 00
+#
+name: GO SCREEN SAVER
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: B1 00 00 00
+#
+name: STOP SCREEN SAVER
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: B2 00 00 00
+#
+name: SHOW DEMO
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: B3 00 00 00
+#
+name: SHOW DEMO LOOP
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: B4 00 00 00
+#
+name: PAUSE ON
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: B5 00 00 00
+#
+name: PAUSE OFF
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: B6 00 00 00
+#
+name: DISPLAY OFF
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: B7 00 00 00
+#
+name: K MENU ON
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: B8 00 00 00
+#
+name: K MENU OFF
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: B9 00 00 00
+#
+name: PAGE UP
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: BA 00 00 00
+#
+name: PAGE DOWN
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: BB 00 00 00
+#
+name: DISPLAY TOGGLE
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: BC 00 00 00
+#
+name: MUSIC RANDOM ON
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: BD 00 00 00
+#
+name: MUSIC RANDOM OFF
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: BE 00 00 00
+#
+name: MUSIC RANDOM TOGGLE
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: BF 00 00 00
+#
+name: DVD MENU
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: CB 00 00 00
+#
+name: TITLE
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: DE 00 00 00
+#
+name: Power on
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: F3 00 00 00
+#
+name: POWER STANDBY
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: F4 00 00 00
+#
+name: K MENU TOGGLE
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: F5 00 00 00

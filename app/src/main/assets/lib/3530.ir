@@ -1,0 +1,212 @@
+Filetype: IR signals file
+Version: 1
+#
+name: # (P-SCAN)
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 0A F5 00 00
+#
+name: AC-3
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 50 AF 00 00
+#
+name: RF
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 55 AA 00 00
+#
+name: OPT
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 56 A9 00 00
+#
+name: COAX
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 57 A8 00 00
+#
+name: OSD
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 5C A3 00 00
+#
+name: CH SELECT
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 5D A2 00 00
+#
+name: SELECT ^
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 80 7F 00 00
+#
+name: SELECT V
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 81 7E 00 00
+#
+name: SELECT >
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 82 7D 00 00
+#
+name: SELECT <
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 83 7C 00 00
+#
+name: SELECT
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 84 7B 00 00
+#
+name: DELAY
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 8A 75 00 00
+#
+name: TEST TONE
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 8C 73 00 00
+#
+name: SPEAKER ^
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 8E 71 00 00
+#
+name: SPEAKER V
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 8F 70 00 00
+#
+name: HALL
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 90 6F 00 00
+#
+name: MATRIX
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 93 6C 00 00
+#
+name: MOVIE
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 95 6A 00 00
+#
+name: NIGHT
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 96 69 00 00
+#
+name: STEREO
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 9B 64 00 00
+#
+name: 3 ST
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 9D 62 00 00
+#
+name: P/L
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 9F 60 00 00
+#
+name: AM/FM PRESET DISC +
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: D0 2F 00 00
+#
+name: PRESET+
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: D0 2F 00 00
+#
+name: AM/FM PRESET DISC -
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: D1 2E 00 00
+#
+name: PRESET-
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: D1 2E 00 00
+#
+name: AM/FM SKIP >>
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: D2 2D 00 00
+#
+name: AM/FM SKIP <<
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: D3 2C 00 00
+#
+name: AM/FM PTY (REC/)
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: D4 2B 00 00
+#
+name: AM/FM AF (>)
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: D5 2A 00 00
+#
+name: CLEAR
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: D9 26 00 00
+#
+name: AM/FM RDS DISP (STOP
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: DD 22 00 00
+#
+name: INFO/RDS
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: DD 22 00 00
+#
+name: MULTI
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: DF 20 00 00

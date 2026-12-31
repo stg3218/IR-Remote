@@ -1,0 +1,344 @@
+Filetype: IR signals file
+Version: 1
+#
+name: BK011 POWER OFF
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 01 FE 00 00
+#
+name: BK011 POWER ON
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 02 FD 00 00
+#
+name: BK011 MUTE
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 03 FC 00 00
+#
+name: BK011 INPUT 1
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 05 FA 00 00
+#
+name: BK011 INPUT 3
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 06 F9 00 00
+#
+name: BK011 INPUT 8
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 07 F8 00 00
+#
+name: BK011 INPUT 2
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 09 F6 00 00
+#
+name: BK011 INPUT 7
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 0B F4 00 00
+#
+name: BK011 INPUT 4
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 0D F2 00 00
+#
+name: BK011 TUNER 1
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 0E F1 00 00
+#
+name: BK011 INPUT 5
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 0F F0 00 00
+#
+name: BK011 STATION-
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 17 E8 00 00
+#
+name: BK011 STATION+
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 18 E7 00 00
+#
+name: BK011 TUNE-
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 1B E4 00 00
+#
+name: BK011 TUNE+
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 1C E3 00 00
+#
+name: BK011 LEFT
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 1F E0 00 00
+#
+name: BK011 RIGHT
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 20 DF 00 00
+#
+name: BK011 VOLUME-
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 23 DC 00 00
+#
+name: BK011 VOLUME+
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 24 DB 00 00
+#
+name: BK011 NUMBER +10
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 29 D6 00 00
+#
+name: BK011 EQ
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 2A D5 00 00
+#
+name: BK011 DOWN
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 2D D2 00 00
+#
+name: BK011 UP
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 2E D1 00 00
+#
+name: BK011 MENU
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 2F D0 00 00
+#
+name: BK011 ENTER
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 30 CF 00 00
+#
+name: BK011 NUMBER 1
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 31 CE 00 00
+#
+name: BK011 NUMBER 2
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 32 CD 00 00
+#
+name: BK011 NUMBER 3
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 33 CC 00 00
+#
+name: BK011 NUMBER 4
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 35 CA 00 00
+#
+name: BK011 NUMBER 5
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 36 C9 00 00
+#
+name: BK011 NUMBER 6
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 37 C8 00 00
+#
+name: BK011 NUMBER 7
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 39 C6 00 00
+#
+name: BK011 NUMBER 8
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 3A C5 00 00
+#
+name: BK011 NUMBER 9
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 3B C4 00 00
+#
+name: BK011 NUMBER 0
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 3E C1 00 00
+#
+name: BK011 SAVE
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 40 BF 00 00
+#
+name: BK011 TUNER 3
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 44 BB 00 00
+#
+name: BK011 INPUT 6
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 4A B5 00 00
+#
+name: BK011 PRESET+
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 4B B4 00 00
+#
+name: BK011 D-IN
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 5A A5 00 00
+#
+name: BK011 BASS-
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 65 9A 00 00
+#
+name: BK011 SOURCE+
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 66 99 00 00
+#
+name: BK011 INPUT 9
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 6E 91 00 00
+#
+name: BK011 AM
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 76 89 00 00
+#
+name: BK011 TREBLE-
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 79 86 00 00
+#
+name: BK011 VIDEO-
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 7A 85 00 00
+#
+name: BK011 EXIT
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 7D 82 00 00
+#
+name: BK011 TUNER 2
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 84 7B 00 00
+#
+name: BK011 FM
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: 8E 71 00 00
+#
+name: BK011 SOURCE-
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: A6 59 00 00
+#
+name: BK011 SLEEP
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: B3 4C 00 00
+#
+name: BK011 PRESET-
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: C6 39 00 00
+#
+name: BK011 LOUDNESS
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: CF 30 00 00
+#
+name: BK011 AUTO LEVEL
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: E4 1B 00 00
+#
+name: BK011 BASS+
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: E5 1A 00 00
+#
+name: BK011 TREBLE+
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: F9 06 00 00
+#
+name: BK011 VIDEO+
+type: parsed
+protocol: NECext
+address: 5B 4A 00 00
+command: FA 05 00 00

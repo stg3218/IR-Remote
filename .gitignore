@@ -1,0 +1,18 @@
+.gradle/
+build/
+local.properties
+.idea/
+.kotlin/
+*.iml
+
+# LG's closed driver. It can't be redistributed; see the README.
+*.so
+
+# Unused starter codes
+app/src/main/assets/library/
+
+# Private notes about one phone
+HANDOFF.md
+irdb-notice.md
+phone-*.txt
+tools/restore-phone-app.ps1

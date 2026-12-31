@@ -1,0 +1,158 @@
+Filetype: IR signals file
+Version: 1
+#
+name: AM/FM
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 81 7E 00 00
+#
+name: TUNER SCAN +
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 84 7B 00 00
+#
+name: TUNER SCAN -
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 85 7A 00 00
+#
+name: TUNER PRESET 1
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 87 78 00 00
+#
+name: TUNER PRESET 2
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 88 77 00 00
+#
+name: TUNER PRESET 3
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 89 76 00 00
+#
+name: TUNER PRESET 4
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 8A 75 00 00
+#
+name: TUNER PRESET 5
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 8B 74 00 00
+#
+name: TUNER PRESET 6
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 8C 73 00 00
+#
+name: TUNER PRESET 7
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 8D 72 00 00
+#
+name: TUNER PRESET 8
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 8E 71 00 00
+#
+name: Power on
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 9C 63 00 00
+#
+name: TUNER PRESET 9
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 9D 62 00 00
+#
+name: Power off
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 9F 60 00 00
+#
+name: CD
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C4 3B 00 00
+#
+name: Vol up
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C7 38 00 00
+#
+name: Vol dn
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C8 37 00 00
+#
+name: VID 1
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: CA 35 00 00
+#
+name: VID 2
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: CB 34 00 00
+#
+name: TAPE 1
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: CC 33 00 00
+#
+name: TAPE 2
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: CD 32 00 00
+#
+name: VID 3
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: CE 31 00 00
+#
+name: DVD
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: D0 2F 00 00
+#
+name: TV
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: D3 2C 00 00
+#
+name: SLEEP
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: DB 24 00 00
+#
+name: DISPLAY
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: DC 23 00 00

@@ -1,0 +1,212 @@
+Filetype: IR signals file
+Version: 1
+#
+name: cd 1
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 00 00 00 00
+#
+name: cd 2
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 01 00 00 00
+#
+name: cd 3
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 02 00 00 00
+#
+name: cd 4
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 03 00 00 00
+#
+name: cd 5
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 04 00 00 00
+#
+name: cd 6
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 05 00 00 00
+#
+name: cd 7
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 06 00 00 00
+#
+name: cd 8
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 07 00 00 00
+#
+name: cd 9
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 08 00 00 00
+#
+name: cd 0
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 09 00 00 00
+#
+name: cd clear
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 0F 00 00 00
+#
+name: cd 17
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 10 00 00 00
+#
+name: cd 18
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 11 00 00 00
+#
+name: cd 19
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 17 00 00 00
+#
+name: cd 10
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 20 00 00 00
+#
+name: cd 11
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 21 00 00 00
+#
+name: cd 12
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 22 00 00 00
+#
+name: cd 13
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 23 00 00 00
+#
+name: cd 14
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 24 00 00 00
+#
+name: cd 15
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 25 00 00 00
+#
+name: cd 16
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 26 00 00 00
+#
+name: cd +10
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 27 00 00 00
+#
+name: cd time
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 28 00 00 00
+#
+name: cd 20
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 29 00 00 00
+#
+name: cd ab
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 2A 00 00 00
+#
+name: cd all
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 2C 00 00 00
+#
+name: cd last
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 30 00 00 00
+#
+name: cd next
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 31 00 00 00
+#
+name: cd play
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 32 00 00 00
+#
+name: cd ind dec
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 36 00 00 00
+#
+name: cd ind inc
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 37 00 00 00
+#
+name: cd stop
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 38 00 00 00
+#
+name: cd pause
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 39 00 00 00
+#
+name: cd rwnd
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 3A 00 00 00
+#
+name: cd ffwd
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 3B 00 00 00

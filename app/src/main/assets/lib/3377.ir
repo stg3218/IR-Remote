@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Mute
+type: parsed
+protocol: RC5
+address: 1C 00 00 00
+command: 0D 00 00 00
+#
+name: T MUTE
+type: parsed
+protocol: RC5
+address: 1C 00 00 00
+command: 0D 00 00 00
+#
+name: T PROG+
+type: parsed
+protocol: RC5
+address: 1C 00 00 00
+command: 20 00 00 00
+#
+name: PROG+
+type: parsed
+protocol: RC5
+address: 1C 00 00 00
+command: 20 00 00 00
+#
+name: PROG-
+type: parsed
+protocol: RC5
+address: 1C 00 00 00
+command: 21 00 00 00
+#
+name: T PROG-
+type: parsed
+protocol: RC5
+address: 1C 00 00 00
+command: 21 00 00 00
+#
+name: T VOL-
+type: parsed
+protocol: RC5X
+address: 1C 00 00 00
+command: 41 00 00 00
+#
+name: Vol dn
+type: parsed
+protocol: RC5X
+address: 1C 00 00 00
+command: 41 00 00 00
+#
+name: T VOL+
+type: parsed
+protocol: RC5X
+address: 1C 00 00 00
+command: 42 00 00 00
+#
+name: Vol up
+type: parsed
+protocol: RC5X
+address: 1C 00 00 00
+command: 42 00 00 00

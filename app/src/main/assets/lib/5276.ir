@@ -1,0 +1,992 @@
+Filetype: IR signals file
+Version: 1
+#
+name: V.POS
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 20 00 00 00
+#
+name: V.POS UP
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 21 00 00 00
+#
+name: V.POS DOWN
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 22 00 00 00
+#
+name: ZOOM
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 23 00 00 00
+#
+name: ZOOM UP
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 24 00 00 00
+#
+name: ZOOM DOWN
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 25 00 00 00
+#
+name: FOCUS
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 26 00 00 00
+#
+name: FOCUS UP
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 27 00 00 00
+#
+name: FOCUS DOWN
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 28 00 00 00
+#
+name: IRIS
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 29 00 00 00
+#
+name: IRIS UP
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 2A 00 00 00
+#
+name: IRIS DOWN
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 2B 00 00 00
+#
+name: ASPECT CINEMA ZOOM
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 30 00 00 00
+#
+name: ASPECT CIN SQUEEZE
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 31 00 00 00
+#
+name: ASPECT CIN 16:9 ZOOM
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 32 00 00 00
+#
+name: Power off
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 60 00 00 00
+#
+name: Power on
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 61 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 62 00 00 00
+#
+name: AUTO
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 63 00 00 00
+#
+name: HIDE OFF
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 64 00 00 00
+#
+name: HIDE ON
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 65 00 00 00
+#
+name: HIDE TOG
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 66 00 00 00
+#
+name: PATTERN OFF
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 67 00 00 00
+#
+name: PATTERN ON
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 68 00 00 00
+#
+name: PATTERN TOG
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 69 00 00 00
+#
+name: RESET
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 6A 00 00 00
+#
+name: CURSOR UP
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 6C 00 00 00
+#
+name: CURSOR DOWN
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 6D 00 00 00
+#
+name: CURSOR LEFT
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 6E 00 00 00
+#
+name: CURSOR RIGHT
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 6F 00 00 00
+#
+name: SELECT
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 70 00 00 00
+#
+name: MENU OFF
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 71 00 00 00
+#
+name: MENU ON
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 72 00 00 00
+#
+name: MENU TOG
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 73 00 00 00
+#
+name: ESCAPE
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 75 00 00 00
+#
+name: INPUT TOG
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 76 00 00 00
+#
+name: S VIDEO
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 78 00 00 00
+#
+name: VIDEO
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 79 00 00 00
+#
+name: INPUT A
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 7A 00 00 00
+#
+name: INPUT B
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 7B 00 00 00
+#
+name: HDMI
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 7C 00 00 00
+#
+name: D4
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 7D 00 00 00
+#
+name: STILL OFF
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 7E 00 00 00
+#
+name: STILL ON
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 7F 00 00 00
+#
+name: STILL TOG
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 80 00 00 00
+#
+name: MEMORY 1
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 81 00 00 00
+#
+name: MEMORY 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 82 00 00 00
+#
+name: MEMORY 3
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 83 00 00 00
+#
+name: MEMORY 4
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 84 00 00 00
+#
+name: MEMORY 5
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 85 00 00 00
+#
+name: MEMORY 6
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 86 00 00 00
+#
+name: ASPECT
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 8A 00 00 00
+#
+name: ASPECT NORMAL
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 8B 00 00 00
+#
+name: ASPECT ZOOM
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 8C 00 00 00
+#
+name: ASPECT ZOOM TITLE
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 8D 00 00 00
+#
+name: ASPECT SQUEEZE
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 8E 00 00 00
+#
+name: ASPECT THROUGH
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 8F 00 00 00
+#
+name: ASPECT AUTO
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 90 00 00 00
+#
+name: ASPECT THRU SQUEEZE
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 91 00 00 00
+#
+name: ASPECT SMART ZOOM
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 92 00 00 00
+#
+name: INPUT A COMPONENT
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 93 00 00 00
+#
+name: INPUT A RGB PC
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 94 00 00 00
+#
+name: INPUT A RGB TV
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 95 00 00 00
+#
+name: INPUT B COMPONENT
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 96 00 00 00
+#
+name: INPUT B RGB PC
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 97 00 00 00
+#
+name: INPUT B RGB TV
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 98 00 00 00
+#
+name: HDMI COMPONENT
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 99 00 00 00
+#
+name: HDMI RGB TV
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 9B 00 00 00
+#
+name: HDMI AUTO
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: 9C 00 00 00
+#
+name: V.POS 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: A0 00 00 00
+#
+name: V.POS UP 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: A1 00 00 00
+#
+name: V.POS DOWN 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: A2 00 00 00
+#
+name: ZOOM 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: A3 00 00 00
+#
+name: ZOOM UP 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: A4 00 00 00
+#
+name: ZOOM DOWN 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: A5 00 00 00
+#
+name: FOCUS 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: A6 00 00 00
+#
+name: FOCUS UP 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: A7 00 00 00
+#
+name: FOCUS DOWN 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: A8 00 00 00
+#
+name: IRIS 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: A9 00 00 00
+#
+name: IRIS UP 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: AA 00 00 00
+#
+name: IRIS DOWN 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: AB 00 00 00
+#
+name: ASPECT CINEMA ZOOM 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: B0 00 00 00
+#
+name: ASPECT CIN SQUEEZE 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: B1 00 00 00
+#
+name: ASPECT CIN 16:9 ZOOM 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: B2 00 00 00
+#
+name: DVI RGB-PC
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: B9 00 00 00
+#
+name: DVI RGB-TV
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: BA 00 00 00
+#
+name: Power off 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: C0 00 00 00
+#
+name: Power on 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: C1 00 00 00
+#
+name: Power 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: C2 00 00 00
+#
+name: AUTO 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: C3 00 00 00
+#
+name: HIDE OFF 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: C4 00 00 00
+#
+name: HIDE ON 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: C5 00 00 00
+#
+name: HIDE
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: C6 00 00 00
+#
+name: HIDE TOG 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: C6 00 00 00
+#
+name: PATTERN OFF 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: C7 00 00 00
+#
+name: PATTERN ON 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: C8 00 00 00
+#
+name: PATT
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: C9 00 00 00
+#
+name: PATTERN TOG 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: C9 00 00 00
+#
+name: PATTERN
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: C9 00 00 00
+#
+name: RESET 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: CA 00 00 00
+#
+name: CURSOR UP 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: CC 00 00 00
+#
+name: ARROW UP
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: CC 00 00 00
+#
+name: CURSOR DOWN 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: CD 00 00 00
+#
+name: ARROW DOWN
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: CD 00 00 00
+#
+name: CURSOR LEFT 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: CE 00 00 00
+#
+name: -
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: CE 00 00 00
+#
+name: CURSOR RIGHT 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: CF 00 00 00
+#
+name: +
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: CF 00 00 00
+#
+name: CURSOR SELECT
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: D0 00 00 00
+#
+name: SELECT 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: D0 00 00 00
+#
+name: RETURN <--
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: D0 00 00 00
+#
+name: MENU OFF 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: D1 00 00 00
+#
+name: MENU ON 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: D2 00 00 00
+#
+name: MENU
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: D3 00 00 00
+#
+name: MENU TOG 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: D3 00 00 00
+#
+name: DVI
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: D4 00 00 00
+#
+name: ESCAPE 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: D5 00 00 00
+#
+name: INPUT
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: D6 00 00 00
+#
+name: INPUT TOG 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: D6 00 00 00
+#
+name: PICTURE
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: D7 00 00 00
+#
+name: S-VID
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: D8 00 00 00
+#
+name: S VIDEO 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: D8 00 00 00
+#
+name: INPUT: S-VIDEO
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: D8 00 00 00
+#
+name: VIDEO 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: D9 00 00 00
+#
+name: INPUT: VIDEO
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: D9 00 00 00
+#
+name: INPUT A 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: DA 00 00 00
+#
+name: INPUT: A (COMPNENT)
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: DA 00 00 00
+#
+name: INPUT B 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: DB 00 00 00
+#
+name: INPUT: B (DB-15)
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: DB 00 00 00
+#
+name: HDMI 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: DC 00 00 00
+#
+name: INPUT: DVI
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: DC 00 00 00
+#
+name: D4 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: DD 00 00 00
+#
+name: INPUT: D4
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: DD 00 00 00
+#
+name: STILL OFF 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: DE 00 00 00
+#
+name: STILL
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: DF 00 00 00
+#
+name: STILL ON 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: DF 00 00 00
+#
+name: STILL TOG 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: DF 00 00 00
+#
+name: STILL TOG 3
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: E0 00 00 00
+#
+name: STILL ON 3
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: E0 00 00 00
+#
+name: MEMORY 1 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: E1 00 00 00
+#
+name: MEMORY 2 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: E2 00 00 00
+#
+name: MEMORY 3 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: E3 00 00 00
+#
+name: MEMORY 4 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: E4 00 00 00
+#
+name: MEMORY 5 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: E5 00 00 00
+#
+name: MEMORY 6 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: E6 00 00 00
+#
+name: ASPECT 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: EA 00 00 00
+#
+name: ASPECT TOGGLE
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: EA 00 00 00
+#
+name: ASPECT NORMAL 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: EB 00 00 00
+#
+name: ASPECT ZOOM 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: EC 00 00 00
+#
+name: ASPECT ZOOM TITLE 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: ED 00 00 00
+#
+name: ASPECT SQUEEZE 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: EE 00 00 00
+#
+name: ASPECT THROUGH 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: EF 00 00 00
+#
+name: ASPECT AUTO 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: F0 00 00 00
+#
+name: ASPECT THRU SQUEEZE 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: F1 00 00 00
+#
+name: ASPECT SMART ZOOM 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: F2 00 00 00
+#
+name: INPUT A COMPONENT 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: F3 00 00 00
+#
+name: INPUT 1A
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: F3 00 00 00
+#
+name: INPUT A RGB PC 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: F4 00 00 00
+#
+name: INPUT A RGB TV 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: F5 00 00 00
+#
+name: INPUT B COMPONENT 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: F6 00 00 00
+#
+name: INPUT B RGB PC 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: F7 00 00 00
+#
+name: INPUT B RGB TV 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: F8 00 00 00
+#
+name: HDMI COMPONENT 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: F9 00 00 00
+#
+name: HDMI RGB TV 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: FB 00 00 00
+#
+name: HDMI AUTO 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: FC 00 00 00

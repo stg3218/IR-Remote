@@ -1,0 +1,38 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power off
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 1 34 94 1 4 4 4 4 4
+#
+name: Cool 18
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 4 4 94 4 4 4 4 3 9
+#
+name: Cool 20
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 4 4 8 8 8 8 8 8 3
+#
+name: Heat 18
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 4 4 94 4 4 4 4 4 4
+#
+name: Heat 20
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 1 8 8 8 8 4 14 4 4 1 4 4 4
+#
+name: Heat 22
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 4 6 8 8 8 7 8 5 3 8 8 8 88 18 6

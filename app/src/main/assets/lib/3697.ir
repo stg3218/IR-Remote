@@ -1,0 +1,374 @@
+Filetype: IR signals file
+Version: 1
+#
+name: AUDIO
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 08 F7 00 00
+#
+name: ANGLE
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 09 F6 00 00
+#
+name: RANDOM
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 0A F5 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 0E F1 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 0F F0 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 10 EF 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 11 EE 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 12 ED 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 13 EC 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 14 EB 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 15 EA 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 16 E9 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 17 E8 00 00
+#
+name: +10
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 18 E7 00 00
+#
+name: SEARCH-ENTER
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 19 E6 00 00
+#
+name: REPEAT
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 1A E5 00 00
+#
+name: PROGRAM
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 1B E4 00 00
+#
+name: CLEAR
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 1C E3 00 00
+#
+name: MODE: STRAIGHT DECOD
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 52 AD 00 00
+#
+name: MODE: TV LOGIC
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 52 AD 00 00
+#
+name: MODE STRAIGHT DECODE
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 52 AD 00 00
+#
+name: STRAIGHT DECODE
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 52 AD 00 00
+#
+name: MODE: DOLBY EX
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 53 AC 00 00
+#
+name: MODE DOLBY EX
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 53 AC 00 00
+#
+name: DOLBY - WRAP AROUND
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 53 AC 00 00
+#
+name: DOLBY EX
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 53 AC 00 00
+#
+name: DOLLBY EX
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 53 AC 00 00
+#
+name: MODE: MONO
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 54 AB 00 00
+#
+name: MODE MONO
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 54 AB 00 00
+#
+name: MONO
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 54 AB 00 00
+#
+name: VIDEO ADJUST
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 87 78 00 00
+#
+name: SETUP VIDEO
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 87 78 00 00
+#
+name: UNIVERSAL PORT
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 8A 75 00 00
+#
+name: INPUT UNIVERSAL PORT
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 8A 75 00 00
+#
+name: RESOLUTION
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 9D 62 00 00
+#
+name: RESOLUTION: TOGGLE
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 9D 62 00 00
+#
+name: RESOLUTION SCROLL
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 9D 62 00 00
+#
+name: INPUT USB (FRONT)
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 9E 61 00 00
+#
+name: INPUT USB REAR
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 9F 60 00 00
+#
+name: LISTEN MODE TV
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: D0 2F 00 00
+#
+name: MODE LISTEN MODEMOVI
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: D0 2F 00 00
+#
+name: LM MOVIE/TV
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: D0 2F 00 00
+#
+name: LISTEN: MOVIE/TV
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: D0 2F 00 00
+#
+name: LISTEN MODE MUSIC
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: D1 2E 00 00
+#
+name: LM MUSIC
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: D1 2E 00 00
+#
+name: LISTEN: MUSIC
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: D1 2E 00 00
+#
+name: LISTEN MODE GAME
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: D2 2D 00 00
+#
+name: MODE LISTEN MODEGAME
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: D2 2D 00 00
+#
+name: LM GAME
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: D2 2D 00 00
+#
+name: LISTEN: GAME
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: D2 2D 00 00
+#
+name: HDMI OUT NO ANALOG
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: D3 2C 00 00
+#
+name: HDMI OUT NO
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: D3 2C 00 00
+#
+name: HDMI OUT MAIN
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: D4 2B 00 00
+#
+name: HDMI OUT YES
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: D4 2B 00 00
+#
+name: HDMI OUT SUB
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: D5 2A 00 00
+#
+name: XM
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: DA 25 00 00
+#
+name: TUNER
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: DA 25 00 00
+#
+name: INPUT: XM
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: DA 25 00 00
+#
+name: SIRIUS
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: DB 24 00 00
+#
+name: INPUT SIRIUS
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: DB 24 00 00
+#
+name: INPUT: SIRIUS
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: DB 24 00 00
+#
+name: AUDYSSEY TOGGLE
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: DF 20 00 00

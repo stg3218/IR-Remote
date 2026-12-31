@@ -1,0 +1,14 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Code 226
+type: parsed
+protocol: Pioneer
+address: AF 00 00 00
+command: E2 00 00 00
+#
+name: Code 227
+type: parsed
+protocol: Pioneer
+address: AF 00 00 00
+command: E3 00 00 00

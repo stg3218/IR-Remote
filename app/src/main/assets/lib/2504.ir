@@ -1,0 +1,146 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power off
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 98 00 00 00
+#
+name: Power on
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 99 00 00 00
+#
+name: Ch prev
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 10 00 00 00
+#
+name: Ch next
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 12 00 00 00
+#
+name: Vol dn
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 0B 00 00 00
+#
+name: Vol up
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 07 00 00 00
+#
+name: Mute
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 0F 00 00 00
+#
+name: Channel 0
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 11 00 00 00
+#
+name: Channel 1
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 04 00 00 00
+#
+name: Channel 2
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 05 00 00 00
+#
+name: Channel 3
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 06 00 00 00
+#
+name: Channel 4
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 08 00 00 00
+#
+name: Channel 5
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 09 00 00 00
+#
+name: Channel 6
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 0A 00 00 00
+#
+name: Channel 7
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 0C 00 00 00
+#
+name: Channel 8
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 0D 00 00 00
+#
+name: Channel 9
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 0E 00 00 00
+#
+name: DTV
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 43 00 00 00
+#
+name: Antenna
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 36 00 00 00
+#
+name: HDMI
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 8B 00 00 00
+#
+name: HDMI 1
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: E9 00 00 00
+#
+name: HDMI 2
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: BE 00 00 00
+#
+name: HDMI 3
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: C2 00 00 00
+#
+name: HDMI 4
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: C5 00 00 00

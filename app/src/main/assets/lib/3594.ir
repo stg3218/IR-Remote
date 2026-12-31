@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: CAM PROGRAM
+type: parsed
+protocol: NECext
+address: 61 9F 00 00
+command: 00 FF 00 00
+#
+name: VCR2 S.Q.P.
+type: parsed
+protocol: NECext
+address: 61 9F 00 00
+command: 00 FF 00 00
+#
+name: RECORD
+type: parsed
+protocol: NECext
+address: 61 9F 00 00
+command: 14 EB 00 00
+#
+name: VCR2 RECORD
+type: parsed
+protocol: NECext
+address: 61 9F 00 00
+command: 14 EB 00 00
+#
+name: VCR2 REC
+type: parsed
+protocol: NECext
+address: 61 9F 00 00
+command: 14 EB 00 00
+#
+name: CAM REC
+type: parsed
+protocol: NECext
+address: 61 9F 00 00
+command: 14 EB 00 00
+#
+name: REC
+type: parsed
+protocol: NECext
+address: 61 9F 00 00
+command: 14 EB 00 00
+#
+name: VCR2 REC-PLAY
+type: parsed
+protocol: NECext
+address: 61 9F 00 00
+command: 14 EB 00 00
+#
+name: VTR2 REC
+type: parsed
+protocol: NECext
+address: 61 9F 00 00
+command: 14 EB 00 00

@@ -1,0 +1,386 @@
+Filetype: IR signals file
+Version: 1
+#
+name: CD STOP
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 01 FE 00 00
+#
+name: CD PLAY
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 02 FD 00 00
+#
+name: CD MUTE
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 03 FC 00 00
+#
+name: CD SKIP >>
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 04 FB 00 00
+#
+name: CD SKIP <<
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 05 FA 00 00
+#
+name: CD SEARCH>>
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 06 F9 00 00
+#
+name: CD SEARCH<<
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 07 F8 00 00
+#
+name: CD A - B
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 0B F4 00 00
+#
+name: INTRO
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 0D F2 00 00
+#
+name: DISC
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 50 AF 00 00
+#
+name: AM/FM
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 81 7E 00 00
+#
+name: TUNER
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 81 7E 00 00
+#
+name: TUNING +
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 84 7B 00 00
+#
+name: TUNE UP
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 84 7B 00 00
+#
+name: TUNING -
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 85 7A 00 00
+#
+name: TUNE DN
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 85 7A 00 00
+#
+name: MEM
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 86 79 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 87 78 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 88 77 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 89 76 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 8A 75 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 8B 74 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 8C 73 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 8D 72 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 8E 71 00 00
+#
+name: TUN-M
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 93 6C 00 00
+#
+name: PSCAN
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 96 69 00 00
+#
+name: DIRECT
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 9B 64 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 9D 62 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 9E 61 00 00
+#
+name: Power off
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 9F 60 00 00
+#
+name: Code 159
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 9F 60 00 00
+#
+name: AVR
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C0 3F 00 00
+#
+name: Power on
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C0 3F 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C0 3F 00 00
+#
+name: Code 192
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C0 3F 00 00
+#
+name: Power off 2
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C0 3F 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C1 3E 00 00
+#
+name: PHONO
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C2 3D 00 00
+#
+name: TUNER 2
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C3 3C 00 00
+#
+name: CD
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C4 3B 00 00
+#
+name: Vol up
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C7 38 00 00
+#
+name: Vol dn
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C8 37 00 00
+#
+name: VID 1
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: CA 35 00 00
+#
+name: VCR 1
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: CA 35 00 00
+#
+name: VCR/VID1
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: CA 35 00 00
+#
+name: VID 2
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: CB 34 00 00
+#
+name: VCR 2
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: CB 34 00 00
+#
+name: XBOX/VID2
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: CB 34 00 00
+#
+name: TAPE
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: CC 33 00 00
+#
+name: TAPE 1
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: CC 33 00 00
+#
+name: TAPE 2
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: CD 32 00 00
+#
+name: VID 3
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: CE 31 00 00
+#
+name: TV / AUX
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: CE 31 00 00
+#
+name: TV/VID3
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: CE 31 00 00
+#
+name: DVD
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: D0 2F 00 00
+#
+name: VDP
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: D0 2F 00 00
+#
+name: VID 4
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: D1 2E 00 00
+#
+name: REAR LEVEL +
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: D7 28 00 00
+#
+name: REAR LEVEL -
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: D8 27 00 00
+#
+name: CENTER LEVEL +
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: D9 26 00 00
+#
+name: CENTER LEVEL -
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: DA 25 00 00
+#
+name: SLEEP
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: DB 24 00 00
+#
+name: DISPLAY
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: DC 23 00 00

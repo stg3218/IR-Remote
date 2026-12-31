@@ -1,0 +1,32 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Code 16
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 10 00 00 00
+#
+name: Code 26
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 1A 00 00 00
+#
+name: Code 30
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 1E 00 00 00
+#
+name: Code 126
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 7E 00 00 00
+#
+name: Code 127
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 7F 00 00 00

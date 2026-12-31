@@ -1,0 +1,32 @@
+Filetype: IR signals file
+Version: 1
+#
+name: N.B.
+type: parsed
+protocol: NECext
+address: B8 01 00 00
+command: 4B B4 00 00
+#
+name: MULTI LVL CTRL V
+type: parsed
+protocol: NECext
+address: B8 01 00 00
+command: 54 AB 00 00
+#
+name: MULTI LVL CTRL ^
+type: parsed
+protocol: NECext
+address: B8 01 00 00
+command: 55 AA 00 00
+#
+name: LEVEL MODE
+type: parsed
+protocol: NECext
+address: B8 01 00 00
+command: 57 A8 00 00
+#
+name: INPUT
+type: parsed
+protocol: NECext
+address: B8 01 00 00
+command: CC 33 00 00

@@ -1,0 +1,68 @@
+Filetype: IR signals file
+Version: 1
+#
+name: VIDEO 4 (2)
+type: parsed
+protocol: NECext
+address: 1A E8 00 00
+command: 10 EF 00 00
+#
+name: CD (2)
+type: parsed
+protocol: NECext
+address: 1A E8 00 00
+command: 13 EC 00 00
+#
+name: TUNER (2)
+type: parsed
+protocol: NECext
+address: 1A E8 00 00
+command: 50 AF 00 00
+#
+name: Power on
+type: parsed
+protocol: NECext
+address: 1A E8 00 00
+command: 54 AB 00 00
+#
+name: Power off
+type: parsed
+protocol: NECext
+address: 1A E8 00 00
+command: 55 AA 00 00
+#
+name: DSP: PL2 MOVIE
+type: parsed
+protocol: NECext
+address: 1A E8 00 00
+command: 5C A3 00 00
+#
+name: DSP: PL2 MUSIC
+type: parsed
+protocol: NECext
+address: 1A E8 00 00
+command: 5D A2 00 00
+#
+name: VIDEO 2 (2)
+type: parsed
+protocol: NECext
+address: 1A E8 00 00
+command: 8D 72 00 00
+#
+name: VIDEO 3 (2)
+type: parsed
+protocol: NECext
+address: 1A E8 00 00
+command: 8E 71 00 00
+#
+name: Power on 2
+type: parsed
+protocol: NECext
+address: 1A E8 00 00
+command: CE 31 00 00
+#
+name: Power off 2
+type: parsed
+protocol: NECext
+address: 1A E8 00 00
+command: CF 30 00 00

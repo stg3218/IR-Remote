@@ -1,0 +1,38 @@
+Filetype: IR signals file
+Version: 1
+#
+name: TV STANDBY
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 0C 00 00 00
+#
+name: TV MUTE
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 0D 00 00 00
+#
+name: TV VOL UP
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 10 00 00 00
+#
+name: TV VOL DOWN
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 11 00 00 00
+#
+name: TV PRG UP
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 20 00 00 00
+#
+name: TV PRG DOWN
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 21 00 00 00

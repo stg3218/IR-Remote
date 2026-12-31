@@ -1,0 +1,284 @@
+Filetype: IR signals file
+Version: 1
+#
+name: TUNER
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 00 00 00 00
+#
+name: RADIO
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 01 00 00 00
+#
+name: am
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 02 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 04 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 05 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 06 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 07 00 00 00
+#
+name: 5
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 08 00 00 00
+#
+name: 6
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 09 00 00 00
+#
+name: 7
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 0A 00 00 00
+#
+name: 8
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 0B 00 00 00
+#
+name: 9
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 0C 00 00 00
+#
+name: 0
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 0D 00 00 00
+#
+name: tuning up
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 0E 00 00 00
+#
+name: tuning down
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 0F 00 00 00
+#
+name: deck stop
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 10 00 00 00
+#
+name: deck f.fwd
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 11 00 00 00
+#
+name: deck rew
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 12 00 00 00
+#
+name: deck pause
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 13 00 00 00
+#
+name: deck fwd play
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 15 00 00 00
+#
+name: deck rev play
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 16 00 00 00
+#
+name: deck 1/2
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 17 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 19 00 00 00
+#
+name: Vol up
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 1A 00 00 00
+#
+name: Vol dn
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 1B 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 1C 00 00 00
+#
+name: AUX
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 1D 00 00 00
+#
+name: timer
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 1F 00 00 00
+#
+name: cd stop
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 40 00 00 00
+#
+name: CD
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 41 00 00 00
+#
+name: cd play
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 41 00 00 00
+#
+name: cd pause
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 42 00 00 00
+#
+name: cd 1 open/close
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 43 00 00 00
+#
+name: cd 2 auto space
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 44 00 00 00
+#
+name: cd 3 edit
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 45 00 00 00
+#
+name: cd 4 side ab
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 46 00 00 00
+#
+name: cd 5 a-b
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 47 00 00 00
+#
+name: cd f.fwd
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 4E 00 00 00
+#
+name: cd f.back
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 4F 00 00 00
+#
+name: phono
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 51 00 00 00
+#
+name: tuning mode
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 58 00 00 00
+#
+name: ENTER
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 59 00 00 00
+#
+name: digital dat/tape-2
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 5B 00 00 00
+#
+name: digital aux
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 5C 00 00 00
+#
+name: digital cd
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 5D 00 00 00
+#
+name: tape-1
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 5E 00 00 00
+#
+name: dat/tape-2
+type: parsed
+protocol: NEC
+address: 36 00 00 00
+command: 5F 00 00 00

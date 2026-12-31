@@ -1,0 +1,92 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 7E 81 00 00
+command: 2A D4 00 00
+#
+name: Ch prev
+type: parsed
+protocol: NEC
+address: 79 00 00 00
+command: 04 00 00 00
+#
+name: Ch next
+type: parsed
+protocol: NEC
+address: 79 00 00 00
+command: 07 00 00 00
+#
+name: Vol dn
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 1B E5 00 00
+#
+name: Vol up
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 1A E4 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 1C E2 00 00
+#
+name: BassUp
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 2101 25672 244 25642 274 25581 244 25581 274 25551 609 25703 1705 25672 305 25551 274
+#
+name: BassDown
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 396 25429 274 25581 274 25581 305 25520 1736 25703 731 25703 274 25672 244 25581 244 25551 244
+#
+name: TrebleUp
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 244 25581 274 25551 274 25551 274 25520 761 25672 274 25551 274 25551 396
+#
+name: TrebleDown
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 305 25551 274 25520 822 25703 274 25520 274 25520 274 25520 274 25551 213
+#
+name: AV1
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: C1 3F 00 00
+#
+name: AV2
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 18 E6 00 00
+#
+name: Phono
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 14 EA 00 00
+#
+name: CD
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 15 EB 00 00
+#
+name: Tuner
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 16 E8 00 00

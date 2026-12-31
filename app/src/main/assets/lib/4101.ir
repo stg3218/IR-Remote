@@ -1,0 +1,134 @@
+Filetype: IR signals file
+Version: 1
+#
+name: INPUT: DVD
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: 1C E3 00 00
+#
+name: HD 3
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: 40 BF 00 00
+#
+name: PIC MEMORY
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: 41 BE 00 00
+#
+name: CONTRAST
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: 42 BD 00 00
+#
+name: BRIGHT
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: 43 BC 00 00
+#
+name: PIC MODE
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: 44 BB 00 00
+#
+name: COLOR TEMP
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: 45 BA 00 00
+#
+name: MODE: WIDE
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: AD 52 00 00
+#
+name: WIDE
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: AD 52 00 00
+#
+name: CURSOR UP
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: B0 4F 00 00
+#
+name: CURSOR DOWN
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: B1 4E 00 00
+#
+name: CURSOR LEFT
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: B2 4D 00 00
+#
+name: CURSOR RIGHT
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: B3 4C 00 00
+#
+name: CURSON RIGHT
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: B3 4C 00 00
+#
+name: MENU
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: B4 4B 00 00
+#
+name: OK
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: B5 4A 00 00
+#
+name: Power off
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: C0 3F 00 00
+#
+name: ENTER
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: C4 3B 00 00
+#
+name: ZOOM +
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: CA 35 00 00
+#
+name: ZOOM -
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: CB 34 00 00
+#
+name: HD 2
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: DC 23 00 00
+#
+name: HD 1
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: EB 14 00 00

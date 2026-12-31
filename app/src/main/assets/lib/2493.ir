@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power on
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 05 00 00 00
+#
+name: Power off
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 04 00 00 00
+#
+name: Brighter
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 02 00 00 00
+#
+name: Dimmer
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 06 00 00 00
+#
+name: Colder
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 07 00 00 00
+#
+name: Warmer
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 03 00 00 00
+#
+name: Night
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 08 00 00 00
+#
+name: Daylight
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 01 00 00 00
+#
+name: Cycle
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 10 00 00 00
+#
+name: Timer
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 09 00 00 00

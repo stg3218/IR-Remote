@@ -1,0 +1,80 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Code 116
+type: parsed
+protocol: NECext
+address: 83 45 00 00
+command: 74 8B 00 00
+#
+name: SURR MODE: HALL
+type: parsed
+protocol: NECext
+address: 83 45 00 00
+command: 75 8A 00 00
+#
+name: SURR MODE: STADIUM
+type: parsed
+protocol: NECext
+address: 83 45 00 00
+command: 76 89 00 00
+#
+name: SURR MODE: CHURCH
+type: parsed
+protocol: NECext
+address: 83 45 00 00
+command: 77 88 00 00
+#
+name: OPTICAL 1
+type: parsed
+protocol: NECext
+address: 83 45 00 00
+command: 79 86 00 00
+#
+name: ANALOG
+type: parsed
+protocol: NECext
+address: 83 45 00 00
+command: 7B 84 00 00
+#
+name: SURR MODE: TRUE SURR
+type: parsed
+protocol: NECext
+address: 83 45 00 00
+command: 7C 83 00 00
+#
+name: DIGITAL INPUT
+type: parsed
+protocol: NECext
+address: 83 45 00 00
+command: E1 1E 00 00
+#
+name: VIDEO 1
+type: parsed
+protocol: NECext
+address: 83 45 00 00
+command: E3 1C 00 00
+#
+name: VIDEO 2
+type: parsed
+protocol: NECext
+address: 83 45 00 00
+command: E4 1B 00 00
+#
+name: VIDEO 3
+type: parsed
+protocol: NECext
+address: 83 45 00 00
+command: E5 1A 00 00
+#
+name: VIDEO 4
+type: parsed
+protocol: NECext
+address: 83 45 00 00
+command: E6 19 00 00
+#
+name: VIDEO 5
+type: parsed
+protocol: NECext
+address: 83 45 00 00
+command: E7 18 00 00

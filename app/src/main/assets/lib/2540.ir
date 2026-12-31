@@ -1,0 +1,224 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power off
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 47 B8 00 00
+#
+name: Power on
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 04 FB 00 00
+#
+name: Vol dn
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 03 FC 00 00
+#
+name: Vol up
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 579 518 579 1705 609 487 579 548 609 1614 579 579 548 1675 579 1675 609 1614 609 548 548 1644 670 1584 609 548 548 1675 609 1614 640 518 548 548 579 1705 548 548 579 518 609 518 579 548 579 518 670 518 548 1675 548 579 579 1644 609 1644 579 1644 609 1644 579 1675 579 1675 579 38706 9014 4477 609 487 609 1644 640 457 609 579 548 1675 579 548 579 1644 609 1614 640 1644 609 457 609 1644 609 1675 548 548 579 1644 640 1614 609 548 609 487 609 1644 579 518 609 548 579 518 609 518 579 548 609 487 609 1675 548 548 579 1644 609 1644 609 1675 579 1644 609 1614 609 1675 609
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 05 FA 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 48 51 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 48 52 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 48 54 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 48 54 00 00
+#
+name: 5
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 579 518 609 1644 579 548 609 487 609 1644 609 518 640 1584 670 1584 609 518 640 1584 609 1644 609 1675 579 1644 609 487 609 518 609 518 579 548 579 548 579 548 579 1644 640 518 579 518 609 1614 609 579 579 1644 579 518 579 1644 640 487 609 1644 579 548 579 1675 579 518 609 42117 8984 2223 640
+#
+name: 6
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 48 56 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 48 57 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 48 58 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 48 59 00 00
+#
+name: 0
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 8953 4477 640 487 609 1614 609 518 609 548 609 1614 579 548 579 1644 640 1614 579 518 609 1675 579 1644 640 1584 609 1644 640 518 548 548 609 518 609 548 579 487 609 518 579 1675 579 579 548 518 609 1675 579 548 609 518 548 579 548 518 640 487 579 1705 548 579 579 548 244 822 670 457 640 44310 8984 2254 579
+#
+name: Clr
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 48 5B 00 00
+#
+name: NavUp
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 48 41 00 00
+#
+name: NavDown
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 48 42 00 00
+#
+name: NavLeft
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 48 43 00 00
+#
+name: NavRight
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 48 45 00 00
+#
+name: Enter
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 48 46 00 00
+#
+name: Return
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 48 46 00 00
+#
+name: Setup
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 48 44 00 00
+#
+name: Audio
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 48 5C 00 00
+#
+name: AudioModeMovieTV
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 48 8A 00 00
+#
+name: AudioModeMusic
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 48 8B 00 00
+#
+name: AudioModeGame
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 48 5D 00 00
+#
+name: AudioModeStereo
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 02 FD 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 48 40 00 00
+#
+name: BD/DVD
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 8C 73 00 00
+#
+name: VCR/DVD
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0F F0 00 00
+#
+name: CBL/SAT
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0E F1 00 00
+#
+name: Game
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0D F2 00 00
+#
+name: Aux
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9F 60 00 00
+#
+name: Tuner
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0B F4 00 00
+#
+name: TV/CD
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 09 F6 00 00
+#
+name: Port
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 8A 75 00 00

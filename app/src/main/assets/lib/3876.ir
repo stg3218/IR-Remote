@@ -1,0 +1,80 @@
+Filetype: IR signals file
+Version: 1
+#
+name: PL II MOVIE
+type: parsed
+protocol: NECext
+address: B8 07 00 00
+command: 00 FF 00 00
+#
+name: DOLBY PL 2 MOVE
+type: parsed
+protocol: NECext
+address: B8 07 00 00
+command: 00 FF 00 00
+#
+name: PL II MUSIC
+type: parsed
+protocol: NECext
+address: B8 07 00 00
+command: 01 FE 00 00
+#
+name: DOLBY PL 2 MUSIC
+type: parsed
+protocol: NECext
+address: B8 07 00 00
+command: 01 FE 00 00
+#
+name: CONCERT HALL
+type: parsed
+protocol: NECext
+address: B8 07 00 00
+command: 04 FB 00 00
+#
+name: STADIUM 2
+type: parsed
+protocol: NECext
+address: B8 07 00 00
+command: 05 FA 00 00
+#
+name: DTS NEO 6 CINEMA
+type: parsed
+protocol: NECext
+address: B8 07 00 00
+command: 0C F3 00 00
+#
+name: NEO CINEMA
+type: parsed
+protocol: NECext
+address: B8 07 00 00
+command: 0C F3 00 00
+#
+name: DTS NEO 6 MUSIC
+type: parsed
+protocol: NECext
+address: B8 07 00 00
+command: 0D F2 00 00
+#
+name: NEO MUSIC
+type: parsed
+protocol: NECext
+address: B8 07 00 00
+command: 0D F2 00 00
+#
+name: MULTI CH. MUSIC
+type: parsed
+protocol: NECext
+address: B8 07 00 00
+command: 0F F0 00 00
+#
+name: MULTI CH MUSIC
+type: parsed
+protocol: NECext
+address: B8 07 00 00
+command: 0F F0 00 00
+#
+name: PANORAMA
+type: parsed
+protocol: NECext
+address: B8 07 00 00
+command: 14 EB 00 00

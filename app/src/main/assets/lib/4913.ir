@@ -1,0 +1,230 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Code 13
+type: parsed
+protocol: SIRC15
+address: 17 00 00 00
+command: 0D 00 00 00
+#
+name: Code 72
+type: parsed
+protocol: SIRC15
+address: 17 00 00 00
+command: 48 00 00 00
+#
+name: Code 76
+type: parsed
+protocol: SIRC15
+address: 17 00 00 00
+command: 4C 00 00 00
+#
+name: Code 80
+type: parsed
+protocol: SIRC15
+address: 17 00 00 00
+command: 50 00 00 00
+#
+name: Code 81
+type: parsed
+protocol: SIRC15
+address: 17 00 00 00
+command: 51 00 00 00
+#
+name: Code 82
+type: parsed
+protocol: SIRC15
+address: 17 00 00 00
+command: 52 00 00 00
+#
+name: Code 83
+type: parsed
+protocol: SIRC15
+address: 17 00 00 00
+command: 53 00 00 00
+#
+name: Code 84
+type: parsed
+protocol: SIRC15
+address: 17 00 00 00
+command: 54 00 00 00
+#
+name: Code 85
+type: parsed
+protocol: SIRC15
+address: 17 00 00 00
+command: 55 00 00 00
+#
+name: Code 88
+type: parsed
+protocol: SIRC15
+address: 17 00 00 00
+command: 58 00 00 00
+#
+name: Code 91
+type: parsed
+protocol: SIRC15
+address: 17 00 00 00
+command: 5B 00 00 00
+#
+name: Code 92
+type: parsed
+protocol: SIRC15
+address: 17 00 00 00
+command: 5C 00 00 00
+#
+name: Code 93
+type: parsed
+protocol: SIRC15
+address: 17 00 00 00
+command: 5D 00 00 00
+#
+name: Code 94
+type: parsed
+protocol: SIRC15
+address: 17 00 00 00
+command: 5E 00 00 00
+#
+name: Code 95
+type: parsed
+protocol: SIRC15
+address: 17 00 00 00
+command: 5F 00 00 00
+#
+name: Code 96
+type: parsed
+protocol: SIRC15
+address: 17 00 00 00
+command: 60 00 00 00
+#
+name: Code 97
+type: parsed
+protocol: SIRC15
+address: 17 00 00 00
+command: 61 00 00 00
+#
+name: Code 99
+type: parsed
+protocol: SIRC15
+address: 17 00 00 00
+command: 63 00 00 00
+#
+name: Code 100
+type: parsed
+protocol: SIRC15
+address: 17 00 00 00
+command: 64 00 00 00
+#
+name: Code 101
+type: parsed
+protocol: SIRC15
+address: 17 00 00 00
+command: 65 00 00 00
+#
+name: Code 102
+type: parsed
+protocol: SIRC15
+address: 17 00 00 00
+command: 66 00 00 00
+#
+name: Code 103
+type: parsed
+protocol: SIRC15
+address: 17 00 00 00
+command: 67 00 00 00
+#
+name: Code 105
+type: parsed
+protocol: SIRC15
+address: 17 00 00 00
+command: 69 00 00 00
+#
+name: Code 107
+type: parsed
+protocol: SIRC15
+address: 17 00 00 00
+command: 6B 00 00 00
+#
+name: Code 108
+type: parsed
+protocol: SIRC15
+address: 17 00 00 00
+command: 6C 00 00 00
+#
+name: Code 109
+type: parsed
+protocol: SIRC15
+address: 17 00 00 00
+command: 6D 00 00 00
+#
+name: Code 110
+type: parsed
+protocol: SIRC15
+address: 17 00 00 00
+command: 6E 00 00 00
+#
+name: Code 114
+type: parsed
+protocol: SIRC15
+address: 17 00 00 00
+command: 72 00 00 00
+#
+name: Code 115
+type: parsed
+protocol: SIRC15
+address: 17 00 00 00
+command: 73 00 00 00
+#
+name: Code 116
+type: parsed
+protocol: SIRC15
+address: 17 00 00 00
+command: 74 00 00 00
+#
+name: Code 117
+type: parsed
+protocol: SIRC15
+address: 17 00 00 00
+command: 75 00 00 00
+#
+name: Code 119
+type: parsed
+protocol: SIRC15
+address: 17 00 00 00
+command: 77 00 00 00
+#
+name: Code 120
+type: parsed
+protocol: SIRC15
+address: 17 00 00 00
+command: 78 00 00 00
+#
+name: Code 122
+type: parsed
+protocol: SIRC15
+address: 17 00 00 00
+command: 7A 00 00 00
+#
+name: Code 123
+type: parsed
+protocol: SIRC15
+address: 17 00 00 00
+command: 7B 00 00 00
+#
+name: Code 125
+type: parsed
+protocol: SIRC15
+address: 17 00 00 00
+command: 7D 00 00 00
+#
+name: Code 126
+type: parsed
+protocol: SIRC15
+address: 17 00 00 00
+command: 7E 00 00 00
+#
+name: Code 127
+type: parsed
+protocol: SIRC15
+address: 17 00 00 00
+command: 7F 00 00 00

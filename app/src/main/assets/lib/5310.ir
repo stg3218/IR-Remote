@@ -1,0 +1,194 @@
+Filetype: IR signals file
+Version: 1
+#
+name: TAPE PLAY
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 00 00 00 00
+#
+name: TAPE REVERSE
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 01 00 00 00
+#
+name: TAPE FAST FORWARD
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 02 00 00 00
+#
+name: TAPE STOP
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 03 00 00 00
+#
+name: TAPE RECORD/PAUSE
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 04 00 00 00
+#
+name: TAPE REC MUTE
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 05 00 00 00
+#
+name: TAPE DECK A/B
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 06 00 00 00
+#
+name: TAPE DIR DECK A
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 07 00 00 00
+#
+name: CD PLAY
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 08 00 00 00
+#
+name: CD PAUSE/STOP
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 09 00 00 00
+#
+name: CD SKIP FORWARD
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 0A 00 00 00
+#
+name: CD SKIP REVERSE
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 0B 00 00 00
+#
+name: CD SEARCH FORWARD
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 0C 00 00 00
+#
+name: CD SEARCH REVERSE
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 0D 00 00 00
+#
+name: PHONO PLAY/CUT
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 0E 00 00 00
+#
+name: VCR1
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 0F 00 00 00
+#
+name: TUNER PRESET UP
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 10 00 00 00
+#
+name: TUNER PRESET DOWN
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 11 00 00 00
+#
+name: TUNER A/B/C
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 12 00 00 00
+#
+name: VCR2
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 13 00 00 00
+#
+name: PHONO
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 14 00 00 00
+#
+name: CD
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 15 00 00 00
+#
+name: TUNER
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 16 00 00 00
+#
+name: CDV
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 17 00 00 00
+#
+name: DAT
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 18 00 00 00
+#
+name: TAPE
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 19 00 00 00
+#
+name: Vol up
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1A 00 00 00
+#
+name: Vol dn
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1B 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1C 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1F 00 00 00
+#
+name: TAPE DIR DECK B
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 40 00 00 00
+#
+name: SOURCE DIRECT
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 56 00 00 00

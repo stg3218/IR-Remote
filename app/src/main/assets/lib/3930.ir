@@ -1,0 +1,86 @@
+Filetype: IR signals file
+Version: 1
+#
+name: tune down
+type: parsed
+protocol: Samsung32
+address: A4 00 00 00
+command: 04 00 00 00
+#
+name: MODE
+type: parsed
+protocol: Samsung32
+address: A4 00 00 00
+command: 05 00 00 00
+#
+name: scan up
+type: parsed
+protocol: Samsung32
+address: A4 00 00 00
+command: 06 00 00 00
+#
+name: tune up
+type: parsed
+protocol: Samsung32
+address: A4 00 00 00
+command: 0C 00 00 00
+#
+name: random
+type: parsed
+protocol: Samsung32
+address: A4 00 00 00
+command: 0D 00 00 00
+#
+name: PLAYPAUSE
+type: parsed
+protocol: Samsung32
+address: A4 00 00 00
+command: 13 00 00 00
+#
+name: mem prog
+type: parsed
+protocol: Samsung32
+address: A4 00 00 00
+command: 14 00 00 00
+#
+name: intro
+type: parsed
+protocol: Samsung32
+address: A4 00 00 00
+command: 15 00 00 00
+#
+name: Power
+type: parsed
+protocol: Samsung32
+address: A4 00 00 00
+command: 16 00 00 00
+#
+name: STOP
+type: parsed
+protocol: Samsung32
+address: A4 00 00 00
+command: 1B 00 00 00
+#
+name: mem up
+type: parsed
+protocol: Samsung32
+address: A4 00 00 00
+command: 1C 00 00 00
+#
+name: Vol up
+type: parsed
+protocol: Samsung32
+address: A4 00 00 00
+command: 20 00 00 00
+#
+name: Vol dn
+type: parsed
+protocol: Samsung32
+address: A4 00 00 00
+command: 60 00 00 00
+#
+name: Mute
+type: parsed
+protocol: Samsung32
+address: A4 00 00 00
+command: A0 00 00 00

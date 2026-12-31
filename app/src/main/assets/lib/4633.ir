@@ -1,0 +1,104 @@
+Filetype: IR signals file
+Version: 1
+#
+name: SELECT
+type: parsed
+protocol: NECext
+address: 00 F6 00 00
+command: 00 FF 00 00
+#
+name: MENU
+type: parsed
+protocol: NECext
+address: 00 F6 00 00
+command: 01 FE 00 00
+#
+name: select menu
+type: parsed
+protocol: NECext
+address: 00 F6 00 00
+command: 02 FD 00 00
+#
+name: enter/ok
+type: parsed
+protocol: NECext
+address: 00 F6 00 00
+command: 03 FC 00 00
+#
+name: PLAYPAUSE
+type: parsed
+protocol: NECext
+address: 00 F6 00 00
+command: 04 FB 00 00
+#
+name: NEXT
+type: parsed
+protocol: NECext
+address: 00 F6 00 00
+command: 05 FA 00 00
+#
+name: fast backward
+type: parsed
+protocol: NECext
+address: 00 F6 00 00
+command: 06 F9 00 00
+#
+name: STOP
+type: parsed
+protocol: NECext
+address: 00 F6 00 00
+command: 07 F8 00 00
+#
+name: BACK
+type: parsed
+protocol: NECext
+address: 00 F6 00 00
+command: 08 F7 00 00
+#
+name: UP
+type: parsed
+protocol: NECext
+address: 00 F6 00 00
+command: 09 F6 00 00
+#
+name: caption
+type: parsed
+protocol: NECext
+address: 00 F6 00 00
+command: 0A F5 00 00
+#
+name: FASTFORWARD
+type: parsed
+protocol: NECext
+address: 00 F6 00 00
+command: 0B F4 00 00
+#
+name: LEFT
+type: parsed
+protocol: NECext
+address: 00 F6 00 00
+command: 0C F3 00 00
+#
+name: DOWN
+type: parsed
+protocol: NECext
+address: 00 F6 00 00
+command: 0D F2 00 00
+#
+name: RIGHT
+type: parsed
+protocol: NECext
+address: 00 F6 00 00
+command: 0E F1 00 00
+#
+name: nicam
+type: parsed
+protocol: NECext
+address: 00 F6 00 00
+command: 0F F0 00 00
+#
+name: game/remote
+type: parsed
+protocol: NECext
+address: 00 F6 00 00
+command: 10 EF 00 00

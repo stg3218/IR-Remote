@@ -1,0 +1,116 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Tape Mon
+type: parsed
+protocol: RC5
+address: 10 00 00 00
+command: 00 00 00 00
+#
+name: DVD
+type: parsed
+protocol: RC5
+address: 10 00 00 00
+command: 01 00 00 00
+#
+name: AV MD
+type: parsed
+protocol: RC5
+address: 10 00 00 00
+command: 02 00 00 00
+#
+name: Tuner DAB
+type: parsed
+protocol: RC5
+address: 10 00 00 00
+command: 03 00 00 00
+#
+name: Aux Phono
+type: parsed
+protocol: RC5
+address: 10 00 00 00
+command: 04 00 00 00
+#
+name: CD
+type: parsed
+protocol: RC5
+address: 10 00 00 00
+command: 05 00 00 00
+#
+name: SLEEP
+type: parsed
+protocol: RC5
+address: 10 00 00 00
+command: 0C 00 00 00
+#
+name: Mute
+type: parsed
+protocol: RC5
+address: 10 00 00 00
+command: 0D 00 00 00
+#
+name: Power
+type: parsed
+protocol: RC5
+address: 10 00 00 00
+command: 0E 00 00 00
+#
+name: Power 2
+type: parsed
+protocol: RC5
+address: 10 00 00 00
+command: 0F 00 00 00
+#
+name: Vol up
+type: parsed
+protocol: RC5
+address: 10 00 00 00
+command: 10 00 00 00
+#
+name: Vol dn
+type: parsed
+protocol: RC5
+address: 10 00 00 00
+command: 11 00 00 00
+#
+name: Brightness
+type: parsed
+protocol: RC5
+address: 10 00 00 00
+command: 12 00 00 00
+#
+name: Source Up
+type: parsed
+protocol: RC5
+address: 10 00 00 00
+command: 13 00 00 00
+#
+name: Source Down
+type: parsed
+protocol: RC5
+address: 10 00 00 00
+command: 14 00 00 00
+#
+name: Clip Off
+type: parsed
+protocol: RC5
+address: 10 00 00 00
+command: 15 00 00 00
+#
+name: Clip On
+type: parsed
+protocol: RC5
+address: 10 00 00 00
+command: 16 00 00 00
+#
+name: Mute On
+type: parsed
+protocol: RC5
+address: 10 00 00 00
+command: 32 00 00 00
+#
+name: Mute Off
+type: parsed
+protocol: RC5
+address: 10 00 00 00
+command: 33 00 00 00

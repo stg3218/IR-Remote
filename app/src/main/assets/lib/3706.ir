@@ -1,0 +1,404 @@
+Filetype: IR signals file
+Version: 1
+#
+name: SETUP HOME
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: C0 3F 00 00
+#
+name: AUDIO COAX/OPT
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: C2 3D 00 00
+#
+name: AUDIO COAX/OPT AUTO
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: C2 3D 00 00
+#
+name: RESOLUTION 1080P/24F
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: C3 3C 00 00
+#
+name: MODE THX MUSIC
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: C4 3B 00 00
+#
+name: THX MUSIC
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: C4 3B 00 00
+#
+name: MODE THX GAMES
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: C5 3A 00 00
+#
+name: THX GAMES
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: C5 3A 00 00
+#
+name: MODE NEURAL CINEMA
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: C6 39 00 00
+#
+name: MODE NEURAL MUSIC
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: C7 38 00 00
+#
+name: RESOLUTION SOURCE
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: C9 36 00 00
+#
+name: RESOLUTION THRU
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: CA 35 00 00
+#
+name: RESOLUTION THROUGH
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: CA 35 00 00
+#
+name: RESOLUTION: THROUGH
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: CA 35 00 00
+#
+name: RESOLUTION AUTO
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: CB 34 00 00
+#
+name: RESOLUTION: AUTO
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: CB 34 00 00
+#
+name: RESOLUTION 480P
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: CC 33 00 00
+#
+name: RESOLUTION: 480P
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: CC 33 00 00
+#
+name: RESOLUTION 720P
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: CD 32 00 00
+#
+name: RESOLUTION: 720P
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: CD 32 00 00
+#
+name: RESOLUTION 1080I
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: CE 31 00 00
+#
+name: RESOLUTION: 1080I
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: CE 31 00 00
+#
+name: RESOLUTION 1080P
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: CF 30 00 00
+#
+name: RESOLUTION: 1080P
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: CF 30 00 00
+#
+name: AUDIO AUTO
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: D0 2F 00 00
+#
+name: AUDIO: AUTO
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: D0 2F 00 00
+#
+name: AUTO
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: D0 2F 00 00
+#
+name: AUDIO ANALOG
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: D1 2E 00 00
+#
+name: ANALOG
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: D1 2E 00 00
+#
+name: AUDIO MULTI CHANNEL
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: D2 2D 00 00
+#
+name: AUDIO: ANALOG
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: D2 2D 00 00
+#
+name: MULITCH
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: D2 2D 00 00
+#
+name: AUDIO HDMI
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: D3 2C 00 00
+#
+name: HDMI
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: D3 2C 00 00
+#
+name: MODE PLLX THX MUSIC
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: D4 2B 00 00
+#
+name: MODE PLLX THX GAMES
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: D6 29 00 00
+#
+name: PLIIX THX GAMES
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: D6 29 00 00
+#
+name: NEO: 6 THX GAMES
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: D6 29 00 00
+#
+name: MODE NEO THX GAMES
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: D7 28 00 00
+#
+name: NEO:6 THX GAMES
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: D7 28 00 00
+#
+name: MODE NEURAL THX GAME
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: D7 28 00 00
+#
+name: MODE PLLX THX CINEMA
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: D8 27 00 00
+#
+name: PLIIX THX CINEMA
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: D8 27 00 00
+#
+name: MODE: PLIIX CINEMA
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: D8 27 00 00
+#
+name: NEO: 6 THX CINEMA
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: D9 26 00 00
+#
+name: NEO:6 THX CINEMA
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: D9 26 00 00
+#
+name: MODE THX CINEMA
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: DA 25 00 00
+#
+name: THX CINEMA
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: DA 25 00 00
+#
+name: MODE: THX CINEMA
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: DA 25 00 00
+#
+name: MODE THX SURR EX
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: DB 24 00 00
+#
+name: THX SURROUND EX
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: DB 24 00 00
+#
+name: MODE: THX SURR EX
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: DB 24 00 00
+#
+name: MODE THX ULTRA2
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: DC 23 00 00
+#
+name: THX ULTRA2
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: DC 23 00 00
+#
+name: THX ULTRA2/CINEMA
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: DC 23 00 00
+#
+name: MODE: THX ULTRA 2
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: DC 23 00 00
+#
+name: MODE THX MUSIC MODE2
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: DD 22 00 00
+#
+name: THX ULTRA2 MUSIC
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: DD 22 00 00
+#
+name: THX MUSIC MODE
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: DD 22 00 00
+#
+name: MODE: THX MUSIC
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: DD 22 00 00
+#
+name: MODE THX GAMES MODE2
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: DE 21 00 00
+#
+name: THX ULTRA2 GAMES
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: DE 21 00 00
+#
+name: THX GAMES MODE
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: DE 21 00 00
+#
+name: MODE: THX GAMES
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: DE 21 00 00
+#
+name: MODE: PLII THX GAMES
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: DE 21 00 00
+#
+name: NEURAL THX
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: DF 20 00 00
+#
+name: MODE NEURAL THX SURR
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: DF 20 00 00

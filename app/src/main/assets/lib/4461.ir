@@ -1,0 +1,158 @@
+Filetype: IR signals file
+Version: 1
+#
+name: CD CLEAR
+type: parsed
+protocol: Kaseikyo
+address: A2 02 20 02
+command: 0C 00 00 00
+#
+name: CD REPEAT
+type: parsed
+protocol: Kaseikyo
+address: A2 02 20 02
+command: 1C 00 00 00
+#
+name: CD RANDOM
+type: parsed
+protocol: Kaseikyo
+address: A2 02 20 02
+command: 2C 00 00 00
+#
+name: CD PREV
+type: parsed
+protocol: Kaseikyo
+address: A2 02 20 02
+command: 4C 00 00 00
+#
+name: CD NEXT
+type: parsed
+protocol: Kaseikyo
+address: A2 02 20 02
+command: 5C 00 00 00
+#
+name: CD PLAY
+type: parsed
+protocol: Kaseikyo
+address: A2 02 20 02
+command: 7C 00 00 00
+#
+name: MEMORY
+type: parsed
+protocol: Kaseikyo
+address: A2 02 20 02
+command: BC 00 00 00
+#
+name: CANCEL
+type: parsed
+protocol: Kaseikyo
+address: A2 02 20 02
+command: DC 00 00 00
+#
+name: DISPLAY
+type: parsed
+protocol: Kaseikyo
+address: A2 02 20 02
+command: FC 00 00 00
+#
+name: TAPE STOP
+type: parsed
+protocol: Kaseikyo
+address: A2 02 20 02
+command: 0C 02 00 00
+#
+name: TAPE REWIND
+type: parsed
+protocol: Kaseikyo
+address: A2 02 20 02
+command: 2C 02 00 00
+#
+name: TAPE FORWARD
+type: parsed
+protocol: Kaseikyo
+address: A2 02 20 02
+command: 3C 02 00 00
+#
+name: TAPE RECORD
+type: parsed
+protocol: Kaseikyo
+address: A2 02 20 02
+command: 4C 02 00 00
+#
+name: TAPE PLAY REWIND
+type: parsed
+protocol: Kaseikyo
+address: A2 02 20 02
+command: 5C 02 00 00
+#
+name: TAPE PLAY FORWARD
+type: parsed
+protocol: Kaseikyo
+address: A2 02 20 02
+command: 6C 02 00 00
+#
+name: TAPE DECK
+type: parsed
+protocol: Kaseikyo
+address: A2 02 20 02
+command: DC 02 00 00
+#
+name: TAPE REV MODE
+type: parsed
+protocol: Kaseikyo
+address: A2 02 20 02
+command: EC 02 00 00
+#
+name: Vol up
+type: parsed
+protocol: Kaseikyo
+address: A2 02 20 02
+command: 0C 03 00 00
+#
+name: Vol dn
+type: parsed
+protocol: Kaseikyo
+address: A2 02 20 02
+command: 1C 03 00 00
+#
+name: TUNER BAND
+type: parsed
+protocol: Kaseikyo
+address: A2 02 20 02
+command: 8C 03 00 00
+#
+name: SLEEP
+type: parsed
+protocol: Kaseikyo
+address: A2 02 20 02
+command: CC 03 00 00
+#
+name: Power
+type: parsed
+protocol: Kaseikyo
+address: A2 02 20 02
+command: FC 03 00 00
+#
+name: TUNER PRESET TUNE UP
+type: parsed
+protocol: Kaseikyo
+address: A2 02 20 03
+command: 7C 02 00 00
+#
+name: TUNER PRESET TUNE DOWN
+type: parsed
+protocol: Kaseikyo
+address: A2 02 20 03
+command: 8C 02 00 00
+#
+name: TUNER TUNING UP
+type: parsed
+protocol: Kaseikyo
+address: A2 02 20 03
+command: 9C 02 00 00
+#
+name: TUNER TUNING DOWN
+type: parsed
+protocol: Kaseikyo
+address: A2 02 20 03
+command: AC 02 00 00

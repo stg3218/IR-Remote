@@ -1,0 +1,290 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 0C F3 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 0D F2 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 0E F1 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 0F F0 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 10 EF 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 11 EE 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 12 ED 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 13 EC 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 15 EA 00 00
+#
+name: EmptyWindow
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 20 DF 00 00
+#
+name: Shift7
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 21 DE 00 00
+#
+name: Shift9
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 22 DD 00 00
+#
+name: Shift8
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 23 DC 00 00
+#
+name: INFO
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 24 DB 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 4C B3 00 00
+#
+name: ShiftStop
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 52 AD 00 00
+#
+name: ShiftPlay
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 53 AC 00 00
+#
+name: ShiftPause
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 55 AA 00 00
+#
+name: ShiftFF
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 56 A9 00 00
+#
+name: ShiftRew
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 57 A8 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 80 7F 00 00
+#
+name: Vol up
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 88 77 00 00
+#
+name: ZOOM
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 89 76 00 00
+#
+name: Vol dn
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 8C 73 00 00
+#
+name: Ent
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 8D 72 00 00
+#
+name: Shift0
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 91 6E 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 94 6B 00 00
+#
+name: PAUSE
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 99 66 00 00
+#
+name: RECORD
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 9A 65 00 00
+#
+name: PLAY
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 9C 63 00 00
+#
+name: FASTFORWARD
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 9D 62 00 00
+#
+name: REWIND
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 9E 61 00 00
+#
+name: STOP
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 9F 60 00 00
+#
+name: Shift2
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: C0 3F 00 00
+#
+name: Shift3
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: C1 3E 00 00
+#
+name: Transparent
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: C2 3D 00 00
+#
+name: FullWindow
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: CC 33 00 00
+#
+name: Shift4
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: CE 31 00 00
+#
+name: Shift5
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: CF 30 00 00
+#
+name: ShiftChnUp
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: D0 2F 00 00
+#
+name: ChnDn
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: D1 2E 00 00
+#
+name: Ch next
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: D2 2D 00 00
+#
+name: ShiftChnDn
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: D5 2A 00 00
+#
+name: ShiftVolUp
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: D6 29 00 00
+#
+name: ShiftVolDn
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: D7 28 00 00
+#
+name: ShiftInfo
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: DA 25 00 00
+#
+name: AB
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: DD 22 00 00
+#
+name: Shift6
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: FF 00 00 00

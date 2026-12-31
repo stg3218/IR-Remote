@@ -1,0 +1,26 @@
+Filetype: IR signals file
+Version: 1
+#
+name: +vol
+type: parsed
+protocol: Kaseikyo
+address: A2 02 20 02
+command: 0C 03 00 00
+#
+name: -vol
+type: parsed
+protocol: Kaseikyo
+address: A2 02 20 02
+command: 1C 03 00 00
+#
+name: +P
+type: parsed
+protocol: Kaseikyo
+address: A2 02 20 03
+command: 7C 02 00 00
+#
+name: -P
+type: parsed
+protocol: Kaseikyo
+address: A2 02 20 03
+command: 8C 02 00 00

@@ -1,0 +1,38 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power off
+type: parsed
+protocol: NECext
+address: 48 18 00 00
+command: 00 04 00 00
+#
+name: Cool 18
+type: parsed
+protocol: NECext
+address: 48 18 00 00
+command: 80 02 00 00
+#
+name: Cool 20
+type: parsed
+protocol: NECext
+address: 48 18 00 00
+command: 80 04 00 00
+#
+name: Cool 22
+type: parsed
+protocol: NECext
+address: 48 18 00 00
+command: 80 06 00 00
+#
+name: Cool 24
+type: parsed
+protocol: NECext
+address: 48 18 00 00
+command: 80 08 00 00
+#
+name: Cool 26
+type: parsed
+protocol: NECext
+address: 48 18 00 00
+command: 80 0A 00 00

@@ -1,0 +1,284 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 0C 00 00 00
+#
+name: Code 12
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 0C 00 00 00
+#
+name: Mute
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 0D 00 00 00
+#
+name: Code 13
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 0D 00 00 00
+#
+name: DISPLAY
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 0F 00 00 00
+#
+name: Code 15
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 0F 00 00 00
+#
+name: Vol up
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 10 00 00 00
+#
+name: Code 16
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 10 00 00 00
+#
+name: Vol dn
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 11 00 00 00
+#
+name: Code 17
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 11 00 00 00
+#
+name: AUD1
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 14 00 00 00
+#
+name: Code 20
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 14 00 00 00
+#
+name: AUD2
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 15 00 00 00
+#
+name: Code 21
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 15 00 00 00
+#
+name: AUD3
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 16 00 00 00
+#
+name: Code 22
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 16 00 00 00
+#
+name: MODE >
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 20 00 00 00
+#
+name: Code 32
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 20 00 00 00
+#
+name: MENU
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 21 00 00 00
+#
+name: Code 33
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 21 00 00 00
+#
+name: Mute 2
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 21 00 00 00
+#
+name: UP
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 22 00 00 00
+#
+name: Code 34
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 22 00 00 00
+#
+name: LEFT
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 23 00 00 00
+#
+name: Code 35
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 23 00 00 00
+#
+name: RIGHT
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 24 00 00 00
+#
+name: Code 36
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 24 00 00 00
+#
+name: DOWN
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 25 00 00 00
+#
+name: Code 37
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 25 00 00 00
+#
+name: ENTER
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 26 00 00 00
+#
+name: Code 38
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 26 00 00 00
+#
+name: AV1
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 30 00 00 00
+#
+name: Code 48
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 30 00 00 00
+#
+name: AV2
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 31 00 00 00
+#
+name: Code 49
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 31 00 00 00
+#
+name: AV3
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 32 00 00 00
+#
+name: Code 50
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 32 00 00 00
+#
+name: AV4
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 33 00 00 00
+#
+name: Code 51
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 33 00 00 00
+#
+name: MODE <
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 38 00 00 00
+#
+name: Code 56
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 38 00 00 00
+#
+name: THX
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 39 00 00 00
+#
+name: Code 57
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 39 00 00 00
+#
+name: AUTO
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 3C 00 00 00
+#
+name: Code 60
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 3C 00 00 00
+#
+name: COMPR
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 3D 00 00 00
+#
+name: Code 61
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 3D 00 00 00

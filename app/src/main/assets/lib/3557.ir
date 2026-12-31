@@ -1,0 +1,656 @@
+Filetype: IR signals file
+Version: 1
+#
+name: DSS2 CH ^
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 02 FD 00 00
+#
+name: DSS2 CH V
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 03 FC 00 00
+#
+name: DSS2 0 (&!/)
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 04 FB 00 00
+#
+name: DSS2 1 (ABC)
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 05 FA 00 00
+#
+name: DSS2 2 (DEF)
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 06 F9 00 00
+#
+name: DSS2 3 (GHI)
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 07 F8 00 00
+#
+name: DSS2 4 (JKL)
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 08 F7 00 00
+#
+name: DSS2 5 (MNO)
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 09 F6 00 00
+#
+name: DSS2 6 (PQR)
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 0A F5 00 00
+#
+name: DSS2 7 (STU)
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 0B F4 00 00
+#
+name: DSS2 8 (VWX)
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 0C F3 00 00
+#
+name: DSS2 9 (YZ)
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 0D F2 00 00
+#
+name: ACTION
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 0E F1 00 00
+#
+name: DSS2 EXIT
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 0F F0 00 00
+#
+name: DSS2 V
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 10 EF 00 00
+#
+name: DSS2 FAV
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 11 EE 00 00
+#
+name: DSS2 GUIDE
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 12 ED 00 00
+#
+name: DSS2 INFO
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 13 EC 00 00
+#
+name: DSS2 <
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 14 EB 00 00
+#
+name: DSS2 POWER
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 15 EA 00 00
+#
+name: DSS2 LAST CH
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 16 E9 00 00
+#
+name: DSS2 >
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 17 E8 00 00
+#
+name: DSS2 SELECT
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 18 E7 00 00
+#
+name: DSS2 ^
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 19 E6 00 00
+#
+name: DSS2 SVCS
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 69 96 00 00
+#
+name: DSS2 TRIANGLE
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 6A 95 00 00
+#
+name: DSS2 CIRCLE
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 6B 94 00 00
+#
+name: DSS2 SQUARE
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 6C 93 00 00
+#
+name: DSS2 MOVIES
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 6D 92 00 00
+#
+name: DSS2 SPORTS
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 6E 91 00 00
+#
+name: DSS2 NEWS
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 6F 90 00 00
+#
+name: DSS2 MENU
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 70 8F 00 00
+#
+name: DSS2 ALPHA
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 75 8A 00 00
+#
+name: DSS2 SCHED
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 76 89 00 00
+#
+name: DSS2 QT1
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 77 88 00 00
+#
+name: DSS2 QT2
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 78 87 00 00
+#
+name: DSS2 QT3
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 79 86 00 00
+#
+name: DSS2 QT4
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 7A 85 00 00
+#
+name: DSS2 QT5
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 7B 84 00 00
+#
+name: DSS2 QT6
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 7C 83 00 00
+#
+name: DSS2 QT7
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 7D 82 00 00
+#
+name: DSS2 QT8
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 7E 81 00 00
+#
+name: DSS2 QT9
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 7F 80 00 00
+#
+name: DSS1 INPUT
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 81 7E 00 00
+#
+name: Ch next
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 82 7D 00 00
+#
+name: DSS1 CH ^
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 82 7D 00 00
+#
+name: Ch prev
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 83 7C 00 00
+#
+name: DSS1 CH V
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 83 7C 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 84 7B 00 00
+#
+name: DSS1 0 (*!/)
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 84 7B 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 85 7A 00 00
+#
+name: DSS1 1 (ABC)
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 85 7A 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 86 79 00 00
+#
+name: DSS1 2 (DEF)
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 86 79 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 87 78 00 00
+#
+name: DSS1 3 (GHI)
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 87 78 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 88 77 00 00
+#
+name: DSS1 4 (JKL)
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 88 77 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 89 76 00 00
+#
+name: DSS1 5 (MNO)
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 89 76 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 8A 75 00 00
+#
+name: DSS1 6 (PQR)
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 8A 75 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 8B 74 00 00
+#
+name: DSS1 7 (STU)
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 8B 74 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 8C 73 00 00
+#
+name: DSS1 8 (VWX)
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 8C 73 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 8D 72 00 00
+#
+name: DSS1 9 (YZ)
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 8D 72 00 00
+#
+name: EXIT
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 8F 70 00 00
+#
+name: DSS1 EXIT
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 8F 70 00 00
+#
+name: CURSOR DOWN
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 90 6F 00 00
+#
+name: DSS1 V
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 90 6F 00 00
+#
+name: FAV (LIST)
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 91 6E 00 00
+#
+name: DSS1 FAV
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 91 6E 00 00
+#
+name: GUIDE
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 92 6D 00 00
+#
+name: DSS1 GUIDE
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 92 6D 00 00
+#
+name: INFO
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 93 6C 00 00
+#
+name: DSS1 INFO
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 93 6C 00 00
+#
+name: CURSOR LEFT
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 94 6B 00 00
+#
+name: DSS1 <
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 94 6B 00 00
+#
+name: DSS1 POWER
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 95 6A 00 00
+#
+name: LAST CHAN
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 96 69 00 00
+#
+name: DSS1 LAST CH
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 96 69 00 00
+#
+name: CURSOR RIGHT
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 97 68 00 00
+#
+name: DSS1 >
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 97 68 00 00
+#
+name: SELECT
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 98 67 00 00
+#
+name: DSS1 SELECT
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 98 67 00 00
+#
+name: CURSOR UP
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 99 66 00 00
+#
+name: DSS1 ^
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: 99 66 00 00
+#
+name: DSS1 SVCS
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: E9 16 00 00
+#
+name: DSS1 TRIANGLE
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: EA 15 00 00
+#
+name: DSS1 CIRCLE
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: EB 14 00 00
+#
+name: DSS1 SQUARE
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: EC 13 00 00
+#
+name: DSS1 MOVIES
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: ED 12 00 00
+#
+name: DSS1 SPORTS
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: EE 11 00 00
+#
+name: DSS1 NEWS
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: EF 10 00 00
+#
+name: MENU
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: F0 0F 00 00
+#
+name: DSS1 MENU
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: F0 0F 00 00
+#
+name: DSS1 ALPHA
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: F5 0A 00 00
+#
+name: DSS1 SCHED
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: F6 09 00 00
+#
+name: DSS1 QT1
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: F7 08 00 00
+#
+name: DSS1 QT2
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: F8 07 00 00
+#
+name: DSS1 QT3
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: F9 06 00 00
+#
+name: DSS1 QT4
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: FA 05 00 00
+#
+name: DSS1 QT5
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: FB 04 00 00
+#
+name: DSS1 QT6
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: FC 03 00 00
+#
+name: DSS1 QT7
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: FD 02 00 00
+#
+name: DSS1 QT8
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: FE 01 00 00
+#
+name: DSS1 QT9
+type: parsed
+protocol: NECext
+address: 0C FB 00 00
+command: FF 00 00 00

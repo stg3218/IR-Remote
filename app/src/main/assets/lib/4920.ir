@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: VISUAL I/O
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 15 00 00 00
+#
+name: Code 46
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 2E 00 00 00
+#
+name: Code 47
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 2F 00 00 00
+#
+name: ARROW UP
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 42 00 00 00
+#
+name: ARROW DOWN
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 43 00 00 00
+#
+name: MENU
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 4D 00 00 00
+#
+name: ENTER/OK
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 51 00 00 00
+#
+name: ARROW RIGHT
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 61 00 00 00
+#
+name: ARROW LEFT
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 62 00 00 00

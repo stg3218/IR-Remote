@@ -1,0 +1,24 @@
+#
+name: 359,360
+type: parsed
+protocol: NECext
+address: 01 FF 00 00
+command: 0C F3 00 00
+#
+name: 358
+type: parsed
+protocol: SIRC15
+address: D4 00 00 00
+command: 15 00 00 00
+#
+name: 361
+type: parsed
+protocol: NEC
+address: 44 00 00 00
+command: 1B 00 00 00
+#
+name: 362
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 02 00 00 00

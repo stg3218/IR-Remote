@@ -1,0 +1,80 @@
+Filetype: IR signals file
+Version: 1
+#
+name: VIDEO
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 03 FC 00 00
+#
+name: RGB
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 04 FB 00 00
+#
+name: SELECT PICTURE
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 07 F8 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 08 F7 00 00
+#
+name: MUTE OFF
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 11 EE 00 00
+#
+name: Power 2
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 14 EB 00 00
+#
+name: SELECT MENU
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 46 B9 00 00
+#
+name: MUTE ON
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 47 B8 00 00
+#
+name: DISPLAY +
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 5C A3 00 00
+#
+name: DISPLAY -
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 5D A2 00 00
+#
+name: 4X
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 87 78 00 00
+#
+name: FREEZE
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 91 6E 00 00
+#
+name: S-VIDEO
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: C6 39 00 00

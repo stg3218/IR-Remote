@@ -1,0 +1,8 @@
+Filetype: IR signals file
+Version: 1
+#
+name: ARTIST MODE
+type: parsed
+protocol: SIRC20
+address: 3A 13 00 00
+command: 48 00 00 00

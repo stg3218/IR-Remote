@@ -1,0 +1,266 @@
+Filetype: IR signals file
+Version: 1
+#
+name: RADIO
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: 00 00 00 00
+#
+name: MW
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: 01 00 00 00
+#
+name: LW
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: 02 00 00 00
+#
+name: CDP
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: 03 00 00 00
+#
+name: CD PLAY
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: 04 00 00 00
+#
+name: CD STOP
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: 05 00 00 00
+#
+name: CD TRACK-
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: 06 00 00 00
+#
+name: CD TRACK+
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: 07 00 00 00
+#
+name: TAPE
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: 08 00 00 00
+#
+name: AUX
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: 09 00 00 00
+#
+name: PHONO
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: 0B 00 00 00
+#
+name: TP PLAYR
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: 0C 00 00 00
+#
+name: TP PLAY
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: 0D 00 00 00
+#
+name: TP STOP
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: 0E 00 00 00
+#
+name: AUTO
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: 0F 00 00 00
+#
+name: TP REW
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: 10 00 00 00
+#
+name: TP FFD
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: 11 00 00 00
+#
+name: TP PAUSE
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: 14 00 00 00
+#
+name: TP REC
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: 15 00 00 00
+#
+name: Vol dn
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: 16 00 00 00
+#
+name: Vol up
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: 17 00 00 00
+#
+name: TUN-
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: 1A 00 00 00
+#
+name: TUN+
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: 1B 00 00 00
+#
+name: TP A
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: 1C 00 00 00
+#
+name: Power
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: 1E 00 00 00
+#
+name: Mute
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: 1F 00 00 00
+#
+name: 1
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: 41 00 00 00
+#
+name: 2
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: 42 00 00 00
+#
+name: 3
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: 43 00 00 00
+#
+name: 4
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: 44 00 00 00
+#
+name: 5
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: 45 00 00 00
+#
+name: 6
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: 46 00 00 00
+#
+name: 7
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: 47 00 00 00
+#
+name: 8
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: 48 00 00 00
+#
+name: 9
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: 49 00 00 00
+#
+name: 0
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: 4B 00 00 00
+#
+name: CD PROG
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: 4D 00 00 00
+#
+name: CD REPEAT
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: 4E 00 00 00
+#
+name: CD FFD
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: 52 00 00 00
+#
+name: CD REW
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: 53 00 00 00
+#
+name: TP B
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: 83 00 00 00
+#
+name: TIME
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: C1 00 00 00
+#
+name: SLEEP
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: C2 00 00 00
+#
+name: TP RMUTE
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: D1 00 00 00

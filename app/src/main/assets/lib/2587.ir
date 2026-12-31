@@ -1,0 +1,26 @@
+Filetype: IR signals file
+Version: 1
+#
+name: MAIN POWER ON B
+type: parsed
+protocol: NECext
+address: 58 17 00 00
+command: 2A D5 00 00
+#
+name: MAIN POWER ON A
+type: parsed
+protocol: NECext
+address: 58 17 00 00
+command: 54 AB 00 00
+#
+name: MAIN POWER OFF A
+type: parsed
+protocol: NECext
+address: 58 17 00 00
+command: 55 AA 00 00
+#
+name: MAIN POWER OFF B
+type: parsed
+protocol: NECext
+address: 58 17 00 00
+command: AA 55 00 00

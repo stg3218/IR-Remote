@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: MENU
+type: parsed
+protocol: NECext
+address: 80 7E 00 00
+command: 01 FE 00 00
+#
+name: MODE
+type: parsed
+protocol: NECext
+address: 80 7E 00 00
+command: 02 FD 00 00
+#
+name: MEMORY
+type: parsed
+protocol: NECext
+address: 80 7E 00 00
+command: 06 F9 00 00
+#
+name: UP
+type: parsed
+protocol: NECext
+address: 80 7E 00 00
+command: 0A F5 00 00
+#
+name: DN
+type: parsed
+protocol: NECext
+address: 80 7E 00 00
+command: 0C F3 00 00
+#
+name: SAVE
+type: parsed
+protocol: NECext
+address: 80 7E 00 00
+command: 0D F2 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 80 7E 00 00
+command: 17 E8 00 00

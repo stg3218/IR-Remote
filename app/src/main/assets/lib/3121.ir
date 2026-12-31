@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 21 AC 00 00
+command: 20 DF 00 00
+#
+name: PLAYPAUSE
+type: parsed
+protocol: NECext
+address: 21 AC 00 00
+command: 40 BF 00 00
+#
+name: STOP
+type: parsed
+protocol: NECext
+address: 21 AC 00 00
+command: 50 AF 00 00
+#
+name: Vol dn
+type: parsed
+protocol: NECext
+address: 21 AC 00 00
+command: 70 8F 00 00
+#
+name: FAST REVERSE
+type: parsed
+protocol: NECext
+address: 21 AC 00 00
+command: A0 5F 00 00
+#
+name: EAX
+type: parsed
+protocol: NECext
+address: 21 AC 00 00
+command: B0 4F 00 00
+#
+name: FASTFORWARD
+type: parsed
+protocol: NECext
+address: 21 AC 00 00
+command: E0 1F 00 00
+#
+name: Vol up
+type: parsed
+protocol: NECext
+address: 21 AC 00 00
+command: F0 0F 00 00

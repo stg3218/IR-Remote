@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: PageN...
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 02 FD 00 00
+#
+name: Brigthness+
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 03 FC 00 00
+#
+name: Vol dn
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 04 FB 00 00
+#
+name: Brigthness-
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 07 F8 00 00
+#
+name: Vol up
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 08 F7 00 00
+#
+name: SLEEP
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 0D F2 00 00
+#
+name: Freeze
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 0E F1 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 17 E8 00 00
+#
+name: Comp
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 19 E6 00 00
+#
+name: VIDEO
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 1A E5 00 00

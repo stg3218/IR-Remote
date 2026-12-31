@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+#
+name: CD - SKIP +
+type: parsed
+protocol: NECext
+address: 86 61 00 00
+command: 00 FF 00 00
+#
+name: DISC +
+type: parsed
+protocol: NECext
+address: 86 61 00 00
+command: 02 FD 00 00
+#
+name: CD - SKIP -
+type: parsed
+protocol: NECext
+address: 86 61 00 00
+command: 04 FB 00 00
+#
+name: CD - PAUSE
+type: parsed
+protocol: NECext
+address: 86 61 00 00
+command: 05 FA 00 00
+#
+name: CD - PLAY
+type: parsed
+protocol: NECext
+address: 86 61 00 00
+command: 08 F7 00 00
+#
+name: CD - STOP
+type: parsed
+protocol: NECext
+address: 86 61 00 00
+command: 09 F6 00 00
+#
+name: CD - FF
+type: parsed
+protocol: NECext
+address: 86 61 00 00
+command: 0C F3 00 00
+#
+name: CD - RW
+type: parsed
+protocol: NECext
+address: 86 61 00 00
+command: 0D F2 00 00

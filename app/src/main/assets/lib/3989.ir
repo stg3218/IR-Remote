@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+#
+name: REWIND
+type: parsed
+protocol: Samsung32
+address: A4 00 00 00
+command: 04 00 00 00
+#
+name: FASTFORWARD
+type: parsed
+protocol: Samsung32
+address: A4 00 00 00
+command: 0C 00 00 00
+#
+name: PLAY
+type: parsed
+protocol: Samsung32
+address: A4 00 00 00
+command: 13 00 00 00
+#
+name: Power
+type: parsed
+protocol: Samsung32
+address: A4 00 00 00
+command: 16 00 00 00
+#
+name: Mute
+type: parsed
+protocol: Samsung32
+address: A4 00 00 00
+command: 17 00 00 00
+#
+name: STOP
+type: parsed
+protocol: Samsung32
+address: A4 00 00 00
+command: 1B 00 00 00
+#
+name: Vol up
+type: parsed
+protocol: Samsung32
+address: A4 00 00 00
+command: 20 00 00 00
+#
+name: Vol dn
+type: parsed
+protocol: Samsung32
+address: A4 00 00 00
+command: 60 00 00 00

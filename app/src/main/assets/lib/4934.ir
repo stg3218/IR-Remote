@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+#
+name: ENTER
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 0B 00 00 00
+#
+name: RETURN/EXIT
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 0E 00 00 00
+#
+name: Code 46
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 2E 00 00 00
+#
+name: D.TUNING
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 34 00 00 00
+#
+name: CURSOR UP
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 79 00 00 00
+#
+name: CURSOR DOWN
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 7A 00 00 00
+#
+name: CURSOR LEFT
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 7B 00 00 00
+#
+name: CURSOR RIGHT
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 7C 00 00 00

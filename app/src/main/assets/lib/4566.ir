@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: SLEEP
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 0C 00 00 00
+#
+name: Mute
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 0D 00 00 00
+#
+name: RIGHT
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 10 00 00 00
+#
+name: LEFT
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 11 00 00 00
+#
+name: SHIFT RIGHT
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 12 00 00 00
+#
+name: SHIFT LEFT
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 13 00 00 00
+#
+name: SHIFT UP
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 14 00 00 00
+#
+name: SHIFT DOWN
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 15 00 00 00
+#
+name: UP
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 20 00 00 00
+#
+name: DOWN
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 21 00 00 00

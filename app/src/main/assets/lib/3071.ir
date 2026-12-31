@@ -1,0 +1,236 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 6 AXIS
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 07 F8 00 00
+#
+name: STEREO
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 08 F7 00 00
+#
+name: DOLBY
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 0E F1 00 00
+#
+name: CENTER+
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 15 EA 00 00
+#
+name: CNTR ON/OFF
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 17 E8 00 00
+#
+name: Vol dn
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 19 E6 00 00
+#
+name: RZ 1 IN
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 25 DA 00 00
+#
+name: RZ 2 IN
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 26 D9 00 00
+#
+name: RZ 3 IN
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 27 D8 00 00
+#
+name: RZ 4 IN
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 28 D7 00 00
+#
+name: RZ 5 IN
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 29 D6 00 00
+#
+name: RZ 6 IN
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 2A D5 00 00
+#
+name: RZ VOL UP
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 2C D3 00 00
+#
+name: RZ VOL DN
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 2D D2 00 00
+#
+name: RZ OFF
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 2E D1 00 00
+#
+name: RZ VOL MUTE
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 2F D0 00 00
+#
+name: CURSOR LF
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 41 BE 00 00
+#
+name: A 1 IN
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 42 BD 00 00
+#
+name: D 3 IN
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 43 BC 00 00
+#
+name: D 4 IN
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 44 BB 00 00
+#
+name: D 5 IN
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 45 BA 00 00
+#
+name: A 2 IN
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 46 B9 00 00
+#
+name: D 6 IN
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 47 B8 00 00
+#
+name: CURSOR UP
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 48 B7 00 00
+#
+name: CURSOR RT
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 49 B6 00 00
+#
+name: RECORD ZONE II
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 49 B6 00 00
+#
+name: A 3 IN
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 4A B5 00 00
+#
+name: CURSOR DN
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 4B B4 00 00
+#
+name: A 4 IN
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 4E B1 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 50 AF 00 00
+#
+name: Power off
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 51 AE 00 00
+#
+name: A 5 IN
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 52 AD 00 00
+#
+name: DISPLY
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 53 AC 00 00
+#
+name: A 6 IN
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 54 AB 00 00
+#
+name: D 1 IN
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 55 AA 00 00
+#
+name: Code 85
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 55 AA 00 00
+#
+name: D 2 IN
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 57 A8 00 00
+#
+name: Vol up
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 58 A7 00 00
+#
+name: MENU
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 5D A2 00 00

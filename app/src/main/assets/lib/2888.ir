@@ -1,0 +1,1790 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power off
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 01 FE 00 00
+#
+name: Z2 OFF
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 01 FE 00 00
+#
+name: BK001 POWER OFF
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 01 FE 00 00
+#
+name: Power on
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 02 FD 00 00
+#
+name: Z2 ON
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 02 FD 00 00
+#
+name: BK001 POWER ON
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 02 FD 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 03 FC 00 00
+#
+name: Z2 MUTE
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 03 FC 00 00
+#
+name: BK001 MUTE
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 03 FC 00 00
+#
+name: V1
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 05 FA 00 00
+#
+name: SOURCE IN 1
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 05 FA 00 00
+#
+name: Z2 VCR [V1]
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 05 FA 00 00
+#
+name: BK001 V1
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 05 FA 00 00
+#
+name: TV-V3
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 06 F9 00 00
+#
+name: TV
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 06 F9 00 00
+#
+name: SOURCE IN 3
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 06 F9 00 00
+#
+name: BK001 TV
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 06 F9 00 00
+#
+name: FX
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 07 F8 00 00
+#
+name: SOURCE IN 8
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 07 F8 00 00
+#
+name: V2
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 09 F6 00 00
+#
+name: SOURCE IN 2
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 09 F6 00 00
+#
+name: Z2 TIVO [V2]
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 09 F6 00 00
+#
+name: BK001 V2
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 09 F6 00 00
+#
+name: TAPE
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 0B F4 00 00
+#
+name: SOURCE IN 7
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 0B F4 00 00
+#
+name: BK001 TAPE
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 0B F4 00 00
+#
+name: VIDEO HUE-
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 0C F3 00 00
+#
+name: VLD
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 0D F2 00 00
+#
+name: DVD
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 0D F2 00 00
+#
+name: SOURCE IN 4
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 0D F2 00 00
+#
+name: BK001 DVD
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 0D F2 00 00
+#
+name: TUNER
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 0E F1 00 00
+#
+name: SOURCE TUNER
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 0E F1 00 00
+#
+name: CD
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 0F F0 00 00
+#
+name: SOURCE IN 5
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 0F F0 00 00
+#
+name: Z2 CD
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 0F F0 00 00
+#
+name: BK001 CD
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 0F F0 00 00
+#
+name: VIDEO RECORD
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 10 EF 00 00
+#
+name: VIDEO ZOOM ASPECT
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 11 EE 00 00
+#
+name: FREQ
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 12 ED 00 00
+#
+name: TUNER FREQ DIRECT
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 12 ED 00 00
+#
+name: BAND
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 13 EC 00 00
+#
+name: TUNER BAND TOGGLE
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 13 EC 00 00
+#
+name: VIDEO FORMAT EDID
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 14 EB 00 00
+#
+name: CENTER LEVEL -
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 15 EA 00 00
+#
+name: CENTER -
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 15 EA 00 00
+#
+name: AUDIO CENTER-
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 15 EA 00 00
+#
+name: CNTR <
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 15 EA 00 00
+#
+name: BK001 CENTER-
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 15 EA 00 00
+#
+name: CENTER LEVEL +
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 16 E9 00 00
+#
+name: CENTER +
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 16 E9 00 00
+#
+name: AUDIO CENTER+
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 16 E9 00 00
+#
+name: CNTR +
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 16 E9 00 00
+#
+name: BK001 CENTER+
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 16 E9 00 00
+#
+name: STATION -
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 17 E8 00 00
+#
+name: TUNER STATION-
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 17 E8 00 00
+#
+name: STATION +
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 18 E7 00 00
+#
+name: TUNER STATION+
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 18 E7 00 00
+#
+name: REAR LEVEL -
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 19 E6 00 00
+#
+name: REAR -
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 19 E6 00 00
+#
+name: AUDIO REAR-
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 19 E6 00 00
+#
+name: REAR <
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 19 E6 00 00
+#
+name: BK001 REAR-
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 19 E6 00 00
+#
+name: REAR LEVEL +
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 1A E5 00 00
+#
+name: REAR +
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 1A E5 00 00
+#
+name: AUDIO REAR+
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 1A E5 00 00
+#
+name: REAR >
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 1A E5 00 00
+#
+name: BK001 REAR+
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 1A E5 00 00
+#
+name: TUNE -
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 1B E4 00 00
+#
+name: TUNER TUNE-
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 1B E4 00 00
+#
+name: TUNE +
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 1C E3 00 00
+#
+name: TUNER TUNE+
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 1C E3 00 00
+#
+name: SUB LEVEL -
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 1D E2 00 00
+#
+name: SUB -
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 1D E2 00 00
+#
+name: AUDIO SUB-
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 1D E2 00 00
+#
+name: SUB <
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 1D E2 00 00
+#
+name: BK001 SUB-
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 1D E2 00 00
+#
+name: SUB LEVEL +
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 1E E1 00 00
+#
+name: SUB +
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 1E E1 00 00
+#
+name: AUDIO SUB+
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 1E E1 00 00
+#
+name: SUB >
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 1E E1 00 00
+#
+name: BK001 SUB+
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 1E E1 00 00
+#
+name: BALANCE L
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 1F E0 00 00
+#
+name: CURSOR LEFT
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 1F E0 00 00
+#
+name: LEFT
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 1F E0 00 00
+#
+name: CURSOR LF
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 1F E0 00 00
+#
+name: BK001 LEFT
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 1F E0 00 00
+#
+name: BALANCE R
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 20 DF 00 00
+#
+name: CURSOR RIGHT
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 20 DF 00 00
+#
+name: RIGHT
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 20 DF 00 00
+#
+name: CURSOR RT
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 20 DF 00 00
+#
+name: BK001 RIGHT
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 20 DF 00 00
+#
+name: REAR DELAY -
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 21 DE 00 00
+#
+name: REAR DELAY +
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 22 DD 00 00
+#
+name: MASTER VOLUME -
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 23 DC 00 00
+#
+name: Vol dn
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 23 DC 00 00
+#
+name: MASTER VOLUME-
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 23 DC 00 00
+#
+name: Z2 VOL DN
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 23 DC 00 00
+#
+name: BK001 VOLUME-
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 23 DC 00 00
+#
+name: MASTER VOLUME +
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 24 DB 00 00
+#
+name: Vol up
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 24 DB 00 00
+#
+name: MASTER VOLUME+
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 24 DB 00 00
+#
+name: Z2 VOL UP
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 24 DB 00 00
+#
+name: BK001 VOLUME+
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 24 DB 00 00
+#
+name: SURROUND TEST
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 25 DA 00 00
+#
+name: SURROUND MODE
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 26 D9 00 00
+#
+name: A
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 29 D6 00 00
+#
+name: 10+
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 29 D6 00 00
+#
+name: NUMBER +10
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 29 D6 00 00
+#
+name: BK001 NUMBER +10
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 29 D6 00 00
+#
+name: B
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 2A D5 00 00
+#
+name: EQ
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 2A D5 00 00
+#
+name: AUDIO EQ(STEP)
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 2A D5 00 00
+#
+name: BK001 EQ
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 2A D5 00 00
+#
+name: C
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 2B D4 00 00
+#
+name: DVD-A
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 2B D4 00 00
+#
+name: AUDIO DVD AUDIO PCM
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 2B D4 00 00
+#
+name: BK001 DVD-AUDIO
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 2B D4 00 00
+#
+name: V
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 2D D2 00 00
+#
+name: CURSOR DOWN
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 2D D2 00 00
+#
+name: TUNE - 2
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 2D D2 00 00
+#
+name: DOWN
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 2D D2 00 00
+#
+name: CURSOR DN
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 2D D2 00 00
+#
+name: BK001 DOWN
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 2D D2 00 00
+#
+name: ^
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 2E D1 00 00
+#
+name: CURSOR UP
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 2E D1 00 00
+#
+name: TUNE + 2
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 2E D1 00 00
+#
+name: UP
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 2E D1 00 00
+#
+name: BK001 UP
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 2E D1 00 00
+#
+name: MENU
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 2F D0 00 00
+#
+name: MENU -
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 2F D0 00 00
+#
+name: BK001 MENU
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 2F D0 00 00
+#
+name: ENTER
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 30 CF 00 00
+#
+name: SELECT
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 30 CF 00 00
+#
+name: BK001 ENTER/SELECT
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 30 CF 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 31 CE 00 00
+#
+name: NUMBER 1
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 31 CE 00 00
+#
+name: BK001 NUMBER 1
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 31 CE 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 32 CD 00 00
+#
+name: NUMBER 2
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 32 CD 00 00
+#
+name: BK001 NUMBER 2
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 32 CD 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 33 CC 00 00
+#
+name: NUMBER 3
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 33 CC 00 00
+#
+name: BK001 NUMBER 3
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 33 CC 00 00
+#
+name: VIDEO CONTRAST-
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 34 CB 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 35 CA 00 00
+#
+name: NUMBER 4
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 35 CA 00 00
+#
+name: BK001 NUMBER 4
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 35 CA 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 36 C9 00 00
+#
+name: NUMBER 5
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 36 C9 00 00
+#
+name: BK001 NUMBER 5
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 36 C9 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 37 C8 00 00
+#
+name: EX
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 37 C8 00 00
+#
+name: NUMBER 6
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 37 C8 00 00
+#
+name: BK001 NUMBER 6
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 37 C8 00 00
+#
+name: REVIEW
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 38 C7 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 39 C6 00 00
+#
+name: NUMBER 7
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 39 C6 00 00
+#
+name: BK001 NUMBER 7
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 39 C6 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 3A C5 00 00
+#
+name: DIRECT
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 3A C5 00 00
+#
+name: NUMBER 8
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 3A C5 00 00
+#
+name: BK001 NUMBER 8
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 3A C5 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 3B C4 00 00
+#
+name: LTRT
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 3B C4 00 00
+#
+name: NUMBER 9
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 3B C4 00 00
+#
+name: BK001 NUMBER 9
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 3B C4 00 00
+#
+name: DISPLAY
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 3C C3 00 00
+#
+name: * (STAR)
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 3D C2 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 3E C1 00 00
+#
+name: HEADPHONE
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 3E C1 00 00
+#
+name: NUMBER 0
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 3E C1 00 00
+#
+name: BK001 NUMBER 0
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 3E C1 00 00
+#
+name: # (POUND)
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 3F C0 00 00
+#
+name: Z
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 3F C0 00 00
+#
+name: BK001 Z
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 3F C0 00 00
+#
+name: SAVE
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 40 BF 00 00
+#
+name: AUDIO SAVE
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 40 BF 00 00
+#
+name: TUNER SAVE
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 40 BF 00 00
+#
+name: VIDEO SAVE
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 40 BF 00 00
+#
+name: BK001 SAVE
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 40 BF 00 00
+#
+name: VIDEO BLOCK NR
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 41 BE 00 00
+#
+name: VIDEO STRETCH+
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 45 BA 00 00
+#
+name: SAT
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 4A B5 00 00
+#
+name: SOURCE IN 6
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 4A B5 00 00
+#
+name: Z2 SAT
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 4A B5 00 00
+#
+name: BK001 SAT
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 4A B5 00 00
+#
+name: BK001 PRESET+
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 4B B4 00 00
+#
+name: VIDEO SHARP-
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 4C B3 00 00
+#
+name: PAN+
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 4E B1 00 00
+#
+name: BK001 PANORAMA+
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 4E B1 00 00
+#
+name: VIDEO STRETCH 2.35
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 51 AE 00 00
+#
+name: INFORMATION
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 53 AC 00 00
+#
+name: INFO
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 53 AC 00 00
+#
+name: BK001 INFO
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 53 AC 00 00
+#
+name: VIDEO BRIGHT-
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 54 AB 00 00
+#
+name: VIDEO CONTROL OFF
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 56 A9 00 00
+#
+name: SOURCE IN 11
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 57 A8 00 00
+#
+name: VIDEO ZOOM+
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 59 A6 00 00
+#
+name: VIDEO DETAIL-
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 5E A1 00 00
+#
+name: VIDEO LUMA TRANSIENT
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 61 9E 00 00
+#
+name: AUDIO BASS-
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 65 9A 00 00
+#
+name: BASS<
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 65 9A 00 00
+#
+name: BK001 BASS-
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 65 9A 00 00
+#
+name: AUDIO DOLBY GAME
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 6A 95 00 00
+#
+name: DPL
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 6A 95 00 00
+#
+name: BK001 GAME
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 6A 95 00 00
+#
+name: SOURCE IN 9
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 6E 91 00 00
+#
+name: AUDIO MOVIE
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 72 8D 00 00
+#
+name: MOVIE
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 72 8D 00 00
+#
+name: BK001 MOVIE
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 72 8D 00 00
+#
+name: TUNER PREVIOUS
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 73 8C 00 00
+#
+name: VIDEO COLOR-
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 74 8B 00 00
+#
+name: AM TUNER
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 76 89 00 00
+#
+name: TUNER AM BAND
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 76 89 00 00
+#
+name: AM
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 76 89 00 00
+#
+name: Z2 RADIO [AM]
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 76 89 00 00
+#
+name: BK001 AM
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 76 89 00 00
+#
+name: SOURCE IN 14
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 77 88 00 00
+#
+name: AUDIO TREBLE-
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 79 86 00 00
+#
+name: TREB<
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 79 86 00 00
+#
+name: BK001 TREBLE-
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 79 86 00 00
+#
+name: VIDEO SOURCE-
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 7A 85 00 00
+#
+name: EXIT
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 7D 82 00 00
+#
+name: BK001 EXIT
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 7D 82 00 00
+#
+name: VIDEO MOSQUITO NR
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 7E 81 00 00
+#
+name: BK001 DIMENSION+
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 81 7E 00 00
+#
+name: VIDEO STRETCH-
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 85 7A 00 00
+#
+name: THX
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 8A 75 00 00
+#
+name: AUDIO CINEMA
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 8A 75 00 00
+#
+name: BK001 CINEMA
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 8A 75 00 00
+#
+name: VIDEO SHARP+
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 8C 73 00 00
+#
+name: VIDEO PREFERENCE
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 8D 72 00 00
+#
+name: FM TUNER
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 8E 71 00 00
+#
+name: TUNER FM BAND
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 8E 71 00 00
+#
+name: FM
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 8E 71 00 00
+#
+name: Z2 RADIO [FM]
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 8E 71 00 00
+#
+name: BK001 FM
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 8E 71 00 00
+#
+name: VIDEO PILLAR BOX ASP
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 91 6E 00 00
+#
+name: VIDEO BRIGHT+
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 94 6B 00 00
+#
+name: SOURCE IN 10
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 97 68 00 00
+#
+name: VIDEO ZOOM-
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 99 66 00 00
+#
+name: AUDIO MONO
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 9A 65 00 00
+#
+name: MONO
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 9A 65 00 00
+#
+name: BK001 MONO
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 9A 65 00 00
+#
+name: VIDEO WIDE ASPECT
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 9C 63 00 00
+#
+name: IMG+
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 9E 61 00 00
+#
+name: BK001 IMAGE+
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: 9E 61 00 00
+#
+name: VIDEO CHROMA ENHANCE
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: A1 5E 00 00
+#
+name: TUNER SEEK+
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: A5 5A 00 00
+#
+name: AUDIO DTS NEO:6
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: AA 55 00 00
+#
+name: NEO 6
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: AA 55 00 00
+#
+name: BK001 NEO:6
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: AA 55 00 00
+#
+name: VIDEO LIP SYNC+
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: B1 4E 00 00
+#
+name: AUDIO MUSIC
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: B2 4D 00 00
+#
+name: MUSIC
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: B2 4D 00 00
+#
+name: BK001 MUSIC
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: B2 4D 00 00
+#
+name: VIDEO SLEEP TIMER
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: B3 4C 00 00
+#
+name: BK001 SLEEP
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: B3 4C 00 00
+#
+name: VIDEO COLOR+
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: B4 4B 00 00
+#
+name: SOURCE IN 13
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: B7 48 00 00
+#
+name: AUDIO SOURCE+
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: BA 45 00 00
+#
+name: VIDEO TEMPORAL NR
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: BE 41 00 00
+#
+name: TUNER GUIDE
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: C3 3C 00 00
+#
+name: TUNER SEEK-
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: C5 3A 00 00
+#
+name: BK001 PRESET-
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: C6 39 00 00
+#
+name: SURR
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: CA 35 00 00
+#
+name: BK001 SURROUND
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: CA 35 00 00
+#
+name: PAN
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: CE 31 00 00
+#
+name: BK001 PANORAMA-
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: CE 31 00 00
+#
+name: VIDEO LIP SYNC-
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: D1 2E 00 00
+#
+name: AUDIO LAST INPUT
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: D3 2C 00 00
+#
+name: VIDEO CONTRAST+
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: D4 2B 00 00
+#
+name: VIDEO CONTROL ON
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: D6 29 00 00
+#
+name: SOURCE IN 12
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: D7 28 00 00
+#
+name: AUDIO SOURCE-
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: DA 25 00 00
+#
+name: VIDEO DETAIL+
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: DE 21 00 00
+#
+name: VIDEO ASPECT(STEP)
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: E1 1E 00 00
+#
+name: STEREO
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: E2 1D 00 00
+#
+name: AUDIO STEREO
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: E2 1D 00 00
+#
+name: BK001 STEREO
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: E2 1D 00 00
+#
+name: AUDIO BASS+
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: E5 1A 00 00
+#
+name: BASS >
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: E5 1A 00 00
+#
+name: BK001 BASS+
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: E5 1A 00 00
+#
+name: AUDIO DOLBY PLIIX
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: EA 15 00 00
+#
+name: DPLII
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: EA 15 00 00
+#
+name: BK001 PRO LOGIC IIX
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: EA 15 00 00
+#
+name: TUNER STEREO MONO
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: EB 14 00 00
+#
+name: VIDEO NO ASPECT
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: EC 13 00 00
+#
+name: IMG -
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: EE 11 00 00
+#
+name: BK001 IMAGE-
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: EE 11 00 00
+#
+name: VIDEO HUE+
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: F4 0B 00 00
+#
+name: AUDIO PREFERENCE
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: F5 0A 00 00
+#
+name: AUDIO TREBLE+
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: F9 06 00 00
+#
+name: TREB>
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: F9 06 00 00
+#
+name: BK001 TREBLE+
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: F9 06 00 00
+#
+name: VIDEO SOURCE+
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: FA 05 00 00
+#
+name: BK001 DIMENSION-
+type: parsed
+protocol: NECext
+address: 1B 4E 00 00
+command: FE 01 00 00

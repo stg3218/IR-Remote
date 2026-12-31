@@ -1,0 +1,80 @@
+Filetype: IR signals file
+Version: 1
+#
+name: INPUT COMPONENT 1
+type: parsed
+protocol: Kaseikyo
+address: 84 02 20 01
+command: C0 03 00 00
+#
+name: INPUT COMPONENT 2
+type: parsed
+protocol: Kaseikyo
+address: 84 02 20 01
+command: D0 03 00 00
+#
+name: INPUT HDMI 1
+type: parsed
+protocol: Kaseikyo
+address: 84 02 20 02
+command: 00 03 00 00
+#
+name: INPUT HDMI 2
+type: parsed
+protocol: Kaseikyo
+address: 84 02 20 02
+command: 10 03 00 00
+#
+name: INPUT HDMI 3
+type: parsed
+protocol: Kaseikyo
+address: 84 02 20 02
+command: 20 03 00 00
+#
+name: INPUT HDMI 4
+type: parsed
+protocol: Kaseikyo
+address: 84 02 20 02
+command: 30 03 00 00
+#
+name: ASPECT NORMAL
+type: parsed
+protocol: Kaseikyo
+address: 84 02 20 03
+command: 70 00 00 00
+#
+name: ASPECT ZOOM
+type: parsed
+protocol: Kaseikyo
+address: 84 02 20 03
+command: 90 00 00 00
+#
+name: ASPECT JUST
+type: parsed
+protocol: Kaseikyo
+address: 84 02 20 03
+command: B0 00 00 00
+#
+name: ASPECT AUTO
+type: parsed
+protocol: Kaseikyo
+address: 84 02 20 03
+command: C0 00 00 00
+#
+name: ASPECT FULL
+type: parsed
+protocol: Kaseikyo
+address: 84 02 20 03
+command: 10 01 00 00
+#
+name: ASPECT SELECT/SCROLL
+type: parsed
+protocol: Kaseikyo
+address: 84 02 20 03
+command: E0 01 00 00
+#
+name: PIP POSITION
+type: parsed
+protocol: Kaseikyo
+address: 84 02 20 03
+command: 50 02 00 00

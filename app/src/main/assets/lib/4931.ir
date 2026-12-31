@@ -1,0 +1,128 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Code 64
+type: parsed
+protocol: SIRC15
+address: 14 00 00 00
+command: 40 00 00 00
+#
+name: Code 65
+type: parsed
+protocol: SIRC15
+address: 14 00 00 00
+command: 41 00 00 00
+#
+name: Code 66
+type: parsed
+protocol: SIRC15
+address: 14 00 00 00
+command: 42 00 00 00
+#
+name: Code 67
+type: parsed
+protocol: SIRC15
+address: 14 00 00 00
+command: 43 00 00 00
+#
+name: Code 68
+type: parsed
+protocol: SIRC15
+address: 14 00 00 00
+command: 44 00 00 00
+#
+name: Code 69
+type: parsed
+protocol: SIRC15
+address: 14 00 00 00
+command: 45 00 00 00
+#
+name: Code 70
+type: parsed
+protocol: SIRC15
+address: 14 00 00 00
+command: 46 00 00 00
+#
+name: Code 71
+type: parsed
+protocol: SIRC15
+address: 14 00 00 00
+command: 47 00 00 00
+#
+name: Code 72
+type: parsed
+protocol: SIRC15
+address: 14 00 00 00
+command: 48 00 00 00
+#
+name: Code 73
+type: parsed
+protocol: SIRC15
+address: 14 00 00 00
+command: 49 00 00 00
+#
+name: Code 74
+type: parsed
+protocol: SIRC15
+address: 14 00 00 00
+command: 4A 00 00 00
+#
+name: Code 75
+type: parsed
+protocol: SIRC15
+address: 14 00 00 00
+command: 4B 00 00 00
+#
+name: Code 76
+type: parsed
+protocol: SIRC15
+address: 14 00 00 00
+command: 4C 00 00 00
+#
+name: Code 77
+type: parsed
+protocol: SIRC15
+address: 14 00 00 00
+command: 4D 00 00 00
+#
+name: Code 78
+type: parsed
+protocol: SIRC15
+address: 14 00 00 00
+command: 4E 00 00 00
+#
+name: Code 79
+type: parsed
+protocol: SIRC15
+address: 14 00 00 00
+command: 4F 00 00 00
+#
+name: Code 80
+type: parsed
+protocol: SIRC15
+address: 14 00 00 00
+command: 50 00 00 00
+#
+name: Code 84
+type: parsed
+protocol: SIRC15
+address: 14 00 00 00
+command: 54 00 00 00
+#
+name: Code 85
+type: parsed
+protocol: SIRC15
+address: 14 00 00 00
+command: 55 00 00 00
+#
+name: Code 86
+type: parsed
+protocol: SIRC15
+address: 14 00 00 00
+command: 56 00 00 00
+#
+name: Code 87
+type: parsed
+protocol: SIRC15
+address: 14 00 00 00
+command: 57 00 00 00

@@ -1,0 +1,110 @@
+Filetype: IR signals file
+Version: 1
+#
+name: SYNC MENU
+type: parsed
+protocol: SIRC15
+address: 1A 00 00 00
+command: 58 00 00 00
+#
+name: HDMI SCROLL
+type: parsed
+protocol: SIRC
+address: 1A 00 00 00
+command: 59 00 00 00
+#
+name: INPUT HDMI 1
+type: parsed
+protocol: SIRC15
+address: 1A 00 00 00
+command: 5A 00 00 00
+#
+name: INPUT HDMI 1 (2011)
+type: parsed
+protocol: SIRC
+address: 1A 00 00 00
+command: 5A 00 00 00
+#
+name: INPUT HDMI 2
+type: parsed
+protocol: SIRC15
+address: 1A 00 00 00
+command: 5B 00 00 00
+#
+name: INPUT HDMI 2 (2011)
+type: parsed
+protocol: SIRC
+address: 1A 00 00 00
+command: 5B 00 00 00
+#
+name: INPUT HDMI 3
+type: parsed
+protocol: SIRC15
+address: 1A 00 00 00
+command: 5C 00 00 00
+#
+name: INPUT HDMI 3 (2011)
+type: parsed
+protocol: SIRC
+address: 1A 00 00 00
+command: 5C 00 00 00
+#
+name: INPUT HDMI 4
+type: parsed
+protocol: SIRC15
+address: 1A 00 00 00
+command: 5D 00 00 00
+#
+name: INPUT HDMI 4 (2011)
+type: parsed
+protocol: SIRC
+address: 1A 00 00 00
+command: 5D 00 00 00
+#
+name: INPUT HDMI 5
+type: parsed
+protocol: SIRC15
+address: 1A 00 00 00
+command: 5E 00 00 00
+#
+name: INPUT HDMI 5 (2011)
+type: parsed
+protocol: SIRC
+address: 1A 00 00 00
+command: 5E 00 00 00
+#
+name: MENU POP UP
+type: parsed
+protocol: SIRC
+address: 1A 00 00 00
+command: 61 00 00 00
+#
+name: DME X BRAVIA MODULE
+type: parsed
+protocol: SIRC15
+address: 1A 00 00 00
+command: 6B 00 00 00
+#
+name: INTERNET TV
+type: parsed
+protocol: SIRC15
+address: 1A 00 00 00
+command: 79 00 00 00
+#
+name: INTERNET APPS
+type: parsed
+protocol: SIRC15
+address: 1A 00 00 00
+command: 7A 00 00 00
+#
+name: NETFLIX
+type: parsed
+protocol: SIRC
+address: 1A 00 00 00
+command: 7C 00 00 00
+#
+name: INTERNET QRIOCITY
+type: parsed
+protocol: SIRC15
+address: 1A 00 00 00
+command: 7D 00 00 00

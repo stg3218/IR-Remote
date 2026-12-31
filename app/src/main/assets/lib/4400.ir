@@ -1,0 +1,266 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 84 59 00 00
+command: 04 FB 00 00
+#
+name: DECKA OPEN/CLOSE
+type: parsed
+protocol: NECext
+address: 84 59 00 00
+command: 05 FA 00 00
+#
+name: DECKA SRCH FWD >>
+type: parsed
+protocol: NECext
+address: 84 59 00 00
+command: 06 F9 00 00
+#
+name: DECKA SRCH REV <<
+type: parsed
+protocol: NECext
+address: 84 59 00 00
+command: 07 F8 00 00
+#
+name: DECKA REC/MUTE
+type: parsed
+protocol: NECext
+address: 84 59 00 00
+command: 0B F4 00 00
+#
+name: DECKA STOP []
+type: parsed
+protocol: NECext
+address: 84 59 00 00
+command: 0C F3 00 00
+#
+name: DECKA PLAY >
+type: parsed
+protocol: NECext
+address: 84 59 00 00
+command: 0D F2 00 00
+#
+name: DECKA REVERSE PLAY <
+type: parsed
+protocol: NECext
+address: 84 59 00 00
+command: 0E F1 00 00
+#
+name: DECKA REC/PAUSE
+type: parsed
+protocol: NECext
+address: 84 59 00 00
+command: 10 EF 00 00
+#
+name: DECKA FWD >>
+type: parsed
+protocol: NECext
+address: 84 59 00 00
+command: 11 EE 00 00
+#
+name: DECKA REW <<
+type: parsed
+protocol: NECext
+address: 84 59 00 00
+command: 12 ED 00 00
+#
+name: STOP []
+type: parsed
+protocol: NECext
+address: 84 59 00 00
+command: 13 EC 00 00
+#
+name: DECKB STOP []
+type: parsed
+protocol: NECext
+address: 84 59 00 00
+command: 13 EC 00 00
+#
+name: PLAY >
+type: parsed
+protocol: NECext
+address: 84 59 00 00
+command: 15 EA 00 00
+#
+name: DECKB PLAY >
+type: parsed
+protocol: NECext
+address: 84 59 00 00
+command: 15 EA 00 00
+#
+name: PLAY R. <
+type: parsed
+protocol: NECext
+address: 84 59 00 00
+command: 16 E9 00 00
+#
+name: PLAY REVERSE <
+type: parsed
+protocol: NECext
+address: 84 59 00 00
+command: 16 E9 00 00
+#
+name: DECKB REVERSE PLAY<
+type: parsed
+protocol: NECext
+address: 84 59 00 00
+command: 16 E9 00 00
+#
+name: REC/PAUSE
+type: parsed
+protocol: NECext
+address: 84 59 00 00
+command: 18 E7 00 00
+#
+name: DECKB REC/PAUSE
+type: parsed
+protocol: NECext
+address: 84 59 00 00
+command: 18 E7 00 00
+#
+name: FFWD >>
+type: parsed
+protocol: NECext
+address: 84 59 00 00
+command: 19 E6 00 00
+#
+name: DECKB FWD >>
+type: parsed
+protocol: NECext
+address: 84 59 00 00
+command: 19 E6 00 00
+#
+name: REW <<
+type: parsed
+protocol: NECext
+address: 84 59 00 00
+command: 1A E5 00 00
+#
+name: DECKB REW <<
+type: parsed
+protocol: NECext
+address: 84 59 00 00
+command: 1A E5 00 00
+#
+name: REC/MUTE
+type: parsed
+protocol: NECext
+address: 84 59 00 00
+command: 1B E4 00 00
+#
+name: DECKB REC/MUTE
+type: parsed
+protocol: NECext
+address: 84 59 00 00
+command: 1B E4 00 00
+#
+name: SEARCH FWD >>
+type: parsed
+protocol: NECext
+address: 84 59 00 00
+command: 1D E2 00 00
+#
+name: SEARCH REV <<
+type: parsed
+protocol: NECext
+address: 84 59 00 00
+command: 1E E1 00 00
+#
+name: RANDOM PLAY
+type: parsed
+protocol: NECext
+address: 84 59 00 00
+command: 48 B7 00 00
+#
+name: MONITOR
+type: parsed
+protocol: NECext
+address: 84 59 00 00
+command: 49 B6 00 00
+#
+name: DECKA RESET
+type: parsed
+protocol: NECext
+address: 84 59 00 00
+command: 4A B5 00 00
+#
+name: DECKA TAPE SIZE
+type: parsed
+protocol: NECext
+address: 84 59 00 00
+command: 4B B4 00 00
+#
+name: DECKB OPEN/CLOSE
+type: parsed
+protocol: NECext
+address: 84 59 00 00
+command: 53 AC 00 00
+#
+name: SRCH REV <<
+type: parsed
+protocol: NECext
+address: 84 59 00 00
+command: 54 AB 00 00
+#
+name: DECKB SRCH REV <<
+type: parsed
+protocol: NECext
+address: 84 59 00 00
+command: 54 AB 00 00
+#
+name: SRCH FWD >>
+type: parsed
+protocol: NECext
+address: 84 59 00 00
+command: 55 AA 00 00
+#
+name: DECKB SRCH FWD >>
+type: parsed
+protocol: NECext
+address: 84 59 00 00
+command: 55 AA 00 00
+#
+name: RESET
+type: parsed
+protocol: NECext
+address: 84 59 00 00
+command: 5D A2 00 00
+#
+name: DECKB RESET
+type: parsed
+protocol: NECext
+address: 84 59 00 00
+command: 5D A2 00 00
+#
+name: ELAPSE REMAIN
+type: parsed
+protocol: NECext
+address: 84 59 00 00
+command: 5E A1 00 00
+#
+name: ELAPSED/REMAIN
+type: parsed
+protocol: NECext
+address: 84 59 00 00
+command: 5E A1 00 00
+#
+name: T-SIZE
+type: parsed
+protocol: NECext
+address: 84 59 00 00
+command: 5F A0 00 00
+#
+name: TAPE SIZE
+type: parsed
+protocol: NECext
+address: 84 59 00 00
+command: 5F A0 00 00
+#
+name: DECKB TAPE SIZE
+type: parsed
+protocol: NECext
+address: 84 59 00 00
+command: 5F A0 00 00

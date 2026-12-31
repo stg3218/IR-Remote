@@ -1,0 +1,84 @@
+#
+name: 493,499,501
+type: parsed
+protocol: NECext
+address: 80 E7 00 00
+command: 0C F3 00 00
+#
+name: 485
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 8462 4229 527 1581 527 1581 527 1581 527 1581 527 527 527 527 527 527 527 1581 527 527 527 1581 527 1581 527 1581 527 527 527 527 527 527 527 1581 527 19555 527 1581 527 1581 527 1581 527 1581 527 527 527 527 527 527 527 1581 527 527 527 1581 527 1581 527 1581 527 527 527 527 527 527 527 1581 527 19543
+#
+name: 491
+type: parsed
+protocol: NECext
+address: 82 F0 00 00
+command: E0 1F 00 00
+#
+name: 492
+type: parsed
+protocol: NECext
+address: 82 F0 00 00
+command: 60 9F 00 00
+#
+name: 494
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 45 00 00 00
+#
+name: 495
+type: parsed
+protocol: NECext
+address: 80 E7 00 00
+command: 31 CE 00 00
+#
+name: 496
+type: parsed
+protocol: NECext
+address: 86 60 00 00
+command: 03 FC 00 00
+#
+name: 497
+type: parsed
+protocol: NECext
+address: 81 F1 00 00
+command: 00 FF 00 00
+#
+name: 498
+type: parsed
+protocol: NECext
+address: 81 F1 00 00
+command: 80 7F 00 00
+#
+name: 500
+type: parsed
+protocol: NECext
+address: 01 E7 00 00
+command: B2 4D 00 00
+#
+name: 500
+type: parsed
+protocol: NECext
+address: 01 E7 00 00
+command: 8C 73 00 00
+#
+name: 502
+type: parsed
+protocol: NECext
+address: 41 CA 00 00
+command: 00 FF 00 00
+#
+name: 503
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 8430 4186 544 1547 536 1553 541 547 515 549 513 548 514 548 514 1574 509 556 517 1547 536 1579 515 547 515 1553 541 547 515 546 516 546 516 543 509 22706 536 1553 541 1549 534 554 508 556 517 545 507 554 508 1581 513 552 510 1553 541 1575 508 554 508 1585 509 553 509 553 509 552 510 550 512 22702 540 1550 544 1546 537 550 512 552 510 551 511 551 511 1578 516 549 513 1576 518 1572 511 550 512 1556 538 550 512 549 513 549 513 546 516
+#
+name: 505
+type: parsed
+protocol: NECext
+address: 80 44 00 00
+command: 89 76 00 00

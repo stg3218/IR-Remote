@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power off
+type: parsed
+protocol: NECext
+address: 86 05 00 00
+command: 0F F0 00 00
+#
+name: Power on
+type: parsed
+protocol: NECext
+address: 86 05 00 00
+command: 61 9E 00 00
+#
+name: Vol dn
+type: parsed
+protocol: NECext
+address: 86 05 00 00
+command: 0D F2 00 00
+#
+name: Vol up
+type: parsed
+protocol: NECext
+address: 86 05 00 00
+command: 0C F3 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 86 05 00 00
+command: 0E F1 00 00
+#
+name: TV
+type: parsed
+protocol: NECext
+address: 86 05 00 00
+command: 18 E7 00 00
+#
+name: HDMI3
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 152 59567 8984 4598 487 640 518 1705 579 1705 518 609 548 609 487 609 548 609 518 1705 579 1736 548 579 548 1705 548 579 487 670 548 548 548 609 457 700 487 609 548 640 518 579 457 1797 548 1736 518 579 548 640 487 609 518 1736 548 1675 579 1705 548 579 579 579 518 1736 487 1736 579 1736 518 42879 9014 2254 579 96020 9045 2254 548 96020 8953 2345 579

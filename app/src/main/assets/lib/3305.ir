@@ -1,0 +1,32 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Vol up
+type: parsed
+protocol: NECext
+address: 01 F1 00 00
+command: 53 AC 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 01 F1 00 00
+command: 55 AA 00 00
+#
+name: Power off
+type: parsed
+protocol: NECext
+address: 01 F1 00 00
+command: 59 A6 00 00
+#
+name: Power on
+type: parsed
+protocol: NECext
+address: 01 F1 00 00
+command: 5A A5 00 00
+#
+name: Vol dn
+type: parsed
+protocol: NECext
+address: 01 F1 00 00
+command: 5D A2 00 00

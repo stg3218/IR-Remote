@@ -1,0 +1,20 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power on
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 21 DE 00 00
+#
+name: AM/FM
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 22 DD 00 00
+#
+name: Power off
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 22 DD 00 00

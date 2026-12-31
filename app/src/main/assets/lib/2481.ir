@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power off
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 305 274 122 396 213 21257 152 54938 518 457 244 35692 8710 4385 548 579 518 579 518 579 548 548 518 609 518 579 548 548 518 609 518 1644 518 1705 518 548 548 579 518 1675 548 1644 518 1675 518 1644 548 1675 518 609 518 548 548 579 518 1644 548 579 518 609 518 1644 518 609 518 1644 518 1705 518 1675 518 579 518 1675 518 1644 548 579 518 40960 8710 2193 518
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 00 F3 00 00
+command: 8B 74 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 00 F3 00 00
+command: 90 6F 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 00 F3 00 00
+command: 8A 75 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 00 F3 00 00
+command: 93 6C 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 00 F3 00 00
+command: 88 77 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 00 F3 00 00
+command: 8F 70 00 00

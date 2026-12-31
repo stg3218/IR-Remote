@@ -1,0 +1,458 @@
+Filetype: IR signals file
+Version: 1
+#
+name: S-VID-1
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 00 FF 00 00
+#
+name: SIBILANT FILTERS
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 00 FF 00 00
+#
+name: MOVIE 70MM
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 02 FD 00 00
+#
+name: MOVIE 70MM WIDE
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 02 FD 00 00
+#
+name: ROCK
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 03 FC 00 00
+#
+name: S-VID-2
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 04 FB 00 00
+#
+name: RE-EQ FILTERS
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 04 FB 00 00
+#
+name: MOVIE 70MM 2
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 06 F9 00 00
+#
+name: MOVIE 35MM
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 06 F9 00 00
+#
+name: 70MM
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 06 F9 00 00
+#
+name: POPULAR
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 07 F8 00 00
+#
+name: POP
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 07 F8 00 00
+#
+name: VCR
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 08 F7 00 00
+#
+name: STEREO BYPASS
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 08 F7 00 00
+#
+name: PRO LOGIC
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 0A F5 00 00
+#
+name: THX
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 0A F5 00 00
+#
+name: PRO LOGC
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 0A F5 00 00
+#
+name: JAZZ
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 0B F4 00 00
+#
+name: MONO ENHANCE
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 0E F1 00 00
+#
+name: PRO LOGIC 2
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 0E F1 00 00
+#
+name: CLASSICAL
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 0F F0 00 00
+#
+name: CHAMBER
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 0F F0 00 00
+#
+name: CLAS
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 0F F0 00 00
+#
+name: MONO ENHANCE 2
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 12 ED 00 00
+#
+name: BYPASS
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 13 EC 00 00
+#
+name: ORCHESTRA
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 13 EC 00 00
+#
+name: ORCH
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 13 EC 00 00
+#
+name: SRND OFF
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 13 EC 00 00
+#
+name: BACK LEVEL ^
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 18 E7 00 00
+#
+name: REAR VOL+
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 18 E7 00 00
+#
+name: MASTER VOLUME V
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 19 E6 00 00
+#
+name: MASTER LEVEL V
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 19 E6 00 00
+#
+name: Vol dn
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 19 E6 00 00
+#
+name: SOURCE ^
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 40 BF 00 00
+#
+name: PAN CTR
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 40 BF 00 00
+#
+name: PAN CENTER
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 40 BF 00 00
+#
+name: LV
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 41 BE 00 00
+#
+name: INPUT CALIBRATE <
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 41 BE 00 00
+#
+name: SOURCE V
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 43 BC 00 00
+#
+name: PAN V
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 43 BC 00 00
+#
+name: DELAY ^
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 44 BB 00 00
+#
+name: SOURCE ^ 2
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 44 BB 00 00
+#
+name: AUX 1
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 45 BA 00 00
+#
+name: AUTO
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 45 BA 00 00
+#
+name: CD
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 45 BA 00 00
+#
+name: DELAY V
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 47 B8 00 00
+#
+name: SOURCE V 2
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 47 B8 00 00
+#
+name: BASS EQ ^
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 48 B7 00 00
+#
+name: DELAY ^ 2
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 48 B7 00 00
+#
+name: SIB
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 48 B7 00 00
+#
+name: BASS +
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 48 B7 00 00
+#
+name: AUX 2
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 49 B6 00 00
+#
+name: INPUT CALIBRATE >
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 49 B6 00 00
+#
+name: AUX
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 49 B6 00 00
+#
+name: BASS EQ V
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 4B B4 00 00
+#
+name: DELAY V 2
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 4B B4 00 00
+#
+name: BYPASS 2
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 4B B4 00 00
+#
+name: BASS -
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 4B B4 00 00
+#
+name: CTR ON
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 4C B3 00 00
+#
+name: CNTR ON
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 4C B3 00 00
+#
+name: BOOST
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 4F B0 00 00
+#
+name: CNTR+
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 4F B0 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 50 AF 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 51 AE 00 00
+#
+name: HI FREQ
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 53 AC 00 00
+#
+name: PANEL LIGHTS
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 53 AC 00 00
+#
+name: RE-EQ
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 53 AC 00 00
+#
+name: BACK LEVEL REF
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 56 A9 00 00
+#
+name: REF
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 56 A9 00 00
+#
+name: MASTER VOLUME ^
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 58 A7 00 00
+#
+name: MASTER LEVEL ^
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 58 A7 00 00
+#
+name: Vol up
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 58 A7 00 00
+#
+name: BACK LEVEL V
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 5A A5 00 00
+#
+name: REAR VOL-
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 5A A5 00 00
+#
+name: SIBILANT
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 5F A0 00 00
+#
+name: PAN ^
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 5F A0 00 00

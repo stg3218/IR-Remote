@@ -1,0 +1,38 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 84 52 00 00
+command: 32 CD 00 00
+#
+name: Brighter
+type: parsed
+protocol: NECext
+address: 84 52 00 00
+command: 50 AF 00 00
+#
+name: Dimmer
+type: parsed
+protocol: NECext
+address: 84 52 00 00
+command: 74 8B 00 00
+#
+name: Colder
+type: parsed
+protocol: NECext
+address: 84 52 00 00
+command: 44 BB 00 00
+#
+name: Warmer
+type: parsed
+protocol: NECext
+address: 84 52 00 00
+command: 60 9F 00 00
+#
+name: Night
+type: parsed
+protocol: NECext
+address: 84 52 00 00
+command: 58 A7 00 00

@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: REPLAY
+type: parsed
+protocol: JVC
+address: B3 00 00 00
+command: B3 00 00 00
+#
+name: ON SCREEN
+type: parsed
+protocol: JVC
+address: B3 00 00 00
+command: B5 00 00 00
+#
+name: VIDEO INTRO
+type: parsed
+protocol: JVC
+address: B3 00 00 00
+command: B6 00 00 00
+#
+name: HIGHLIGHT
+type: parsed
+protocol: JVC
+address: B3 00 00 00
+command: B9 00 00 00
+#
+name: B. MARK
+type: parsed
+protocol: JVC
+address: B3 00 00 00
+command: BA 00 00 00
+#
+name: B. SEARCH
+type: parsed
+protocol: JVC
+address: B3 00 00 00
+command: BB 00 00 00
+#
+name: BOOK DIGEST
+type: parsed
+protocol: JVC
+address: B3 00 00 00
+command: BC 00 00 00

@@ -1,0 +1,32 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power off
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 8C 00 00 00
+#
+name: Low
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 88 00 00 00
+#
+name: Medium
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 88 00 00 00
+#
+name: High
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 88 00 00 00
+#
+name: Oscillate
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 86 00 00 00

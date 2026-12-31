@@ -1,0 +1,152 @@
+Filetype: IR signals file
+Version: 1
+#
+name: but 8
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 04 00 00 00
+#
+name: but 9
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 05 00 00 00
+#
+name: tv/video
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 09 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 0B 00 00 00
+#
+name: but 10
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 0C 00 00 00
+#
+name: but 1
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 0D 00 00 00
+#
+name: but 2
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 0E 00 00 00
+#
+name: but 3
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 0F 00 00 00
+#
+name: AGAIN
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 10 00 00 00
+#
+name: timer
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 11 00 00 00
+#
+name: Vol up
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 12 00 00 00
+#
+name: Vol dn
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 15 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 17 00 00 00
+#
+name: Ch prev
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 18 00 00 00
+#
+name: Ch next
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 19 00 00 00
+#
+name: but 4
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 1C 00 00 00
+#
+name: but 5
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 1D 00 00 00
+#
+name: but 6
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 1E 00 00 00
+#
+name: but 7
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 1F 00 00 00
+#
+name: ENTER
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 44 00 00 00
+#
+name: MENU
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 53 00 00 00
+#
+name: krasn
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 5B 00 00 00
+#
+name: zelen
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 5C 00 00 00
+#
+name: jolt
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 5D 00 00 00
+#
+name: zelen 2
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 5E 00 00 00

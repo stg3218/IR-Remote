@@ -1,0 +1,12 @@
+#
+name: 824
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 12 00 00 00
+#
+name: 824
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1E 00 00 00

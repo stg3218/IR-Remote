@@ -1,0 +1,206 @@
+Filetype: IR signals file
+Version: 1
+#
+name: NUM 1
+type: parsed
+protocol: NEC
+address: 8B 00 00 00
+command: 80 00 00 00
+#
+name: NUM 2
+type: parsed
+protocol: NEC
+address: 8B 00 00 00
+command: 81 00 00 00
+#
+name: NUM 3
+type: parsed
+protocol: NEC
+address: 8B 00 00 00
+command: 82 00 00 00
+#
+name: NUM 4
+type: parsed
+protocol: NEC
+address: 8B 00 00 00
+command: 83 00 00 00
+#
+name: NUM 5
+type: parsed
+protocol: NEC
+address: 8B 00 00 00
+command: 84 00 00 00
+#
+name: NUM 6
+type: parsed
+protocol: NEC
+address: 8B 00 00 00
+command: 85 00 00 00
+#
+name: NUM 7
+type: parsed
+protocol: NEC
+address: 8B 00 00 00
+command: 86 00 00 00
+#
+name: NUM 8
+type: parsed
+protocol: NEC
+address: 8B 00 00 00
+command: 87 00 00 00
+#
+name: NUM 9
+type: parsed
+protocol: NEC
+address: 8B 00 00 00
+command: 88 00 00 00
+#
+name: NUM +10
+type: parsed
+protocol: NEC
+address: 8B 00 00 00
+command: 89 00 00 00
+#
+name: NUM 0
+type: parsed
+protocol: NEC
+address: 8B 00 00 00
+command: 8A 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 8B 00 00 00
+command: 8E 00 00 00
+#
+name: PLAY
+type: parsed
+protocol: NEC
+address: 8B 00 00 00
+command: 90 00 00 00
+#
+name: PLAY 2
+type: parsed
+protocol: NEC
+address: 8B 00 00 00
+command: 91 00 00 00
+#
+name: STOP
+type: parsed
+protocol: NEC
+address: 8B 00 00 00
+command: 92 00 00 00
+#
+name: NEXT
+type: parsed
+protocol: NEC
+address: 8B 00 00 00
+command: 93 00 00 00
+#
+name: PREVIOUS
+type: parsed
+protocol: NEC
+address: 8B 00 00 00
+command: 94 00 00 00
+#
+name: RECORD
+type: parsed
+protocol: NEC
+address: 8B 00 00 00
+command: 95 00 00 00
+#
+name: DISPLAY
+type: parsed
+protocol: NEC
+address: 8B 00 00 00
+command: 96 00 00 00
+#
+name: RANDOM
+type: parsed
+protocol: NEC
+address: 8B 00 00 00
+command: 97 00 00 00
+#
+name: EDIT
+type: parsed
+protocol: NEC
+address: 8B 00 00 00
+command: 9F 00 00 00
+#
+name: Vol up
+type: parsed
+protocol: NEC
+address: 8B 00 00 00
+command: C0 00 00 00
+#
+name: Vol dn
+type: parsed
+protocol: NEC
+address: 8B 00 00 00
+command: C1 00 00 00
+#
+name: SRC PHONO LINE
+type: parsed
+protocol: NEC
+address: 8B 00 00 00
+command: C2 00 00 00
+#
+name: VOL MUTE
+type: parsed
+protocol: NEC
+address: 8B 00 00 00
+command: C4 00 00 00
+#
+name: PROG
+type: parsed
+protocol: NEC
+address: 8B 00 00 00
+command: C9 00 00 00
+#
+name: CLEAR
+type: parsed
+protocol: NEC
+address: 8B 00 00 00
+command: CA 00 00 00
+#
+name: AGAIN
+type: parsed
+protocol: NEC
+address: 8B 00 00 00
+command: CB 00 00 00
+#
+name: CD PLAY DISC1
+type: parsed
+protocol: NEC
+address: 8B 00 00 00
+command: CD 00 00 00
+#
+name: CD PLAY DISC2
+type: parsed
+protocol: NEC
+address: 8B 00 00 00
+command: CE 00 00 00
+#
+name: CD PLAY DISC3
+type: parsed
+protocol: NEC
+address: 8B 00 00 00
+command: CF 00 00 00
+#
+name: SRC CD
+type: parsed
+protocol: NEC
+address: 8B 00 00 00
+command: D1 00 00 00
+#
+name: SRC TAPE
+type: parsed
+protocol: NEC
+address: 8B 00 00 00
+command: D2 00 00 00
+#
+name: SRC TUNER
+type: parsed
+protocol: NEC
+address: 8B 00 00 00
+command: D3 00 00 00

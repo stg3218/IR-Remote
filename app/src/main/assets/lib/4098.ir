@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: raw
+frequency: 38700
+duty_cycle: 0.330000
+data: 8820 4410 490 2205 490 4410 490 2205 490 4410 490 2205 490 2205 490 2205 490 2205 490 2205 490 2205 490 2205 490 2205 490 2205 490 4410 490 4410 490 2205 490
+#
+name: Ch next
+type: raw
+frequency: 38700
+duty_cycle: 0.330000
+data: 8820 4410 490 4410 490 4410 490 2205 490 4410 490 2205 490 2205 490 2205 490 2205 490 2205 490 2205 490 2205 490 2205 490 4410 490 2205 490 4410 490 2205 490
+#
+name: Ch prev
+type: raw
+frequency: 38700
+duty_cycle: 0.330000
+data: 8820 4410 490 2205 490 2205 490 4410 490 4410 490 2205 490 2205 490 2205 490 2205 490 2205 490 2205 490 2205 490 2205 490 2205 490 2205 490 4410 490 2205 490
+#
+name: Power off
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 0C 00 00 00
+#
+name: Code 12
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 0C 00 00 00
+#
+name: Vol up
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 10 00 00 00
+#
+name: Vol dn
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 11 00 00 00
+#
+name: ENTER/OK
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 2E 00 00 00
+#
+name: Power on
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 3F 00 00 00
+#
+name: SWAP
+type: parsed
+protocol: RC5X
+address: 00 00 00 00
+command: 4B 00 00 00

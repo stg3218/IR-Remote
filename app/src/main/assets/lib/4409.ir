@@ -1,0 +1,614 @@
+Filetype: IR signals file
+Version: 1
+#
+name: TUNER PRESET ->
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 00 FF 00 00
+#
+name: TUNER PRESET UP
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 00 FF 00 00
+#
+name: TUNER PRESET <-
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 01 FE 00 00
+#
+name: TUNER PRESET DOWN
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 01 FE 00 00
+#
+name: MASTER VOL ^
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 02 FD 00 00
+#
+name: Vol up
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 02 FD 00 00
+#
+name: MASTER VOL V
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 03 FC 00 00
+#
+name: Vol dn
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 03 FC 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 04 FB 00 00
+#
+name: AUDIO MUTING
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 05 FA 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 05 FA 00 00
+#
+name: TAPE-2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 07 F8 00 00
+#
+name: Code 7
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 07 F8 00 00
+#
+name: TAPE 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 07 F8 00 00
+#
+name: TAPE-1
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 08 F7 00 00
+#
+name: Code 8
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 08 F7 00 00
+#
+name: TAPE 1
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 08 F7 00 00
+#
+name: CD
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 09 F6 00 00
+#
+name: Code 9
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 09 F6 00 00
+#
+name: PHONO
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0A F5 00 00
+#
+name: Code 10
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0A F5 00 00
+#
+name: TUNER
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0B F4 00 00
+#
+name: Code 11
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0B F4 00 00
+#
+name: VCR-2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0D F2 00 00
+#
+name: Code 13
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0D F2 00 00
+#
+name: VIDEO 3
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0D F2 00 00
+#
+name: VCR-1
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0E F1 00 00
+#
+name: Code 14
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0E F1 00 00
+#
+name: VIDEO 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0E F1 00 00
+#
+name: VDP-1
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0F F0 00 00
+#
+name: Code 15
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0F F0 00 00
+#
+name: VIDEO 1
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0F F0 00 00
+#
+name: DECK-B STOP []
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 13 EC 00 00
+#
+name: DECKB STOP []
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 13 EC 00 00
+#
+name: DECK-B PLAY >
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 15 EA 00 00
+#
+name: DECKB PLAY >
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 15 EA 00 00
+#
+name: DECK-B PLAY REV <
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 16 E9 00 00
+#
+name: DECKB REV PLAY <
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 16 E9 00 00
+#
+name: DECK-B REC/PAUSE
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 18 E7 00 00
+#
+name: DECKB REC/PAUSE
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 18 E7 00 00
+#
+name: DECK-B FFWD >>
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 19 E6 00 00
+#
+name: DECKB >>
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 19 E6 00 00
+#
+name: DECK-B REW <<
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 1A E5 00 00
+#
+name: DECKB <<
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 1A E5 00 00
+#
+name: CD PLAY >
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 1B E4 00 00
+#
+name: CD STOP []
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 1C E3 00 00
+#
+name: CD SCAN FWD >>
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 1D E2 00 00
+#
+name: CD >>
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 1D E2 00 00
+#
+name: CD SCAN REV <<
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 1E E1 00 00
+#
+name: CD <<
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 1E E1 00 00
+#
+name: CD PAUSE
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 1F E0 00 00
+#
+name: REAR UP
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 42 BD 00 00
+#
+name: REAR LEVEL UP
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 42 BD 00 00
+#
+name: REAR DOWN
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 43 BC 00 00
+#
+name: REAR LEVEL DOWN
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 43 BC 00 00
+#
+name: TUNER CLASS
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 4A B5 00 00
+#
+name: SURROUND MODE
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 4C B3 00 00
+#
+name: DECK-A STOP []
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 4D B2 00 00
+#
+name: DECKA STOP []
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 4D B2 00 00
+#
+name: DECK-A PLAY >
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 4E B1 00 00
+#
+name: DECKA PLAY >
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 4E B1 00 00
+#
+name: DECK-A PLAY REV <
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 4F B0 00 00
+#
+name: DECKA REV PLAY <
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 4F B0 00 00
+#
+name: DECK-A REC/PAUSE
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 50 AF 00 00
+#
+name: DECKA REC/PAUSE
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 50 AF 00 00
+#
+name: DECK-A FFWD >>
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 51 AE 00 00
+#
+name: DECKA >>
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 51 AE 00 00
+#
+name: DECK-A REW <<
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 52 AD 00 00
+#
+name: DECKA <<
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 52 AD 00 00
+#
+name: SURROUND DELAY TIME
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 53 AC 00 00
+#
+name: DELAY TIME
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 53 AC 00 00
+#
+name: MAIN (SPEAKERS)
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 59 A6 00 00
+#
+name: B SUB ROOM REMOTE
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 5A A5 00 00
+#
+name: CD DISC
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 5C A3 00 00
+#
+name: SLEEP
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 5D A2 00 00
+#
+name: PHONO PLAY/REJECT
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 5F A0 00 00
+#
+name: CENTER UP
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 80 7F 00 00
+#
+name: CENTER LEVEL UP
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 80 7F 00 00
+#
+name: CENTER DOWN
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 81 7E 00 00
+#
+name: CENTER LEVEL DOWN
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 81 7E 00 00
+#
+name: CURSOR ^
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 82 7D 00 00
+#
+name: CURSOR V
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 83 7C 00 00
+#
+name: CURSOR <
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 84 7B 00 00
+#
+name: CURSOR >
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 85 7A 00 00
+#
+name: DIMMER (SPEAKERS)
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 95 6A 00 00
+#
+name: ENTER/ESCAPE
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 97 68 00 00
+#
+name: CENTER ON/OFF
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 98 67 00 00
+#
+name: CENTER MODE
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 99 66 00 00
+#
+name: SURROUND TEST
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9A 65 00 00
+#
+name: TEST
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9A 65 00 00
+#
+name: VDP-2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9F 60 00 00
+#
+name: Code 159
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9F 60 00 00
+#
+name: VIDEO 4
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9F 60 00 00
+#
+name: B SUB ROOM CD
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: B SUB ROOM PHONO
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: B SUB ROOM TAPE 1
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: B SUB ROOM TAPE 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: B SUB ROOM TUNER
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: B SUB ROOM VIDEO 1
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: B SUB ROOM VIDEO 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: B SUB ROOM VIDEO 3
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: B SUB ROOM VIDEO 4
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00

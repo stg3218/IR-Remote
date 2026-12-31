@@ -1,0 +1,38 @@
+Filetype: IR signals file
+Version: 1
+#
+name: SEARCH +
+type: parsed
+protocol: RC5
+address: 14 00 00 00
+command: 10 00 00 00
+#
+name: SEARCH -
+type: parsed
+protocol: RC5
+address: 14 00 00 00
+command: 11 00 00 00
+#
+name: FM/AM
+type: parsed
+protocol: RC5
+address: 14 00 00 00
+command: 1C 00 00 00
+#
+name: TUNER
+type: parsed
+protocol: RC5
+address: 14 00 00 00
+command: 2B 00 00 00
+#
+name: PRESET -
+type: parsed
+protocol: RC5
+address: 14 00 00 00
+command: 3C 00 00 00
+#
+name: PRESET +
+type: parsed
+protocol: RC5
+address: 14 00 00 00
+command: 3F 00 00 00

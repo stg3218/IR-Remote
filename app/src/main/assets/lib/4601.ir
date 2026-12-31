@@ -1,0 +1,188 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Code 54
+type: parsed
+protocol: Pioneer
+address: AF 00 00 00
+command: 36 00 00 00
+#
+name: Code 99
+type: parsed
+protocol: Pioneer
+address: AF 00 00 00
+command: 63 00 00 00
+#
+name: Code 100
+type: parsed
+protocol: Pioneer
+address: AF 00 00 00
+command: 64 00 00 00
+#
+name: Code 107
+type: parsed
+protocol: Pioneer
+address: AF 00 00 00
+command: 6B 00 00 00
+#
+name: Code 109
+type: parsed
+protocol: Pioneer
+address: AF 00 00 00
+command: 6D 00 00 00
+#
+name: Code 122
+type: parsed
+protocol: Pioneer
+address: AF 00 00 00
+command: 7A 00 00 00
+#
+name: Code 124
+type: parsed
+protocol: Pioneer
+address: AF 00 00 00
+command: 7C 00 00 00
+#
+name: Code 160
+type: parsed
+protocol: Pioneer
+address: AF 00 00 00
+command: A0 00 00 00
+#
+name: Code 161
+type: parsed
+protocol: Pioneer
+address: AF 00 00 00
+command: A1 00 00 00
+#
+name: Code 162
+type: parsed
+protocol: Pioneer
+address: AF 00 00 00
+command: A2 00 00 00
+#
+name: Code 163
+type: parsed
+protocol: Pioneer
+address: AF 00 00 00
+command: A3 00 00 00
+#
+name: Code 164
+type: parsed
+protocol: Pioneer
+address: AF 00 00 00
+command: A4 00 00 00
+#
+name: Code 165
+type: parsed
+protocol: Pioneer
+address: AF 00 00 00
+command: A5 00 00 00
+#
+name: Code 166
+type: parsed
+protocol: Pioneer
+address: AF 00 00 00
+command: A6 00 00 00
+#
+name: Code 167
+type: parsed
+protocol: Pioneer
+address: AF 00 00 00
+command: A7 00 00 00
+#
+name: Code 168
+type: parsed
+protocol: Pioneer
+address: AF 00 00 00
+command: A8 00 00 00
+#
+name: Code 169
+type: parsed
+protocol: Pioneer
+address: AF 00 00 00
+command: A9 00 00 00
+#
+name: Code 180
+type: parsed
+protocol: Pioneer
+address: AF 00 00 00
+command: B4 00 00 00
+#
+name: Code 181
+type: parsed
+protocol: Pioneer
+address: AF 00 00 00
+command: B5 00 00 00
+#
+name: Code 183
+type: parsed
+protocol: Pioneer
+address: AF 00 00 00
+command: B7 00 00 00
+#
+name: Code 184
+type: parsed
+protocol: Pioneer
+address: AF 00 00 00
+command: B8 00 00 00
+#
+name: Code 185
+type: parsed
+protocol: Pioneer
+address: AF 00 00 00
+command: B9 00 00 00
+#
+name: Code 188
+type: parsed
+protocol: Pioneer
+address: AF 00 00 00
+command: BC 00 00 00
+#
+name: Code 190
+type: parsed
+protocol: Pioneer
+address: AF 00 00 00
+command: BE 00 00 00
+#
+name: Code 191
+type: parsed
+protocol: Pioneer
+address: AF 00 00 00
+command: BF 00 00 00
+#
+name: Code 227
+type: parsed
+protocol: Pioneer
+address: AF 00 00 00
+command: E3 00 00 00
+#
+name: Code 229
+type: parsed
+protocol: Pioneer
+address: AF 00 00 00
+command: E5 00 00 00
+#
+name: Code 239
+type: parsed
+protocol: Pioneer
+address: AF 00 00 00
+command: EF 00 00 00
+#
+name: Code 242
+type: parsed
+protocol: Pioneer
+address: AF 00 00 00
+command: F2 00 00 00
+#
+name: Code 243
+type: parsed
+protocol: Pioneer
+address: AF 00 00 00
+command: F3 00 00 00
+#
+name: Code 244
+type: parsed
+protocol: Pioneer
+address: AF 00 00 00
+command: F4 00 00 00

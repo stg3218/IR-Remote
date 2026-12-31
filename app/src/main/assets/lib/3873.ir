@@ -1,0 +1,92 @@
+Filetype: IR signals file
+Version: 1
+#
+name: ZONE B VIDEO 1
+type: parsed
+protocol: NECext
+address: B8 04 00 00
+command: 00 FF 00 00
+#
+name: ZONE B VIDEO 2
+type: parsed
+protocol: NECext
+address: B8 04 00 00
+command: 01 FE 00 00
+#
+name: ZONE B VIDEO 3
+type: parsed
+protocol: NECext
+address: B8 04 00 00
+command: 02 FD 00 00
+#
+name: ZONE B VIDEO 4
+type: parsed
+protocol: NECext
+address: B8 04 00 00
+command: 03 FC 00 00
+#
+name: ZONE B TUNER
+type: parsed
+protocol: NECext
+address: B8 04 00 00
+command: 05 FA 00 00
+#
+name: ZONE B CD 1
+type: parsed
+protocol: NECext
+address: B8 04 00 00
+command: 06 F9 00 00
+#
+name: ZONE B TAPE 1
+type: parsed
+protocol: NECext
+address: B8 04 00 00
+command: 07 F8 00 00
+#
+name: Code 22
+type: parsed
+protocol: NECext
+address: B8 04 00 00
+command: 16 E9 00 00
+#
+name: Code 23
+type: parsed
+protocol: NECext
+address: B8 04 00 00
+command: 17 E8 00 00
+#
+name: Code 24
+type: parsed
+protocol: NECext
+address: B8 04 00 00
+command: 18 E7 00 00
+#
+name: Code 27
+type: parsed
+protocol: NECext
+address: B8 04 00 00
+command: 1B E4 00 00
+#
+name: Code 73
+type: parsed
+protocol: NECext
+address: B8 04 00 00
+command: 49 B6 00 00
+#
+name: Code 74
+type: parsed
+protocol: NECext
+address: B8 04 00 00
+command: 4A B5 00 00
+#
+name: Code 131
+type: parsed
+protocol: NECext
+address: B8 04 00 00
+command: 83 7C 00 00
+#
+name: Code 139
+type: parsed
+protocol: NECext
+address: B8 04 00 00
+command: 8B 74 00 00

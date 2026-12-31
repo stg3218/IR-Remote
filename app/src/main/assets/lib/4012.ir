@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: CURSOR UPP
+type: parsed
+protocol: Kaseikyo
+address: 91 02 20 00
+command: 20 00 00 00
+#
+name: CURSOR NER
+type: parsed
+protocol: Kaseikyo
+address: 91 02 20 00
+command: 30 00 00 00
+#
+name: GER
+type: parsed
+protocol: Kaseikyo
+address: 91 02 20 00
+command: 40 00 00 00
+#
+name: NSTER
+type: parsed
+protocol: Kaseikyo
+address: 91 02 20 00
+command: 50 00 00 00
+#
+name: LP / SP
+type: parsed
+protocol: Kaseikyo
+address: 91 02 20 00
+command: A0 00 00 00
+#
+name: M (MENY)
+type: parsed
+protocol: Kaseikyo
+address: 91 02 20 01
+command: 60 01 00 00
+#
+name: CURSOR OK
+type: parsed
+protocol: Kaseikyo
+address: 91 02 20 01
+command: 80 01 00 00
+#
+name: SHOWVIEW
+type: parsed
+protocol: Kaseikyo
+address: 91 02 20 01
+command: D0 01 00 00
+#
+name: AV KANALER
+type: parsed
+protocol: Kaseikyo
+address: 91 02 20 01
+command: F0 01 00 00
+#
+name: E (EXIT)
+type: parsed
+protocol: Kaseikyo
+address: 91 02 20 01
+command: 60 02 00 00

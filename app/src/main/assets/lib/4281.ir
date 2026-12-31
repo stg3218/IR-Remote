@@ -1,0 +1,242 @@
+Filetype: IR signals file
+Version: 1
+#
+name: CD PLAY >
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 01 FE 00 00
+#
+name: CD STOP []
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 02 FD 00 00
+#
+name: CD SKIP <<
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 05 FA 00 00
+#
+name: CD SKIP >>
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 06 F9 00 00
+#
+name: CD DISK
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 17 E8 00 00
+#
+name: SLEEP
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 20 DF 00 00
+#
+name: TUNER BANK
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 24 DB 00 00
+#
+name: CD PAUSE
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 4A B5 00 00
+#
+name: DECKA STOP []
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 52 AD 00 00
+#
+name: DECKA PLAY >
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 53 AC 00 00
+#
+name: DECKA REV PLAY <
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 54 AB 00 00
+#
+name: DECKA REC/PAUSE
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 55 AA 00 00
+#
+name: DECKA FF >>
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 56 A9 00 00
+#
+name: DECKA REW <<
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 57 A8 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 80 7F 00 00
+#
+name: CD
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 85 7A 00 00
+#
+name: MASTER VOLUME +
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 88 77 00 00
+#
+name: PHONO
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 89 76 00 00
+#
+name: MASTER VOLUME -
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 8C 73 00 00
+#
+name: TAPE1
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 8D 72 00 00
+#
+name: TAPE2
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 91 6E 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 94 6B 00 00
+#
+name: DECKB REC/PAUSE
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 9A 65 00 00
+#
+name: DECKB PLAY >
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 9C 63 00 00
+#
+name: DECKB FF >>
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 9D 62 00 00
+#
+name: DECKB REW <<
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 9E 61 00 00
+#
+name: DECKB STOP []
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 9F 60 00 00
+#
+name: VIDEO2
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: C0 3F 00 00
+#
+name: VIDEO1
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: C2 3D 00 00
+#
+name: SURROUND MODE
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: CC 33 00 00
+#
+name: TEST
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: CD 32 00 00
+#
+name: SRND CENTER VOL ^
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: D0 2F 00 00
+#
+name: TUNER PRESET -
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: D1 2E 00 00
+#
+name: TUNER PRESET +
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: D2 2D 00 00
+#
+name: SRND CENTER VOL V
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: D5 2A 00 00
+#
+name: SRND REAR VOL ^
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: D6 29 00 00
+#
+name: SRND REAR VOL V
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: D7 28 00 00
+#
+name: DELAY
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: DA 25 00 00
+#
+name: TUNER
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: DD 22 00 00
+#
+name: DECKB REV PLAY <
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: DE 21 00 00

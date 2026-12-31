@@ -1,0 +1,248 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power off
+type: parsed
+protocol: NECext
+address: A7 85 00 00
+command: 01 FE 00 00
+#
+name: Code 1
+type: parsed
+protocol: NECext
+address: A7 85 00 00
+command: 01 FE 00 00
+#
+name: Power on
+type: parsed
+protocol: NECext
+address: A7 85 00 00
+command: 02 FD 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: A7 85 00 00
+command: 03 FC 00 00
+#
+name: IN 1
+type: parsed
+protocol: NECext
+address: A7 85 00 00
+command: 05 FA 00 00
+#
+name: IN 3
+type: parsed
+protocol: NECext
+address: A7 85 00 00
+command: 06 F9 00 00
+#
+name: IN 8
+type: parsed
+protocol: NECext
+address: A7 85 00 00
+command: 07 F8 00 00
+#
+name: IN 2
+type: parsed
+protocol: NECext
+address: A7 85 00 00
+command: 09 F6 00 00
+#
+name: IN 7
+type: parsed
+protocol: NECext
+address: A7 85 00 00
+command: 0B F4 00 00
+#
+name: IN 4
+type: parsed
+protocol: NECext
+address: A7 85 00 00
+command: 0D F2 00 00
+#
+name: Code 13
+type: parsed
+protocol: NECext
+address: A7 85 00 00
+command: 0D F2 00 00
+#
+name: IN 5
+type: parsed
+protocol: NECext
+address: A7 85 00 00
+command: 0F F0 00 00
+#
+name: STATION -
+type: parsed
+protocol: NECext
+address: A7 85 00 00
+command: 17 E8 00 00
+#
+name: STATION +
+type: parsed
+protocol: NECext
+address: A7 85 00 00
+command: 18 E7 00 00
+#
+name: Code 24
+type: parsed
+protocol: NECext
+address: A7 85 00 00
+command: 18 E7 00 00
+#
+name: TUNE -
+type: parsed
+protocol: NECext
+address: A7 85 00 00
+command: 1B E4 00 00
+#
+name: TUNE +
+type: parsed
+protocol: NECext
+address: A7 85 00 00
+command: 1C E3 00 00
+#
+name: Vol dn
+type: parsed
+protocol: NECext
+address: A7 85 00 00
+command: 23 DC 00 00
+#
+name: Vol up
+type: parsed
+protocol: NECext
+address: A7 85 00 00
+command: 24 DB 00 00
+#
+name: Code 36
+type: parsed
+protocol: NECext
+address: A7 85 00 00
+command: 24 DB 00 00
+#
+name: +10
+type: parsed
+protocol: NECext
+address: A7 85 00 00
+command: 29 D6 00 00
+#
+name: ENTER
+type: parsed
+protocol: NECext
+address: A7 85 00 00
+command: 30 CF 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: A7 85 00 00
+command: 31 CE 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: A7 85 00 00
+command: 32 CD 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: A7 85 00 00
+command: 33 CC 00 00
+#
+name: Code 51
+type: parsed
+protocol: NECext
+address: A7 85 00 00
+command: 33 CC 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: A7 85 00 00
+command: 35 CA 00 00
+#
+name: Code 53
+type: parsed
+protocol: NECext
+address: A7 85 00 00
+command: 35 CA 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: A7 85 00 00
+command: 36 C9 00 00
+#
+name: Code 54
+type: parsed
+protocol: NECext
+address: A7 85 00 00
+command: 36 C9 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: A7 85 00 00
+command: 37 C8 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: A7 85 00 00
+command: 39 C6 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: A7 85 00 00
+command: 3A C5 00 00
+#
+name: Code 58
+type: parsed
+protocol: NECext
+address: A7 85 00 00
+command: 3A C5 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: A7 85 00 00
+command: 3B C4 00 00
+#
+name: Code 59
+type: parsed
+protocol: NECext
+address: A7 85 00 00
+command: 3B C4 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: A7 85 00 00
+command: 3E C1 00 00
+#
+name: Code 62
+type: parsed
+protocol: NECext
+address: A7 85 00 00
+command: 3E C1 00 00
+#
+name: IN 6
+type: parsed
+protocol: NECext
+address: A7 85 00 00
+command: 4A B5 00 00
+#
+name: D-IN
+type: parsed
+protocol: NECext
+address: A7 85 00 00
+command: 5A A5 00 00
+#
+name: IN 9
+type: parsed
+protocol: NECext
+address: A7 85 00 00
+command: 6E 91 00 00

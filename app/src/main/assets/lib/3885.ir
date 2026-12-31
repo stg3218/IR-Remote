@@ -1,0 +1,194 @@
+Filetype: IR signals file
+Version: 1
+#
+name: CD REW
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 06 00 00 00
+#
+name: CD FFWD
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 07 00 00 00
+#
+name: CD DISC
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 08 00 00 00
+#
+name: SOURCEDIRECT
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 54 00 00 00
+#
+name: TUNER DOWN
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 8C 00 00 00
+#
+name: PHONO
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 90 00 00 00
+#
+name: TUNER
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 91 00 00 00
+#
+name: CD
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 92 00 00 00
+#
+name: AUX
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 93 00 00 00
+#
+name: TAPE1
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 94 00 00 00
+#
+name: TAPE2MONITOR
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 95 00 00 00
+#
+name: TUNER UP
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 99 00 00 00
+#
+name: Vol dn
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 9A 00 00 00
+#
+name: Vol up
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 9B 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 9C 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 9D 00 00 00
+#
+name: CD STOP
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: C9 00 00 00
+#
+name: CD PLAYPAUSE
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: CB 00 00 00
+#
+name: CD SKIPBACK
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: CE 00 00 00
+#
+name: CD SKIPFORWARD
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: CF 00 00 00
+#
+name: TA LEFT
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: D0 00 00 00
+#
+name: TA RIGHT
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: D1 00 00 00
+#
+name: TA REW
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: D2 00 00 00
+#
+name: TA FFWD
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: D3 00 00 00
+#
+name: TA STOP
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: D5 00 00 00
+#
+name: TB LEFT
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: D8 00 00 00
+#
+name: TB RIGHT
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: D9 00 00 00
+#
+name: TB REW
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: DA 00 00 00
+#
+name: TB FFWD
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: DB 00 00 00
+#
+name: TB PAUSE
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: DC 00 00 00
+#
+name: TB STOP
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: DD 00 00 00
+#
+name: TB REC
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: DE 00 00 00

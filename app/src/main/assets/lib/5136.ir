@@ -1,0 +1,74 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: E7 0A 00 00
+command: 11 EE 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: E7 0A 00 00
+command: 12 ED 00 00
+#
+name: ENTER
+type: parsed
+protocol: NECext
+address: E7 0A 00 00
+command: 13 EC 00 00
+#
+name: input
+type: parsed
+protocol: NECext
+address: E7 0A 00 00
+command: 14 EB 00 00
+#
+name: SETUP
+type: parsed
+protocol: NECext
+address: E7 0A 00 00
+command: 15 EA 00 00
+#
+name: MENU
+type: parsed
+protocol: NECext
+address: E7 0A 00 00
+command: 1B E4 00 00
+#
+name: ENTER 2
+type: parsed
+protocol: NECext
+address: E7 0A 00 00
+command: 1D E2 00 00
+#
+name: UP
+type: parsed
+protocol: NECext
+address: E7 0A 00 00
+command: 40 BF 00 00
+#
+name: DOWN
+type: parsed
+protocol: NECext
+address: E7 0A 00 00
+command: 41 BE 00 00
+#
+name: Vol dn
+type: parsed
+protocol: NECext
+address: E7 0A 00 00
+command: 42 BD 00 00
+#
+name: Vol up
+type: parsed
+protocol: NECext
+address: E7 0A 00 00
+command: 43 BC 00 00
+#
+name: freeze
+type: parsed
+protocol: NECext
+address: E7 0A 00 00
+command: 45 BA 00 00

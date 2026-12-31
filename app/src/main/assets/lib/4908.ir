@@ -1,0 +1,8 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Code 46
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 2E 00 00 00

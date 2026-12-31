@@ -1,0 +1,68 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power off
+type: parsed
+protocol: NECext
+address: CD AC 00 00
+command: 0B FD 00 00
+#
+name: Cool 18
+type: parsed
+protocol: NECext
+address: CD AC 00 00
+command: 15 46 00 00
+#
+name: Cool 20
+type: parsed
+protocol: NECext
+address: CD AC 00 00
+command: 35 46 00 00
+#
+name: Cool 22
+type: parsed
+protocol: NECext
+address: CD AC 00 00
+command: 55 46 00 00
+#
+name: Cool 24
+type: parsed
+protocol: NECext
+address: CD AC 00 00
+command: 75 46 00 00
+#
+name: Cool 26
+type: parsed
+protocol: NECext
+address: CD AC 00 00
+command: 95 46 00 00
+#
+name: Heat 18
+type: parsed
+protocol: NECext
+address: CD AC 00 00
+command: 15 FD 00 00
+#
+name: Heat 20
+type: parsed
+protocol: NECext
+address: CD AC 00 00
+command: 35 FD 00 00
+#
+name: Heat 22
+type: parsed
+protocol: NECext
+address: CD AC 00 00
+command: 55 FD 00 00
+#
+name: Heat 24
+type: parsed
+protocol: NECext
+address: CD AC 00 00
+command: 75 FD 00 00
+#
+name: Heat 26
+type: parsed
+protocol: NECext
+address: CD AC 00 00
+command: 95 FD 00 00

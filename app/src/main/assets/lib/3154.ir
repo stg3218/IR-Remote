@@ -1,0 +1,146 @@
+Filetype: IR signals file
+Version: 1
+#
+name: AUDIO PRIVACY
+type: parsed
+protocol: NECext
+address: 82 13 00 00
+command: 80 7F 00 00
+#
+name: SELF/REMOTE VIEW
+type: parsed
+protocol: NECext
+address: 82 13 00 00
+command: 81 7E 00 00
+#
+name: LEFT
+type: parsed
+protocol: NECext
+address: 82 13 00 00
+command: 83 7C 00 00
+#
+name: UP
+type: parsed
+protocol: NECext
+address: 82 13 00 00
+command: 85 7A 00 00
+#
+name: CONTRAST
+type: parsed
+protocol: NECext
+address: 82 13 00 00
+command: 86 79 00 00
+#
+name: RIGHT
+type: parsed
+protocol: NECext
+address: 82 13 00 00
+command: 87 78 00 00
+#
+name: VIDEO
+type: parsed
+protocol: NECext
+address: 82 13 00 00
+command: 88 77 00 00
+#
+name: ZOOM
+type: parsed
+protocol: NECext
+address: 82 13 00 00
+command: 8A 75 00 00
+#
+name: ENTER
+type: parsed
+protocol: NECext
+address: 82 13 00 00
+command: 8B 74 00 00
+#
+name: SPEAKER PHONE
+type: parsed
+protocol: NECext
+address: 82 13 00 00
+command: 8C 73 00 00
+#
+name: CANCEL
+type: parsed
+protocol: NECext
+address: 82 13 00 00
+command: 8D 72 00 00
+#
+name: DOWN
+type: parsed
+protocol: NECext
+address: 82 13 00 00
+command: 90 6F 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 82 13 00 00
+command: 91 6E 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 82 13 00 00
+command: 92 6D 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 82 13 00 00
+command: 93 6C 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 82 13 00 00
+command: 94 6B 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 82 13 00 00
+command: 95 6A 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 82 13 00 00
+command: 96 69 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 82 13 00 00
+command: 99 66 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 82 13 00 00
+command: 9A 65 00 00
+#
+name: NUMERIC POUND
+type: parsed
+protocol: NECext
+address: 82 13 00 00
+command: 9B 64 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 82 13 00 00
+command: 9C 63 00 00
+#
+name: NUMERIC STAR
+type: parsed
+protocol: NECext
+address: 82 13 00 00
+command: 9D 62 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 82 13 00 00
+command: 9E 61 00 00

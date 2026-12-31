@@ -1,0 +1,32 @@
+Filetype: IR signals file
+Version: 1
+#
+name: LD STOP []
+type: parsed
+protocol: NECext
+address: B6 4B 00 00
+command: 11 EE 00 00
+#
+name: LD PAUSE
+type: parsed
+protocol: NECext
+address: B6 4B 00 00
+command: 12 ED 00 00
+#
+name: LD REW <<
+type: parsed
+protocol: NECext
+address: B6 4B 00 00
+command: 14 EB 00 00
+#
+name: LD FF >>
+type: parsed
+protocol: NECext
+address: B6 4B 00 00
+command: 15 EA 00 00
+#
+name: LD PLAY >
+type: parsed
+protocol: NECext
+address: B6 4B 00 00
+command: 9A 65 00 00

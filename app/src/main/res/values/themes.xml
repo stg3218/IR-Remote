@@ -1,0 +1,6 @@
+<resources>
+    <color name="ink">#101214</color>
+    <style name="AppTheme" parent="android:Theme.Holo.NoActionBar">
+        <item name="android:windowBackground">@color/ink</item>
+    </style>
+</resources>

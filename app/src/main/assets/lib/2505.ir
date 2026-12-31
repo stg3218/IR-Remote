@@ -1,0 +1,104 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 02 00 00 00
+#
+name: Ch prev
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 10 00 00 00
+#
+name: Ch next
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 12 00 00 00
+#
+name: Vol dn
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 0B 00 00 00
+#
+name: Vol up
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 07 00 00 00
+#
+name: Mute
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 0F 00 00 00
+#
+name: Channel 0
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 11 00 00 00
+#
+name: Channel 1
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 04 00 00 00
+#
+name: Channel 2
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 05 00 00 00
+#
+name: Channel 3
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 06 00 00 00
+#
+name: Channel 4
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 08 00 00 00
+#
+name: Channel 5
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 09 00 00 00
+#
+name: Channel 6
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 0A 00 00 00
+#
+name: Channel 7
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 0C 00 00 00
+#
+name: Channel 8
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 0D 00 00 00
+#
+name: Channel 9
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 0E 00 00 00
+#
+name: Input
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 4446 4538 518 1736 487 1705 548 1736 548 548 548 487 609 487 609 487 1035 487 609 1614 518 1705 518 1736 487 609 548 548 579 487 609 518 579 518 579 1614 518 609 487 609 548 548 579 518 579 487 609 518 670 487 579 518 487 1705 518 1736 487 1736 579 1614 609 1614 609 1614 609 1614 518 46868 4568 4446 609 1614 609 1614 518 1705 518 609 487 609 548 548 579 518 579 518 579 1614 518 1705 518 1736 487 609 548 548 579 518 579 518 579 518 579 1644 487 609 487 609 548 548 579 487 609 518 579 518 487 609 487 609 487 1736 579 1614 609 1614 609 1614 609 1614 518 1705 518 1736 487

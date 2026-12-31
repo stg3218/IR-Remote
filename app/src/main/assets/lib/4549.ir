@@ -1,0 +1,332 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 0
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 00 00 00 00
+#
+name: 1
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 01 00 00 00
+#
+name: 2
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 02 00 00 00
+#
+name: 3
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 03 00 00 00
+#
+name: 4
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 04 00 00 00
+#
+name: 5
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 05 00 00 00
+#
+name: 6
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 06 00 00 00
+#
+name: 7
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 07 00 00 00
+#
+name: 8
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 08 00 00 00
+#
+name: 9
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 09 00 00 00
+#
+name: 102ND
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 0A 00 00 00
+#
+name: Power
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 0C 00 00 00
+#
+name: Mute
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 0D 00 00 00
+#
+name: pp
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 0E 00 00 00
+#
+name: MENU
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 0F 00 00 00
+#
+name: Vol up
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 10 00 00 00
+#
+name: Vol dn
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 11 00 00 00
+#
+name: bright+
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 12 00 00 00
+#
+name: bright-
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 13 00 00 00
+#
+name: color+
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 14 00 00 00
+#
+name: color-
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 15 00 00 00
+#
+name: EXIT
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 1D 00 00 00
+#
+name: Ch next
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 20 00 00 00
+#
+name: Ch prev
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 21 00 00 00
+#
+name: tvtxt freeze
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 29 00 00 00
+#
+name: TIME
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 2A 00 00 00
+#
+name: tvtxt large
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 2B 00 00 00
+#
+name: ?
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 2C 00 00 00
+#
+name: tvtxt background
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 2D 00 00 00
+#
+name: teletext+tv
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 2E 00 00 00
+#
+name: REWIND
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 32 00 00 00
+#
+name: FASTFORWARD
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 34 00 00 00
+#
+name: STOP
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 36 00 00 00
+#
+name: RECORD
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 37 00 00 00
+#
+name: ext1
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 38 00 00 00
+#
+name: ext2
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 39 00 00 00
+#
+name: TEXT
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 3C 00 00 00
+#
+name: TV
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 3F 00 00 00
+#
+name: blue+
+type: parsed
+protocol: RC5X
+address: 00 00 00 00
+command: 4D 00 00 00
+#
+name: red-
+type: parsed
+protocol: RC5X
+address: 00 00 00 00
+command: 4E 00 00 00
+#
+name: MENU 2
+type: parsed
+protocol: RC5X
+address: 00 00 00 00
+command: 52 00 00 00
+#
+name: Power off
+type: parsed
+protocol: RC5X
+address: 00 00 00 00
+command: 53 00 00 00
+#
+name: pip
+type: parsed
+protocol: RC5X
+address: 00 00 00 00
+command: 58 00 00 00
+#
+name: pip move
+type: parsed
+protocol: RC5X
+address: 00 00 00 00
+command: 59 00 00 00
+#
+name: pip switch
+type: parsed
+protocol: RC5X
+address: 00 00 00 00
+command: 5A 00 00 00
+#
+name: pip source
+type: parsed
+protocol: RC5X
+address: 00 00 00 00
+command: 5F 00 00 00
+#
+name: pip still
+type: parsed
+protocol: RC5X
+address: 00 00 00 00
+command: 65 00 00 00
+#
+name: pip prog+
+type: parsed
+protocol: RC5X
+address: 00 00 00 00
+command: 66 00 00 00
+#
+name: pip prog-
+type: parsed
+protocol: RC5X
+address: 00 00 00 00
+command: 67 00 00 00
+#
+name: RED
+type: parsed
+protocol: RC5X
+address: 00 00 00 00
+command: 6B 00 00 00
+#
+name: GREEN
+type: parsed
+protocol: RC5X
+address: 00 00 00 00
+command: 6C 00 00 00
+#
+name: YELLOW
+type: parsed
+protocol: RC5X
+address: 00 00 00 00
+command: 6D 00 00 00
+#
+name: BLUE
+type: parsed
+protocol: RC5X
+address: 00 00 00 00
+command: 6E 00 00 00
+#
+name: tvtxt index
+type: parsed
+protocol: RC5X
+address: 00 00 00 00
+command: 6F 00 00 00
+#
+name: SAT
+type: parsed
+protocol: RC5X
+address: 00 00 00 00
+command: 76 00 00 00

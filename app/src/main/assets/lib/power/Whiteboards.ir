@@ -1,0 +1,30 @@
+#
+name: 2052,2053
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 18 00 00 00
+#
+name: 2049
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 52 00 00 00
+#
+name: 2050
+type: parsed
+protocol: RC6
+address: 00 00 00 00
+command: 0C 00 00 00
+#
+name: 2051
+type: parsed
+protocol: NECext
+address: 33 FF 00 00
+command: 00 FF 00 00
+#
+name: 2054
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 81 00 00 00

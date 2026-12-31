@@ -1,0 +1,8 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Code 255
+type: parsed
+protocol: NECext
+address: 30 CE 00 00
+command: FF 00 00 00

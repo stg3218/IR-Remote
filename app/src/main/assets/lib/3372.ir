@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: COMPOSITE 1
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 01 FE 00 00
+#
+name: MENU
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 02 FD 00 00
+#
+name: VIDEO 1
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 05 FA 00 00
+#
+name: COMPOSITE 3
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 09 F6 00 00
+#
+name: HELP
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 0A F5 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 0D F2 00 00
+#
+name: FREEZE
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 0E F1 00 00
+#
+name: COMPOSITE 2
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 15 EA 00 00
+#
+name: VIDEO 2
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 16 E9 00 00
+#
+name: Power 2
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 17 E8 00 00

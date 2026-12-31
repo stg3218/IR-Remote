@@ -1,0 +1,8 @@
+Filetype: IR signals file
+Version: 1
+#
+name: SFC
+type: parsed
+protocol: Kaseikyo
+address: A0 02 20 02
+command: 31 00 00 00

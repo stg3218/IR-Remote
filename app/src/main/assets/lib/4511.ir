@@ -1,0 +1,404 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 0
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 00 00 00 00
+#
+name: Code 0
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 00 00 00 00
+#
+name: 1
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 01 00 00 00
+#
+name: Code 1
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 01 00 00 00
+#
+name: 2
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 02 00 00 00
+#
+name: Code 2
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 02 00 00 00
+#
+name: 3
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 03 00 00 00
+#
+name: Code 3
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 03 00 00 00
+#
+name: 4
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 04 00 00 00
+#
+name: Code 4
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 04 00 00 00
+#
+name: 5
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 05 00 00 00
+#
+name: Code 5
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 05 00 00 00
+#
+name: 6
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 06 00 00 00
+#
+name: Code 6
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 06 00 00 00
+#
+name: 7
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 07 00 00 00
+#
+name: Code 7
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 07 00 00 00
+#
+name: 8
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 08 00 00 00
+#
+name: Code 8
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 08 00 00 00
+#
+name: 9
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 09 00 00 00
+#
+name: Code 9
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 09 00 00 00
+#
+name: Power
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 0C 00 00 00
+#
+name: Code 12
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 0C 00 00 00
+#
+name: Mute
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 0D 00 00 00
+#
+name: Code 13
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 0D 00 00 00
+#
+name: EXIT
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 0F 00 00 00
+#
+name: Code 15
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 0F 00 00 00
+#
+name: STATUS
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 0F 00 00 00
+#
+name: Vol up
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 10 00 00 00
+#
+name: Code 16
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 10 00 00 00
+#
+name: Vol dn
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 11 00 00 00
+#
+name: Code 17
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 11 00 00 00
+#
+name: TV GUIDE + UP
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 1C 00 00 00
+#
+name: Code 28
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 1C 00 00 00
+#
+name: UP
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 1C 00 00 00
+#
+name: DOWN
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 1D 00 00 00
+#
+name: Code 29
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 1D 00 00 00
+#
+name: TV GUIDE + DOWN
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 1D 00 00 00
+#
+name: Ch next
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 20 00 00 00
+#
+name: Code 32
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 20 00 00 00
+#
+name: Ch prev
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 21 00 00 00
+#
+name: Code 33
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 21 00 00 00
+#
+name: A/CH
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 22 00 00 00
+#
+name: Code 34
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 22 00 00 00
+#
+name: ALT. AUDIO
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 23 00 00 00
+#
+name: Code 35
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 23 00 00 00
+#
+name: SLEEP
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 26 00 00 00
+#
+name: Code 38
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 26 00 00 00
+#
+name: RIGHT
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 2B 00 00 00
+#
+name: Code 43
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 2B 00 00 00
+#
+name: LEFT
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 2C 00 00 00
+#
+name: Code 44
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 2C 00 00 00
+#
+name: M
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 2E 00 00 00
+#
+name: Code 46
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 2E 00 00 00
+#
+name: MENU
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 2E 00 00 00
+#
+name: TV GUIDE + SETUP
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 2E 00 00 00
+#
+name: GREEN
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 2F 00 00 00
+#
+name: Code 47
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 2F 00 00 00
+#
+name: RED
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 36 00 00 00
+#
+name: Code 54
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 36 00 00 00
+#
+name: YELLOW
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 37 00 00 00
+#
+name: Code 55
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 37 00 00 00
+#
+name: EXT. INPUT
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 38 00 00 00
+#
+name: Code 56
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 38 00 00 00
+#
+name: BLUE
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 3A 00 00 00
+#
+name: Code 58
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 3A 00 00 00
+#
+name: DTV FREEZE
+type: parsed
+protocol: RC5X
+address: 00 00 00 00
+command: 5D 00 00 00
+#
+name: Code 93
+type: parsed
+protocol: RC5X
+address: 00 00 00 00
+command: 5D 00 00 00

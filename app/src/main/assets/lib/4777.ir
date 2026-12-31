@@ -1,0 +1,80 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Code 130
+type: parsed
+protocol: Samsung32
+address: 02 00 00 00
+command: 82 00 00 00
+#
+name: Code 131
+type: parsed
+protocol: Samsung32
+address: 02 00 00 00
+command: 83 00 00 00
+#
+name: Code 132
+type: parsed
+protocol: Samsung32
+address: 02 00 00 00
+command: 84 00 00 00
+#
+name: Code 133
+type: parsed
+protocol: Samsung32
+address: 02 00 00 00
+command: 85 00 00 00
+#
+name: FORWARD 1
+type: parsed
+protocol: Samsung32
+address: 02 00 00 00
+command: 86 00 00 00
+#
+name: Code 135
+type: parsed
+protocol: Samsung32
+address: 02 00 00 00
+command: 87 00 00 00
+#
+name: FORWARD 3
+type: parsed
+protocol: Samsung32
+address: 02 00 00 00
+command: 88 00 00 00
+#
+name: REVERSE 3
+type: parsed
+protocol: Samsung32
+address: 02 00 00 00
+command: 89 00 00 00
+#
+name: Code 137
+type: parsed
+protocol: Samsung32
+address: 02 00 00 00
+command: 89 00 00 00
+#
+name: Code 142
+type: parsed
+protocol: Samsung32
+address: 02 00 00 00
+command: 8E 00 00 00
+#
+name: Code 143
+type: parsed
+protocol: Samsung32
+address: 02 00 00 00
+command: 8F 00 00 00
+#
+name: Code 144
+type: parsed
+protocol: NECext
+address: 02 02 00 00
+command: 90 6F 00 00
+#
+name: Code 208
+type: parsed
+protocol: NECext
+address: 02 02 00 00
+command: D0 2F 00 00

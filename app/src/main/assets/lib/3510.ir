@@ -1,0 +1,200 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power on
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: 00 FF 00 00
+#
+name: Power off
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: 01 FE 00 00
+#
+name: SOURCE CABLE/SAT
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: 04 FB 00 00
+#
+name: SOURCE DVD
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: 05 FA 00 00
+#
+name: SOURCE THE BRIDGE
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: 06 F9 00 00
+#
+name: SOURCE RADIO
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: 08 F7 00 00
+#
+name: SOURCE TV
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: 09 F6 00 00
+#
+name: SOURCE GAME
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: 0A F5 00 00
+#
+name: SOURCE MEDIA SERVR
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: 0B F4 00 00
+#
+name: SOURCE AUX
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: 0C F3 00 00
+#
+name: LAST
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: 1B E4 00 00
+#
+name: BACK/EXIT
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: 1C E3 00 00
+#
+name: MENU
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: 1D E2 00 00
+#
+name: CURSOR LEFT
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: 1F E0 00 00
+#
+name: CURSOR RIGHT
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: 20 DF 00 00
+#
+name: CURSOR OK
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: 21 DE 00 00
+#
+name: CURSOR UP
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: 22 DD 00 00
+#
+name: CURSOR DOWN
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: 23 DC 00 00
+#
+name: Ch next
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: 28 D7 00 00
+#
+name: Ch prev
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: 29 D6 00 00
+#
+name: VOLUME MUTE
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: 2A D5 00 00
+#
+name: Vol up
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: 2B D4 00 00
+#
+name: Vol dn
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: 2C D3 00 00
+#
+name: TR SKIP <<
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: 2D D2 00 00
+#
+name: TR PAUSE
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: 2E D1 00 00
+#
+name: TR SKIP >>
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: 2F D0 00 00
+#
+name: TR SCAN <<
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: 30 CF 00 00
+#
+name: TR PLAY
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: 31 CE 00 00
+#
+name: TR SCAN >>
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: 32 CD 00 00
+#
+name: TR STOP
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: 33 CC 00 00
+#
+name: TR REC
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: 34 CB 00 00
+#
+name: INFO
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: 36 C9 00 00
+#
+name: SLEEP
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: 38 C7 00 00

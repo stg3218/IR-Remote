@@ -1,0 +1,74 @@
+Filetype: IR signals file
+Version: 1
+#
+name: HIDE
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 8F 70 00 00
+#
+name: OPERATE
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 90 6F 00 00
+#
+name: FREEZE
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 92 6D 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 93 6C 00 00
+#
+name: Vol up
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 98 67 00 00
+#
+name: Vol dn
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 99 66 00 00
+#
+name: MENU
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 9A 65 00 00
+#
+name: SPECIAL
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 9B 64 00 00
+#
+name: VIDEO
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 9C 63 00 00
+#
+name: COMPUTER
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 9D 62 00 00
+#
+name: AUTO
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 9E 61 00 00
+#
+name: RESIZE
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 9F 60 00 00

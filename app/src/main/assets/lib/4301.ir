@@ -1,0 +1,68 @@
+Filetype: IR signals file
+Version: 1
+#
+name: DVD/HD
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: 1C E3 00 00
+#
+name: WIDE
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: AD 52 00 00
+#
+name: CUR UP
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: B0 4F 00 00
+#
+name: CUR DN
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: B1 4E 00 00
+#
+name: CUR LF
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: B2 4D 00 00
+#
+name: CUR RT
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: B3 4C 00 00
+#
+name: Power off
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: C0 3F 00 00
+#
+name: PROCEED
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: C4 3B 00 00
+#
+name: POINTER
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: C9 36 00 00
+#
+name: ZOOM +
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: CA 35 00 00
+#
+name: ZOOM -
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: CB 34 00 00

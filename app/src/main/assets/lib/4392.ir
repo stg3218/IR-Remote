@@ -1,0 +1,68 @@
+Filetype: IR signals file
+Version: 1
+#
+name: DSP >
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 18 E7 00 00
+#
+name: DSP <
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 19 E6 00 00
+#
+name: LEVEL +
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 42 BD 00 00
+#
+name: LEVEL -
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 43 BC 00 00
+#
+name: CHANNEL SELECT
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 44 BB 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 47 B8 00 00
+#
+name: STEREO
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 4C B3 00 00
+#
+name: SURROUND
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 4D B2 00 00
+#
+name: OSD MENU
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 53 AC 00 00
+#
+name: DISPLAY
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 55 AA 00 00
+#
+name: DVD
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 8C 73 00 00

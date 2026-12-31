@@ -1,0 +1,14 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power on
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 3E 00 00 00
+#
+name: Power off
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 3F 00 00 00

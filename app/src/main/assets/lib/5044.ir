@@ -1,0 +1,140 @@
+Filetype: IR signals file
+Version: 1
+#
+name: LD
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 02 FD 00 00
+#
+name: TUNER PRESET 10
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 0D F2 00 00
+#
+name: TUNER PRESET 0
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 80 7F 00 00
+#
+name: TUNER PRESET 1
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 81 7E 00 00
+#
+name: TUNER PRESET 2
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 82 7D 00 00
+#
+name: TUNER PRESET 3
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 83 7C 00 00
+#
+name: TUNER PRESET 4
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 84 7B 00 00
+#
+name: TUNER PRESET 5
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 85 7A 00 00
+#
+name: TUNER PRESET 6
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 86 79 00 00
+#
+name: TUNER PRESET 7
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 87 78 00 00
+#
+name: TUNER PRESET 8
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 88 77 00 00
+#
+name: TUNER PRESET 9
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 89 76 00 00
+#
+name: PHONO
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 90 6F 00 00
+#
+name: TUNER
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 91 6E 00 00
+#
+name: CD
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 92 6D 00 00
+#
+name: V. AUX
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 93 6C 00 00
+#
+name: DAT/TAPE
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 95 6A 00 00
+#
+name: DBS/BS
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 96 69 00 00
+#
+name: Vol dn
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 9A 65 00 00
+#
+name: Vol up
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 9B 64 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 9C 63 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 9D 62 00 00
+#
+name: DSP
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: DF 20 00 00

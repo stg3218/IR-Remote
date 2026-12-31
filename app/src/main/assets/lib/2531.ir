@@ -1,0 +1,146 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power off
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 2E 00 00 00
+#
+name: Power on
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 02 00 00 00
+#
+name: Vol dn
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 14 00 00 00
+#
+name: Vol up
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 11 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 52 00 00 00
+#
+name: INPUT
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 10 00 00 00
+#
+name: HDMI 1
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 16 00 00 00
+#
+name: HDMI 2
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 30 00 00 00
+#
+name: VGA 1
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 1B 00 00 00
+#
+name: VGA 2
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 1E 00 00 00
+#
+name: VIDEO
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 1C 00 00 00
+#
+name: YPbPr
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 17 00 00 00
+#
+name: USER1
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 36 00 00 00
+#
+name: USER2
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 65 00 00 00
+#
+name: USER3
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 700 731 1462 244 3868 396 1492 4598 396 883 274 3167 183 7613 305 2071 152 731 213 2254 244 3167 274 3015 305 1949 305 761 365 853 274 5451 244 5086 487 3106 274 2101 213 761 365 4172 335 41630 944 761 1462 396 487 244 3959 213 274 4873 213 761 426 8771 335 1736 426 1827 487 761 274 4172 396 1858 244 8923 274 761 335 4263 183 1005 305 8710 305 1888 244 4233 213
+#
+name: BRIGHTNESS
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 41 00 00 00
+#
+name: CONTRAST
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 42 00 00 00
+#
+name: MODE
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 05 00 00 00
+#
+name: KEYSTONE
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 07 00 00 00
+#
+name: ASPECT RATIO
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 64 00 00 00
+#
+name: DB
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 44 00 00 00
+#
+name: SLEEP TIMER
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 63 00 00 00
+#
+name: RESYNC
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 12 00 00 00
+#
+name: MENU
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 0E 00 00 00

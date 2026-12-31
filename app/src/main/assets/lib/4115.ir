@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: MEM
+type: parsed
+protocol: NECext
+address: 86 61 00 00
+command: 0A F5 00 00
+#
+name: PLAY/PAUSE >
+type: parsed
+protocol: NECext
+address: 86 61 00 00
+command: 0D F2 00 00
+#
+name: STOP []
+type: parsed
+protocol: NECext
+address: 86 61 00 00
+command: 0E F1 00 00
+#
+name: SEARCH FWD >>
+type: parsed
+protocol: NECext
+address: 86 61 00 00
+command: 0F F0 00 00
+#
+name: SEARCH REV <<
+type: parsed
+protocol: NECext
+address: 86 61 00 00
+command: 10 EF 00 00
+#
+name: FFWD >>
+type: parsed
+protocol: NECext
+address: 86 61 00 00
+command: 11 EE 00 00
+#
+name: REW <<
+type: parsed
+protocol: NECext
+address: 86 61 00 00
+command: 12 ED 00 00
+#
+name: REPEAT
+type: parsed
+protocol: NECext
+address: 86 61 00 00
+command: 13 EC 00 00
+#
+name: DISPLAY
+type: parsed
+protocol: NECext
+address: 86 61 00 00
+command: 18 E7 00 00
+#
+name: CLEAR
+type: parsed
+protocol: NECext
+address: 86 61 00 00
+command: 19 E6 00 00

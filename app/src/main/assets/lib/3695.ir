@@ -1,0 +1,1856 @@
+Filetype: IR signals file
+Version: 1
+#
+name: TUNER PRESET +
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 00 FF 00 00
+#
+name: CH+ TUNE STEP/SL
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 00 FF 00 00
+#
+name: PRESET >
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 00 FF 00 00
+#
+name: PRESET UP
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 00 FF 00 00
+#
+name: TUNE PRESET UP
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 00 FF 00 00
+#
+name: Ch next
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 00 FF 00 00
+#
+name: XM PRESET UP
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 00 FF 00 00
+#
+name: CH UP
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 00 FF 00 00
+#
+name: PRESET +
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 00 FF 00 00
+#
+name: Code 0
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 00 FF 00 00
+#
+name: UP
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 00 FF 00 00
+#
+name: CH/DISC/ALBUM +
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 00 FF 00 00
+#
+name: CHAN +
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 00 FF 00 00
+#
+name: TUNER PRESET -
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 01 FE 00 00
+#
+name: CH- TUNE STEP/SL
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 01 FE 00 00
+#
+name: PRESET <
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 01 FE 00 00
+#
+name: PRESET DOWN
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 01 FE 00 00
+#
+name: TUNE PRESET DOWN
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 01 FE 00 00
+#
+name: Ch prev
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 01 FE 00 00
+#
+name: XM PRESET DOWN
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 01 FE 00 00
+#
+name: CH DN
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 01 FE 00 00
+#
+name: PRESET -
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 01 FE 00 00
+#
+name: Code 1
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 01 FE 00 00
+#
+name: DOWN
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 01 FE 00 00
+#
+name: CH DOWN
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 01 FE 00 00
+#
+name: CH/DISC/ALBUM -
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 01 FE 00 00
+#
+name: CHAN -
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 01 FE 00 00
+#
+name: Vol up
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 02 FD 00 00
+#
+name: Code 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 02 FD 00 00
+#
+name: Vol dn
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 03 FC 00 00
+#
+name: Code 3
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 03 FC 00 00
+#
+name: Power on
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 04 FB 00 00
+#
+name: Code 4
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 04 FB 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 04 FB 00 00
+#
+name: RECIEVER ON
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 04 FB 00 00
+#
+name: RCVR ON
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 04 FB 00 00
+#
+name: MUTING/M
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 05 FA 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 05 FA 00 00
+#
+name: MUTE TOGGLE
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 05 FA 00 00
+#
+name: VOLUME MUTE
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 05 FA 00 00
+#
+name: Code 5
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 05 FA 00 00
+#
+name: MUTING (TOGGLE)
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 05 FA 00 00
+#
+name: INPUT: TAPE 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 07 F8 00 00
+#
+name: TAPE 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 07 F8 00 00
+#
+name: Code 7
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 07 F8 00 00
+#
+name: INPUT: TAP
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 08 F7 00 00
+#
+name: INPUT: TAPE 1
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 08 F7 00 00
+#
+name: TAPE 1
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 08 F7 00 00
+#
+name: IN TAPE
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 08 F7 00 00
+#
+name: TAPE
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 08 F7 00 00
+#
+name: TAP
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 08 F7 00 00
+#
+name: Code 8
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 08 F7 00 00
+#
+name: INPUT: TAPE
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 08 F7 00 00
+#
+name: INPUT TAPE 1
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 08 F7 00 00
+#
+name: INPUT TAPE
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 08 F7 00 00
+#
+name: INPUT: CD
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 09 F6 00 00
+#
+name: CD
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 09 F6 00 00
+#
+name: INPUT CD
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 09 F6 00 00
+#
+name: IN CD
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 09 F6 00 00
+#
+name: Code 9
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 09 F6 00 00
+#
+name: INPUT: PH
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0A F5 00 00
+#
+name: INPUT: PHONO
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0A F5 00 00
+#
+name: PHONO
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0A F5 00 00
+#
+name: INPUT PHONO
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0A F5 00 00
+#
+name: Code 10
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0A F5 00 00
+#
+name: INPUT: TUNER
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0B F4 00 00
+#
+name: TUNER
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0B F4 00 00
+#
+name: INPUT TUNER
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0B F4 00 00
+#
+name: FM
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0B F4 00 00
+#
+name: IN TUNER
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0B F4 00 00
+#
+name: Code 11
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0B F4 00 00
+#
+name: AM/FM
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0B F4 00 00
+#
+name: INPUT: V3
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0D F2 00 00
+#
+name: INPUT: VIDEO 3
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0D F2 00 00
+#
+name: VIDEO 3 GAME/TV
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0D F2 00 00
+#
+name: INPUT V3 GAME/TV
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0D F2 00 00
+#
+name: VIDEO 3
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0D F2 00 00
+#
+name: VID3
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0D F2 00 00
+#
+name: V3
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0D F2 00 00
+#
+name: V3 GAME/TV
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0D F2 00 00
+#
+name: IN GAME/TV
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0D F2 00 00
+#
+name: Code 13
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0D F2 00 00
+#
+name: VID 3
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0D F2 00 00
+#
+name: GAME/TV
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0D F2 00 00
+#
+name: INPUT: GAME/TV
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0D F2 00 00
+#
+name: INPUT:(V3) GAME/TV
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0D F2 00 00
+#
+name: INPUT GAME/TV
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0D F2 00 00
+#
+name: VIDEO3
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0D F2 00 00
+#
+name: INPUT: V2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0E F1 00 00
+#
+name: INPUT: VIDEO 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0E F1 00 00
+#
+name: VIDEO 2 CBL/SAT
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0E F1 00 00
+#
+name: INPUT V2 CBL/SAT
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0E F1 00 00
+#
+name: VIDEO 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0E F1 00 00
+#
+name: V2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0E F1 00 00
+#
+name: V2 CBL/SAT
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0E F1 00 00
+#
+name: IN CBL/SAT
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0E F1 00 00
+#
+name: Code 14
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0E F1 00 00
+#
+name: SAT
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0E F1 00 00
+#
+name: CBL/SAT
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0E F1 00 00
+#
+name: INPUT: CBL/SAT
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0E F1 00 00
+#
+name: INPUT:(V2) CBL/SAT
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0E F1 00 00
+#
+name: INPUT CBL/SAT
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0E F1 00 00
+#
+name: VIDEO2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0E F1 00 00
+#
+name: INPUT: V1
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0F F0 00 00
+#
+name: INPUT: VIDEO 1
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0F F0 00 00
+#
+name: VIDEO
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0F F0 00 00
+#
+name: VIDEO 1 VCR/DVR
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0F F0 00 00
+#
+name: INPUT V1 VCR/DVR
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0F F0 00 00
+#
+name: VIDEO 1
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0F F0 00 00
+#
+name: V1
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0F F0 00 00
+#
+name: V1 VCR/DVR
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0F F0 00 00
+#
+name: IN VCR/DVR
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0F F0 00 00
+#
+name: Code 15
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0F F0 00 00
+#
+name: CABLE
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0F F0 00 00
+#
+name: VCR 1
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0F F0 00 00
+#
+name: VCR/DVR
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0F F0 00 00
+#
+name: INPUT: VCR/DVR
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0F F0 00 00
+#
+name: INPUT:(V1) VCR/DVR
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0F F0 00 00
+#
+name: INPUT VCR/DVR
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0F F0 00 00
+#
+name: VIDEO1
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0F F0 00 00
+#
+name: SCAN
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 10 EF 00 00
+#
+name: STOP
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 13 EC 00 00
+#
+name: TR STOP
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 13 EC 00 00
+#
+name: PLAY
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 15 EA 00 00
+#
+name: TR PLAY
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 15 EA 00 00
+#
+name: PAUSE
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 16 E9 00 00
+#
+name: TR PAUSE
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 16 E9 00 00
+#
+name: RANDOM
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 18 E7 00 00
+#
+name: SCAN+
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 19 E6 00 00
+#
+name: TR SCAN>>
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 19 E6 00 00
+#
+name: SCAN-
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 1A E5 00 00
+#
+name: TR SCAN<<
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 1A E5 00 00
+#
+name: DIRECT
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 44 BB 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 44 BB 00 00
+#
+name: MODE: DIRECT
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 44 BB 00 00
+#
+name: MODE DIRECT
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 44 BB 00 00
+#
+name: 2 / DIRECT
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 44 BB 00 00
+#
+name: 2 (DIRECT)
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 44 BB 00 00
+#
+name: FM 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 46 B9 00 00
+#
+name: INPUT FM
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 46 B9 00 00
+#
+name: Code 70
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 46 B9 00 00
+#
+name: AM
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 47 B8 00 00
+#
+name: INPUT AM
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 47 B8 00 00
+#
+name: Code 71
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 47 B8 00 00
+#
+name: SURROUND
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 4C B3 00 00
+#
+name: LISTEN MODE UP
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 4C B3 00 00
+#
+name: MODE LISTEN MODEUP
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 4C B3 00 00
+#
+name: LISTENING MODE +
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 4C B3 00 00
+#
+name: MODE DSP UP
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 4C B3 00 00
+#
+name: LISTENING MODE UP
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 4C B3 00 00
+#
+name: MODE: RIGHT
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 4C B3 00 00
+#
+name: SUR MODE +
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 4C B3 00 00
+#
+name: SP A
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 59 A6 00 00
+#
+name: SPK A
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 59 A6 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 59 A6 00 00
+#
+name: SPEAKER SET A ON/OFF
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 59 A6 00 00
+#
+name: SP B
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 5A A5 00 00
+#
+name: SPK B
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 5A A5 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 5A A5 00 00
+#
+name: SPEAKER SET B ON/OFF
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 5A A5 00 00
+#
+name: SLEEP
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 5D A2 00 00
+#
+name: SLEEP TIME
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 5D A2 00 00
+#
+name: CLEAR/SLEEP
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 5D A2 00 00
+#
+name: SLEEP TIMER
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 5D A2 00 00
+#
+name: CURSOR UP
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 82 7D 00 00
+#
+name: UP 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 82 7D 00 00
+#
+name: CURSER UP
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 82 7D 00 00
+#
+name: CUR UP
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 82 7D 00 00
+#
+name: CURSOR DOWN
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 83 7C 00 00
+#
+name: DOWN 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 83 7C 00 00
+#
+name: DN
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 83 7C 00 00
+#
+name: CURSOR DN
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 83 7C 00 00
+#
+name: CURSER DOWN
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 83 7C 00 00
+#
+name: CUR DWN
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 83 7C 00 00
+#
+name: CURSOR LEFT
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 84 7B 00 00
+#
+name: LEFT
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 84 7B 00 00
+#
+name: Code 132
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 84 7B 00 00
+#
+name: CURSOR LF
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 84 7B 00 00
+#
+name: CURSER LEFT
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 84 7B 00 00
+#
+name: CUR LEFT
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 84 7B 00 00
+#
+name: CURSOR RIGHT
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 85 7A 00 00
+#
+name: Code 133
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 85 7A 00 00
+#
+name: RIGHT
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 85 7A 00 00
+#
+name: CURSOR RT
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 85 7A 00 00
+#
+name: CURSER RIGHT
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 85 7A 00 00
+#
+name: CUR RIGHT
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 85 7A 00 00
+#
+name: TRACK-
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 93 6C 00 00
+#
+name: TR SKIP<<
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 93 6C 00 00
+#
+name: TRACK+
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 94 6B 00 00
+#
+name: TR SKIP>>
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 94 6B 00 00
+#
+name: DIMMER
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 95 6A 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 95 6A 00 00
+#
+name: 10+
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 95 6A 00 00
+#
+name: 0 / DIMMER
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 95 6A 00 00
+#
+name: CLOCK
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 96 69 00 00
+#
+name: ENTER
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 97 68 00 00
+#
+name: CURSOR ENTER
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 97 68 00 00
+#
+name: SELECT
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 97 68 00 00
+#
+name: TEST MENU
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9A 65 00 00
+#
+name: TEST TONE
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9A 65 00 00
+#
+name: 2 TEST TONE
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9A 65 00 00
+#
+name: SPK TEST TONE
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9A 65 00 00
+#
+name: TEST
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9A 65 00 00
+#
+name: SPEAKER TEST TONE
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9A 65 00 00
+#
+name: SET - SPL
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9A 65 00 00
+#
+name: A. CONTROL
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9B 64 00 00
+#
+name: INPUT V6 PC
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9C 63 00 00
+#
+name: INPUT: V5
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9D 62 00 00
+#
+name: INPUT: VIDEO 5
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9D 62 00 00
+#
+name: V5
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9D 62 00 00
+#
+name: AUX 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9D 62 00 00
+#
+name: INPUT: AUX 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9D 62 00 00
+#
+name: VIDEO 5
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9D 62 00 00
+#
+name: Code 157
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9D 62 00 00
+#
+name: INPUT AUX2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9D 62 00 00
+#
+name: VID 5
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9D 62 00 00
+#
+name: INPUT: V4
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9F 60 00 00
+#
+name: INPUT: VIDEO 4
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9F 60 00 00
+#
+name: VIDEO 4 AUX 1
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9F 60 00 00
+#
+name: INPUT V4 AUX1
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9F 60 00 00
+#
+name: VIDEO 4
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9F 60 00 00
+#
+name: V4
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9F 60 00 00
+#
+name: V4 AUX 1
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9F 60 00 00
+#
+name: IN AUX
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9F 60 00 00
+#
+name: Code 159
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9F 60 00 00
+#
+name: AUX 1
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9F 60 00 00
+#
+name: INPUT: AUX 1
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9F 60 00 00
+#
+name: INPUT:(V4) AUX 1
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9F 60 00 00
+#
+name: INPUT AUX1
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9F 60 00 00
+#
+name: ZONE 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: ZONE 2 (SELECT/ON)
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: ZONE2/SEARCH/ENTER
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: Z2 CD
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: Z2 DVD
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: Z2 ON
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: Z2 STANDBY
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: Z2 TUN
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: Z2 V1
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: Z2 V2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: Z2 V3
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: Z2 V4
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: ZONE2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: CABLE MUSIC
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: CD 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: ZONE 2 OFF
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: RADIO
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: ZONE 2 ON
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: 0 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: 2 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: 7 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: 8 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: AM 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: CH DN 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: CH UP 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: CURSOR DN 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: CURSOR UP 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: DIRECT 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: DVD
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: FM 3
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: MT-OFF
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: MT-ON
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: MULTI-CH
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: Mute 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: Power on 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: PHONO 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: Power 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: TAPE 1 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: TUNE DN
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: TUNE UP
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: TUNER 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: V1 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: V2 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: V3 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: V4 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: Vol dn 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: Vol up 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: DOWN 3
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: UP 3
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: VCR 1 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: ZONE 2 CD
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: ZONE 2 DVD
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: ZONE 2 IRD
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: ZONE 2 MSRV
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: ZONE 2 PHONO
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: ZONE 2 TAPE
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: ZONE 2 TUNER
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: ZONE 2 VIDEO 1
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: ZONE 2 VIDEO 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: ZONE 2 VIDEO 3
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: ZONE 2 VIDEO 4
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: ZONE 2 VIDEO 5
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: ZONE 2 VOLUME -
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: ZONE 2 VOLUME +
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: Z2 LEV DOWN
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: Z2 LEV UP
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: Z2 OFF
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: VIDEO 5 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: VIDEO 4 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: VIDEO 3 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: VIDEO 2 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: VIDEO 1 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: TAPE 2 2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00
+#
+name: Power off
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: CC 33 00 00

@@ -1,0 +1,38 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power off
+type: parsed
+protocol: NECext
+address: 82 66 00 00
+command: 8D 72 00 00
+#
+name: Heat 18
+type: parsed
+protocol: NECext
+address: 82 66 00 00
+command: 92 6D 00 00
+#
+name: Heat 20
+type: parsed
+protocol: NECext
+address: 82 66 00 00
+command: 92 6D 00 00
+#
+name: Heat 22
+type: parsed
+protocol: NECext
+address: 82 66 00 00
+command: 92 6D 00 00
+#
+name: Heat 24
+type: parsed
+protocol: NECext
+address: 82 66 00 00
+command: 92 6D 00 00
+#
+name: Heat 26
+type: parsed
+protocol: NECext
+address: 82 66 00 00
+command: 92 6D 00 00

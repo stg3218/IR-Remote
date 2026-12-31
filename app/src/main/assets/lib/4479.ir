@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: STOP2
+type: parsed
+protocol: Kaseikyo
+address: 78 02 20 00
+command: 00 00 00 00
+#
+name: REWIND
+type: parsed
+protocol: Kaseikyo
+address: 78 02 20 00
+command: 20 00 00 00
+#
+name: FASTFORWARD
+type: parsed
+protocol: Kaseikyo
+address: 78 02 20 00
+command: 30 00 00 00
+#
+name: ff2
+type: parsed
+protocol: Kaseikyo
+address: 78 02 20 00
+command: 30 00 00 00
+#
+name: PLAY
+type: parsed
+protocol: Kaseikyo
+address: 78 02 20 00
+command: A0 00 00 00
+#
+name: T
+type: parsed
+protocol: Kaseikyo
+address: 78 02 20 01
+command: 20 02 00 00
+#
+name: T2
+type: parsed
+protocol: Kaseikyo
+address: 78 02 20 01
+command: 20 02 00 00
+#
+name: W
+type: parsed
+protocol: Kaseikyo
+address: 78 02 20 01
+command: 30 02 00 00
+#
+name: STOP
+type: parsed
+protocol: Kaseikyo
+address: 78 02 20 03
+command: C0 00 00 00

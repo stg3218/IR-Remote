@@ -1,0 +1,254 @@
+Filetype: IR signals file
+Version: 1
+#
+name: BK006 POWER OFF
+type: parsed
+protocol: NECext
+address: 2B 4D 00 00
+command: 01 FE 00 00
+#
+name: BK006 POWER ON
+type: parsed
+protocol: NECext
+address: 2B 4D 00 00
+command: 02 FD 00 00
+#
+name: BK006 MUTE
+type: parsed
+protocol: NECext
+address: 2B 4D 00 00
+command: 03 FC 00 00
+#
+name: BK006 V1
+type: parsed
+protocol: NECext
+address: 2B 4D 00 00
+command: 05 FA 00 00
+#
+name: BK006 TV
+type: parsed
+protocol: NECext
+address: 2B 4D 00 00
+command: 06 F9 00 00
+#
+name: BK006 V2
+type: parsed
+protocol: NECext
+address: 2B 4D 00 00
+command: 09 F6 00 00
+#
+name: BK006 TAPE
+type: parsed
+protocol: NECext
+address: 2B 4D 00 00
+command: 0B F4 00 00
+#
+name: BK006 DVD
+type: parsed
+protocol: NECext
+address: 2B 4D 00 00
+command: 0D F2 00 00
+#
+name: BK006 CD
+type: parsed
+protocol: NECext
+address: 2B 4D 00 00
+command: 0F F0 00 00
+#
+name: BK006 TUNE-
+type: parsed
+protocol: NECext
+address: 2B 4D 00 00
+command: 1B E4 00 00
+#
+name: BK006 TUNE+
+type: parsed
+protocol: NECext
+address: 2B 4D 00 00
+command: 1C E3 00 00
+#
+name: BK006 BALANCE LEFT
+type: parsed
+protocol: NECext
+address: 2B 4D 00 00
+command: 1F E0 00 00
+#
+name: BK006 LEFT
+type: parsed
+protocol: NECext
+address: 2B 4D 00 00
+command: 1F E0 00 00
+#
+name: BK006 BALANCE RIGHT
+type: parsed
+protocol: NECext
+address: 2B 4D 00 00
+command: 20 DF 00 00
+#
+name: BK006 RIGHT
+type: parsed
+protocol: NECext
+address: 2B 4D 00 00
+command: 20 DF 00 00
+#
+name: BK006 VOLUME-
+type: parsed
+protocol: NECext
+address: 2B 4D 00 00
+command: 23 DC 00 00
+#
+name: BK006 VOLUME+
+type: parsed
+protocol: NECext
+address: 2B 4D 00 00
+command: 24 DB 00 00
+#
+name: BK006 NUMBER +10
+type: parsed
+protocol: NECext
+address: 2B 4D 00 00
+command: 29 D6 00 00
+#
+name: BK006 DOWN
+type: parsed
+protocol: NECext
+address: 2B 4D 00 00
+command: 2D D2 00 00
+#
+name: BK006 UP
+type: parsed
+protocol: NECext
+address: 2B 4D 00 00
+command: 2E D1 00 00
+#
+name: BK006 ENTER
+type: parsed
+protocol: NECext
+address: 2B 4D 00 00
+command: 30 CF 00 00
+#
+name: BK006 NUMBER 1
+type: parsed
+protocol: NECext
+address: 2B 4D 00 00
+command: 31 CE 00 00
+#
+name: BK006 NUMBER 2
+type: parsed
+protocol: NECext
+address: 2B 4D 00 00
+command: 32 CD 00 00
+#
+name: BK006 NUMBER 3
+type: parsed
+protocol: NECext
+address: 2B 4D 00 00
+command: 33 CC 00 00
+#
+name: BK006 NUMBER 4
+type: parsed
+protocol: NECext
+address: 2B 4D 00 00
+command: 35 CA 00 00
+#
+name: BK006 NUMBER 5
+type: parsed
+protocol: NECext
+address: 2B 4D 00 00
+command: 36 C9 00 00
+#
+name: BK006 NUMBER 6
+type: parsed
+protocol: NECext
+address: 2B 4D 00 00
+command: 37 C8 00 00
+#
+name: BK006 NUMBER 7
+type: parsed
+protocol: NECext
+address: 2B 4D 00 00
+command: 39 C6 00 00
+#
+name: BK006 NUMBER 8
+type: parsed
+protocol: NECext
+address: 2B 4D 00 00
+command: 3A C5 00 00
+#
+name: BK006 NUMBER 9
+type: parsed
+protocol: NECext
+address: 2B 4D 00 00
+command: 3B C4 00 00
+#
+name: BK006 NUMBER 0
+type: parsed
+protocol: NECext
+address: 2B 4D 00 00
+command: 3E C1 00 00
+#
+name: BK006 Z
+type: parsed
+protocol: NECext
+address: 2B 4D 00 00
+command: 3F C0 00 00
+#
+name: BK006 SAVE
+type: parsed
+protocol: NECext
+address: 2B 4D 00 00
+command: 40 BF 00 00
+#
+name: BK006 SAT
+type: parsed
+protocol: NECext
+address: 2B 4D 00 00
+command: 4A B5 00 00
+#
+name: BK006 PRESET+
+type: parsed
+protocol: NECext
+address: 2B 4D 00 00
+command: 4B B4 00 00
+#
+name: BK006 AM
+type: parsed
+protocol: NECext
+address: 2B 4D 00 00
+command: 76 89 00 00
+#
+name: BK006 EXIT
+type: parsed
+protocol: NECext
+address: 2B 4D 00 00
+command: 7D 82 00 00
+#
+name: BK006 FM
+type: parsed
+protocol: NECext
+address: 2B 4D 00 00
+command: 8E 71 00 00
+#
+name: BK006 MONO
+type: parsed
+protocol: NECext
+address: 2B 4D 00 00
+command: 9A 65 00 00
+#
+name: BK006 SLEEP
+type: parsed
+protocol: NECext
+address: 2B 4D 00 00
+command: B3 4C 00 00
+#
+name: BK006 PRESET-
+type: parsed
+protocol: NECext
+address: 2B 4D 00 00
+command: C6 39 00 00
+#
+name: BK006 STEREO
+type: parsed
+protocol: NECext
+address: 2B 4D 00 00
+command: E2 1D 00 00

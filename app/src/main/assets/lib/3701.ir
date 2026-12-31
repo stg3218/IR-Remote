@@ -1,0 +1,350 @@
+Filetype: IR signals file
+Version: 1
+#
+name: TUNE UP
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: 40 BF 00 00
+#
+name: Z2 TUNING UP
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: 40 BF 00 00
+#
+name: TUNE DOWN
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: 41 BE 00 00
+#
+name: Z2 TUNING DOWN
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: 41 BE 00 00
+#
+name: SEARCH MODE
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: 4D B2 00 00
+#
+name: XM SEARCH MODE
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: 4D B2 00 00
+#
+name: NET TUNE FFWD
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: 80 7F 00 00
+#
+name: NET TUNE REW
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: 81 7E 00 00
+#
+name: NET TUNE RETURN
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: 86 79 00 00
+#
+name: MUSIC SERVER
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: 88 77 00 00
+#
+name: INTERNET RADIO
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: 89 76 00 00
+#
+name: NET TUNE PLAY
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: 8D 72 00 00
+#
+name: NET TUNE STOP
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: 8E 71 00 00
+#
+name: NET TUNE TRACK +
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: 8F 70 00 00
+#
+name: NET TUNE TRACK -
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: 90 6F 00 00
+#
+name: NET TUNE PAUSE
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: 91 6E 00 00
+#
+name: NET TUNE REPEAT
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: 92 6D 00 00
+#
+name: NET TUNE RANDOM
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: 93 6C 00 00
+#
+name: NET TUNE DISPLAY
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: 9E 61 00 00
+#
+name: NET TUNE UP
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: C0 3F 00 00
+#
+name: NET TUNE DOWN
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: C1 3E 00 00
+#
+name: NET TUNE LEFT
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: C2 3D 00 00
+#
+name: NET TUNE RIGHT
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: C3 3C 00 00
+#
+name: NET TUNE SELECT
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: C4 3B 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: D5 2A 00 00
+#
+name: NET TUNE 1
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: D5 2A 00 00
+#
+name: Z2 1
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: D5 2A 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: D5 2A 00 00
+#
+name: 2 2
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: D6 29 00 00
+#
+name: NET TUNE 2
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: D6 29 00 00
+#
+name: Z2 2
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: D6 29 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: D7 28 00 00
+#
+name: NET TUNE 3
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: D7 28 00 00
+#
+name: Z2 3
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: D7 28 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: D8 27 00 00
+#
+name: NET TUNE 4
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: D8 27 00 00
+#
+name: Z2 4
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: D8 27 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: D9 26 00 00
+#
+name: NET TUNE 5
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: D9 26 00 00
+#
+name: Z2 5
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: D9 26 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: DA 25 00 00
+#
+name: NET TUNE 6
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: DA 25 00 00
+#
+name: Z2 6
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: DA 25 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: DB 24 00 00
+#
+name: NET TUNE 7
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: DB 24 00 00
+#
+name: Z2 7
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: DB 24 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: DC 23 00 00
+#
+name: NET TUNE 8
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: DC 23 00 00
+#
+name: Z2 8
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: DC 23 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: DD 22 00 00
+#
+name: NET TUNE 9
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: DD 22 00 00
+#
+name: Z2 9
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: DD 22 00 00
+#
+name: 0/10
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: DE 21 00 00
+#
+name: NET TUNE 0/10
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: DE 21 00 00
+#
+name: Z2 0/10
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: DE 21 00 00
+#
+name: DIRECT TUNE
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: DF 20 00 00
+#
+name: Z2 DIRECT TUNING
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: DF 20 00 00
+#
+name: DIRECT TUNING
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: DF 20 00 00

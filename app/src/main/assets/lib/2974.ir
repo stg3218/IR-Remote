@@ -1,0 +1,80 @@
+Filetype: IR signals file
+Version: 1
+#
+name: GUIDE
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 0E 00 00 00
+#
+name: VIDEO
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 25 00 00 00
+#
+name: TV ANT
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 2A 00 00 00
+#
+name: Power on
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 2E 00 00 00
+#
+name: Power off
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 2F 00 00 00
+#
+name: DISPLAY
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 3A 00 00 00
+#
+name: VIDEO 1
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 40 00 00 00
+#
+name: VIDEO 2
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 41 00 00 00
+#
+name: VIDEO 3
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 42 00 00 00
+#
+name: VIDEO 4
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 47 00 00 00
+#
+name: VIDEO5
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 48 00 00 00
+#
+name: QUARTER
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 5B 00 00 00
+#
+name: RETURN
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 65 00 00 00

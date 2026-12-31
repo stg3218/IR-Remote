@@ -1,0 +1,80 @@
+Filetype: IR signals file
+Version: 1
+#
+name: MODE STRAIGHT DECODE
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 52 AD 00 00
+#
+name: MODE DOLBY EX
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 53 AC 00 00
+#
+name: MODE MONO
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 54 AB 00 00
+#
+name: SETUP VIDEO
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 87 78 00 00
+#
+name: INPUT UNIVERSAL PORT
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 8A 75 00 00
+#
+name: INPUT USB (FRONT)
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 9E 61 00 00
+#
+name: INPUT USB REAR
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 9F 60 00 00
+#
+name: MODE LISTEN MODEMOVI
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: D0 2F 00 00
+#
+name: MODE LISTEN MODEGAME
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: D2 2D 00 00
+#
+name: HDMI OUT NO ANALOG
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: D3 2C 00 00
+#
+name: HDMI OUT MAIN
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: D4 2B 00 00
+#
+name: HDMI OUT SUB
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: D5 2A 00 00
+#
+name: INPUT SIRIUS
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: DB 24 00 00

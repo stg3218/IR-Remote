@@ -1,0 +1,216 @@
+#
+name: 544,545,3263,3264
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 59 A6 00 00
+#
+name: 534,3601
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 0A F5 00 00
+#
+name: 3926,3927
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 0C F3 00 00
+#
+name: 535
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 4571 4514 552 452 551 453 551 453 551 453 552 1472 552 1472 553 453 551 454 551 1472 552 453 551 1472 553 1472 553 452 552 453 576 428 576 428 575 4494 574 448 548 449 547 450 547 450 547 458 547 1478 547 1478 547 1478 547 1478 547 458 546 458 546 458 547 1478 547 458 546 458 546 458 546 458 547 1479 546 1479 546 1479 546 56262 4594 4493 574 455 548 457 548 457 548 457 548 1478 547 1478 547 458 547 457 548 1478 547 458 547 1478 547 1478 547 458 547 458 547 458 547 457 547 4523 547 450 547 450 547 450 547 450 547 458 547 1478 547 1478 547 1478 547 1478 547 457 548 457 548 458 547 1478 547 457 548 457 547 458 547 458 547 1478 547 1478 547 1478 547 56267 4593 4519 547 456 547 457 548 457 547 458 547 1478 547 1478 547 458 547 458 547 1478 547 458 546 1478 547 1478 547 458 547 457 548 457 547 457 547 4523 546 450 547 450 547 450 547 450 547 458 546 1478 547 1478 547 1479 546 1478 547 458 547 458 546 458 547 1478 547 458 547 458 546 458 547 458 547 1479 546 1478 547 1479 546
+#
+name: 536
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 19 00 00 00
+#
+name: 537
+type: parsed
+protocol: NECext
+address: 20 FF 00 00
+command: 0F F0 00 00
+#
+name: 538
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 8992 4419 624 1597 618 1631 594 531 571 581 573 553 226 1629 596 555 568 558 565 1657 599 552 181 1620 600 560 594 532 570 556 567 1629 606 553 590 510 571 554 569 557 566 560 573 553 570 1653 676 528 564 562 571 555 568 557 566 560 573 553 570 1626 599 535 723
+#
+name: 539
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0A 00 00 00
+#
+name: 540
+type: parsed
+protocol: NEC
+address: 07 00 00 00
+command: 59 00 00 00
+#
+name: 541
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 1A 00 00 00
+#
+name: 542
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: DC 23 00 00
+#
+name: 543
+type: parsed
+protocol: NEC
+address: 35 00 00 00
+command: 01 00 00 00
+#
+name: 2748
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 0B 00 00 00
+#
+name: 3265
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 03 00 00 00
+#
+name: 3269
+type: parsed
+protocol: NECext
+address: 04 02 00 00
+command: 00 FF 00 00
+#
+name: 3271
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 01 00 00 00
+#
+name: 3271
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 80 00 00 00
+#
+name: 3271
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 81 00 00 00
+#
+name: 3411
+type: parsed
+protocol: NEC
+address: 03 00 00 00
+command: 17 00 00 00
+#
+name: 3600
+type: parsed
+protocol: NECext
+address: 20 20 00 00
+command: 1A E5 00 00
+#
+name: 3620
+type: parsed
+protocol: NECext
+address: 00 10 00 00
+command: 00 FF 00 00
+#
+name: 3621
+type: parsed
+protocol: NECext
+address: 00 30 00 00
+command: 00 FF 00 00
+#
+name: 3622
+type: parsed
+protocol: NECext
+address: 00 41 00 00
+command: 00 FF 00 00
+#
+name: 3623
+type: parsed
+protocol: NECext
+address: 00 49 00 00
+command: 00 FF 00 00
+#
+name: 3718
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 01 00 00 00
+#
+name: 3925
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 12 ED 00 00
+#
+name: 3925
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 1E E1 00 00
+#
+name: 3937
+type: parsed
+protocol: NEC
+address: F7 00 00 00
+command: D0 00 00 00
+#
+name: 3937
+type: parsed
+protocol: NEC
+address: F7 00 00 00
+command: D1 00 00 00
+#
+name: 4347
+type: parsed
+protocol: RC5
+address: 00 00 00 00
+command: 0D 00 00 00
+#
+name: 4448
+type: parsed
+protocol: Kaseikyo
+address: 82 02 20 02
+command: D0 03 00 00
+#
+name: 4711
+type: parsed
+protocol: NECext
+address: 87 5E 00 00
+command: 12 ED 00 00
+#
+name: 5041
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 59 00 00 00
+#
+name: 5042
+type: parsed
+protocol: NECext
+address: 02 02 00 00
+command: 0A F5 00 00
+#
+name: 5079
+type: parsed
+protocol: RC5
+address: 0A 00 00 00
+command: 0C 00 00 00
+#
+name: 5175
+type: parsed
+protocol: RC5
+address: 18 00 00 00
+command: 0C 00 00 00

@@ -1,0 +1,356 @@
+Filetype: IR signals file
+Version: 1
+#
+name: TAPE FAST FWD >>
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: 80 7F 00 00
+#
+name: TAPE FF >>
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: 80 7F 00 00
+#
+name: TAPE FFWD >>
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: 80 7F 00 00
+#
+name: TAPE FAST REW <<
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: 81 7E 00 00
+#
+name: TAPE REW <<
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: 81 7E 00 00
+#
+name: TAPE REV <<
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: 81 7E 00 00
+#
+name: TAPE VOL +
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: 82 7D 00 00
+#
+name: TAPE VOLUME ^
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: 82 7D 00 00
+#
+name: TAPE VOL -
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: 83 7C 00 00
+#
+name: TAPE VOLUME V
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: 83 7C 00 00
+#
+name: TAPE REPEAT
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: 86 79 00 00
+#
+name: TAPE A-B
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: 87 78 00 00
+#
+name: TAPE CLEAR
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: 88 77 00 00
+#
+name: TAPE MEMORY
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: 89 76 00 00
+#
+name: TAPE DISPLAY
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: 8A 75 00 00
+#
+name: TAPE LAP/REM
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: 8A 75 00 00
+#
+name: TAPE OPEN/CLOSE
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: 8B 74 00 00
+#
+name: TAPE EJECT
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: 8B 74 00 00
+#
+name: TAPE 8
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: 8C 73 00 00
+#
+name: TAPE 9
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: 8D 72 00 00
+#
+name: TAPE 0
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: 8E 71 00 00
+#
+name: TAPE +10
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: 8F 70 00 00
+#
+name: TAPE 10 +
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: 8F 70 00 00
+#
+name: TAPE 1
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: 90 6F 00 00
+#
+name: TAPE 2
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: 91 6E 00 00
+#
+name: TAPE 3
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: 92 6D 00 00
+#
+name: TAPE 4
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: 93 6C 00 00
+#
+name: TAPE 5
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: 98 67 00 00
+#
+name: TAPE 6
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: 99 66 00 00
+#
+name: TAPE 7
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: 9A 65 00 00
+#
+name: TAPE STOP []
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: 9C 63 00 00
+#
+name: TAPE PLAY >
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: 9D 62 00 00
+#
+name: TAPE REV PLAY <
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: 9E 61 00 00
+#
+name: TAPE PLAY R. <
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: 9E 61 00 00
+#
+name: TAPE PLAY REV. <
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: 9E 61 00 00
+#
+name: TAPE PLAY REV <
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: 9E 61 00 00
+#
+name: TAPE REC/PAUSE
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: 9F 60 00 00
+#
+name: TAPE REC/PAUSE O/
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: 9F 60 00 00
+#
+name: TAPE EDIT >
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: C2 3D 00 00
+#
+name: TAPE EDIT <
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: C3 3C 00 00
+#
+name: TAPE INDEX
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: C4 3B 00 00
+#
+name: TAPE INTRO
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: C5 3A 00 00
+#
+name: TAPE SHUFFLE
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: C6 39 00 00
+#
+name: TAPE RANDOM
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: C6 39 00 00
+#
+name: TAPE AUTO SPACE
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: CC 33 00 00
+#
+name: TAPE TIME EDIT
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: CD 32 00 00
+#
+name: TAPE MEMORY SHIFT
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: CE 31 00 00
+#
+name: TAPE 10
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: CF 30 00 00
+#
+name: TAPE 11
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: D0 2F 00 00
+#
+name: TAPE 12
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: D1 2E 00 00
+#
+name: TAPE 13
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: D2 2D 00 00
+#
+name: TAPE 14
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: D3 2C 00 00
+#
+name: TAPE 15
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: D4 2B 00 00
+#
+name: TAPE 16
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: D5 2A 00 00
+#
+name: TAPE 17
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: D6 29 00 00
+#
+name: TAPE 18
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: D7 28 00 00
+#
+name: TAPE 19
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: D8 27 00 00
+#
+name: TAPE DISC
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: DA 25 00 00
+#
+name: TAPE TRACK
+type: parsed
+protocol: NECext
+address: D2 0D 00 00
+command: DB 24 00 00

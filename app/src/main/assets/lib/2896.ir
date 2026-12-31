@@ -1,0 +1,398 @@
+Filetype: IR signals file
+Version: 1
+#
+name: BK003 POWER OFF
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 01 FE 00 00
+#
+name: BK003 POWER ON
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 02 FD 00 00
+#
+name: BK003 MUTE
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 03 FC 00 00
+#
+name: BK003 V1
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 05 FA 00 00
+#
+name: BK003 TV
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 06 F9 00 00
+#
+name: BK003 V2
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 09 F6 00 00
+#
+name: BK003 TAPE
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 0B F4 00 00
+#
+name: BK003 DVD
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 0D F2 00 00
+#
+name: BK003 CD
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 0F F0 00 00
+#
+name: BK003 CENTER-
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 15 EA 00 00
+#
+name: BK003 CENTER+
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 16 E9 00 00
+#
+name: BK003 REAR-
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 19 E6 00 00
+#
+name: BK003 REAR+
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 1A E5 00 00
+#
+name: BK003 SUB-
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 1D E2 00 00
+#
+name: BK003 SUB+
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 1E E1 00 00
+#
+name: BK003 LEFT
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 1F E0 00 00
+#
+name: BK003 RIGHT
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 20 DF 00 00
+#
+name: BK003 VOLUME-
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 23 DC 00 00
+#
+name: BK003 VOLUME+
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 24 DB 00 00
+#
+name: BK003 NUMBER +10
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 29 D6 00 00
+#
+name: BK003 EQ
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 2A D5 00 00
+#
+name: BK003 DVD-AUDIO
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 2B D4 00 00
+#
+name: BK003 DOWN
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 2D D2 00 00
+#
+name: BK003 UP
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 2E D1 00 00
+#
+name: BK003 MENU
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 2F D0 00 00
+#
+name: BK003 ENTER/SELECT
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 30 CF 00 00
+#
+name: BK003 NUMBER 1
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 31 CE 00 00
+#
+name: BK003 NUMBER 2
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 32 CD 00 00
+#
+name: BK003 NUMBER 3
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 33 CC 00 00
+#
+name: BK003 NUMBER 4
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 35 CA 00 00
+#
+name: BK003 NUMBER 5
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 36 C9 00 00
+#
+name: BK003 NUMBER 6
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 37 C8 00 00
+#
+name: BK003 NUMBER 7
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 39 C6 00 00
+#
+name: BK003 NUMBER 8
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 3A C5 00 00
+#
+name: BK003 NUMBER 9
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 3B C4 00 00
+#
+name: BK003 NUMBER 0
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 3E C1 00 00
+#
+name: Code 62
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 3E C1 00 00
+#
+name: BK003 Z
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 3F C0 00 00
+#
+name: BK003 SAVE
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 40 BF 00 00
+#
+name: BK003 SAT
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 4A B5 00 00
+#
+name: BK003 PRESET+
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 4B B4 00 00
+#
+name: BK003 PANORAMA+
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 4E B1 00 00
+#
+name: BK003 INFO
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 53 AC 00 00
+#
+name: BK003 BASS-
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 65 9A 00 00
+#
+name: BK003 GAME
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 6A 95 00 00
+#
+name: BK003 MOVIE
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 72 8D 00 00
+#
+name: BK003 AM
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 76 89 00 00
+#
+name: BK003 TREBLE-
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 79 86 00 00
+#
+name: BK003 EXIT
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 7D 82 00 00
+#
+name: BK003 DIMENSION+
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 81 7E 00 00
+#
+name: BK003 CINEMA
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 8A 75 00 00
+#
+name: BK003 FM
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 8E 71 00 00
+#
+name: BK003 MONO
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 9A 65 00 00
+#
+name: BK003 IMAGE+
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: 9E 61 00 00
+#
+name: BK003 NEO:6
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: AA 55 00 00
+#
+name: BK003 MUSIC
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: B2 4D 00 00
+#
+name: BK003 SLEEP
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: B3 4C 00 00
+#
+name: BK003 PRESET-
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: C6 39 00 00
+#
+name: BK003 SURROUND
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: CA 35 00 00
+#
+name: BK003 PANORAMA-
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: CE 31 00 00
+#
+name: BK003 STEREO
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: E2 1D 00 00
+#
+name: BK003 BASS+
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: E5 1A 00 00
+#
+name: BK003 PRO LOGIC IIX
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: EA 15 00 00
+#
+name: BK003 IMAGE-
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: EE 11 00 00
+#
+name: BK003 TREBLE+
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: F9 06 00 00
+#
+name: BK003 DIMENSION-
+type: parsed
+protocol: NECext
+address: 8B 47 00 00
+command: FE 01 00 00

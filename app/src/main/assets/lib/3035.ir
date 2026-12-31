@@ -1,0 +1,80 @@
+Filetype: IR signals file
+Version: 1
+#
+name: REMOTE VOLUME UP
+type: parsed
+protocol: NECext
+address: 87 7B 00 00
+command: 11 EE 00 00
+#
+name: REMOTE VOLUME DOWN
+type: parsed
+protocol: NECext
+address: 87 7B 00 00
+command: 12 ED 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 87 7B 00 00
+command: 40 BF 00 00
+#
+name: Vol up
+type: parsed
+protocol: NECext
+address: 87 7B 00 00
+command: 42 BD 00 00
+#
+name: Vol dn
+type: parsed
+protocol: NECext
+address: 87 7B 00 00
+command: 43 BC 00 00
+#
+name: REMOTE
+type: parsed
+protocol: NECext
+address: 87 7B 00 00
+command: 45 BA 00 00
+#
+name: PHONO
+type: parsed
+protocol: NECext
+address: 87 7B 00 00
+command: 52 AD 00 00
+#
+name: CD
+type: parsed
+protocol: NECext
+address: 87 7B 00 00
+command: 53 AC 00 00
+#
+name: VIDEO 1
+type: parsed
+protocol: NECext
+address: 87 7B 00 00
+command: 54 AB 00 00
+#
+name: TUNER
+type: parsed
+protocol: NECext
+address: 87 7B 00 00
+command: 55 AA 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 87 7B 00 00
+command: 5B A4 00 00
+#
+name: AUX
+type: parsed
+protocol: NECext
+address: 87 7B 00 00
+command: 5C A3 00 00
+#
+name: VIDEO 2
+type: parsed
+protocol: NECext
+address: 87 7B 00 00
+command: 5D A2 00 00

@@ -1,0 +1,14 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Cool 24
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 5 8 8 8 8 8 8 8 8 8 8
+#
+name: Heat 24
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 5 8 8 8 8 8 8 8 8 8 8

@@ -1,0 +1,738 @@
+#
+name: 3084,3979,4002,4038,4065,4068,4163,4505,4530,4531,4578,5257,5260,5267
+type: parsed
+protocol: RC6
+address: 04 00 00 00
+command: 0C 00 00 00
+#
+name: 3181,4630,4675,5124,5295,5336,5337
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 0E 00 00 00
+#
+name: 573,3836,4067,4069,5129,5296
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 12 00 00 00
+#
+name: 3362,4598,4600,4602,5058,5116
+type: parsed
+protocol: Pioneer
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: 551,553,3318,3668,4037
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 41 BE 00 00
+#
+name: 568,569,4892,4961,5213
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 15 00 00 00
+#
+name: 557,3223,4447,5259,5266
+type: parsed
+protocol: Kaseikyo
+address: B0 02 20 00
+command: D0 03 00 00
+#
+name: 571,3095,4491,4691
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0C 00 00 00
+#
+name: 2580,4254,4255,5082
+type: parsed
+protocol: NECext
+address: 10 ED 00 00
+command: 1F E0 00 00
+#
+name: 548,2965,4048
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 14 00 00 00
+#
+name: 549,3935,4003
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 30 00 00 00
+#
+name: 3140,3144,3145
+type: parsed
+protocol: NECext
+address: 72 CD 00 00
+command: 0E F1 00 00
+#
+name: 3223,4447,5259
+type: parsed
+protocol: Kaseikyo
+address: B0 02 20 00
+command: E0 03 00 00
+#
+name: 3223,4447,5259
+type: parsed
+protocol: Kaseikyo
+address: B0 02 20 00
+command: F0 03 00 00
+#
+name: 3262,4815,5235
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 0C 00 00 00
+#
+name: 3503,3532,3534
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 21 DE 00 00
+#
+name: 3503,3532,3534
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 22 DD 00 00
+#
+name: 3679,4391,4402
+type: parsed
+protocol: NECext
+address: D2 2B 00 00
+command: 04 FB 00 00
+#
+name: 566,569
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 15 00 00 00
+#
+name: 2664,4677
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 00 00 00 00
+#
+name: 3448,4000
+type: parsed
+protocol: NECext
+address: 0A F7 00 00
+command: 00 FF 00 00
+#
+name: 3680,3684
+type: parsed
+protocol: NECext
+address: 45 B5 00 00
+command: 12 ED 00 00
+#
+name: 3730,5297
+type: parsed
+protocol: JVC
+address: EF 00 00 00
+command: 40 00 00 00
+#
+name: 3856,3858
+type: parsed
+protocol: NECext
+address: B6 0C 00 00
+command: 88 77 00 00
+#
+name: 3856,3858
+type: parsed
+protocol: NECext
+address: B6 0C 00 00
+command: 89 76 00 00
+#
+name: 3856,3858
+type: parsed
+protocol: NECext
+address: B6 0C 00 00
+command: 91 6E 00 00
+#
+name: 3979,4065
+type: parsed
+protocol: RC6
+address: 04 00 00 00
+command: 2C 00 00 00
+#
+name: 4184,4187
+type: raw
+frequency: 32600
+duty_cycle: 0.330000
+data: 300 2100 300 2100 300 2100 300 900 300 900 300 2100 300 2100 300 900 300 900 300 2100 300 900 300 900 300 900 300 900 300 900 300 900 300 24000 300 2100 300 2100 300 2100 300 900 300 900 300 2100 300 2100 300 900 300 900 300 2100 300 900 300 900 300 900 300 900 300 900 300 900 300
+#
+name: 4635,4651
+type: raw
+frequency: 58000
+duty_cycle: 0.330000
+data: 3680 3680 460 920 460 1840 460 920 460 1840 460 920 460 920 460 1840 460 1840 460 1840 460 920 460 1840 460 1840 460 1840 460 920 460 1840 460 920 460 1840 460 1840 460 920 460 920 460 920 460 1840 460 920 460 920 460
+#
+name: 5258,5265
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 80 00 00 00
+#
+name: 5258,5265
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: F6 00 00 00
+#
+name: 5258,5265
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: F7 00 00 00
+#
+name: 5260,5267
+type: parsed
+protocol: RC6
+address: 04 00 00 00
+command: 3F 00 00 00
+#
+name: 5260,5267
+type: parsed
+protocol: RC6
+address: 04 00 00 00
+command: 8E 00 00 00
+#
+name: 5261,5263
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 0F 00 00 00
+#
+name: 546
+type: parsed
+protocol: NECext
+address: BA 4B 00 00
+command: 4C B3 00 00
+#
+name: 549
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 08 00 00 00
+#
+name: 550
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: 1E 00 00 00
+#
+name: 552
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 4A 00 00 00
+#
+name: 555
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 1A 00 00 00
+#
+name: 556
+type: parsed
+protocol: Kaseikyo
+address: 80 02 20 00
+command: D0 03 00 00
+#
+name: 559
+type: parsed
+protocol: RC6
+address: 30 00 00 00
+command: 0C 00 00 00
+#
+name: 560
+type: parsed
+protocol: RC6
+address: 04 00 00 00
+command: C7 00 00 00
+#
+name: 561
+type: parsed
+protocol: NEC
+address: AF 00 00 00
+command: BC 00 00 00
+#
+name: 563
+type: raw
+frequency: 40000
+duty_cycle: 0.33
+data: 8500 4225 500 1500 500 1500 500 500 500 500 500 500 500 1500 500 500 500 1500 500 500 500 500 500 1500 500 1500 500 1500 500 500 500 1500 500 500 500 1500 500 500 500 500 500 1500 500 1500 500 500 500 500 500 1500 500 500 500 1500 500 1500 500 500 500 500 500 1500 500 1500 500 500 500 26000 8500 4225 500 1500 500 1500 500 1500 500 1500 500 500 500 1500 500 500 500 1500 500 500 500 500 500 500 500 500 500 1500 500 500 500 1500 500 500 500 500 500 500 500 1500 500 1500 500 1500 500 1500 500 500 500 1500 500 1500 500 1500 500 500 500 500 500 500 500 500 500 1500 500 500 500
+#
+name: 564
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 8348 4516 572 570 569 544 595 545 574 566 574 540 599 541 567 572 567 547 603 1677 571 1684 575 1679 600 1681 567 1687 572 1682 597 1684 575 1679 569 1685 594 546 573 1681 598 542 577 563 576 538 601 1679 569 1685 574 566 573 1681 567 573 566 1688 571 1683 597 1685 574 540 599 540 568 40177 8374 2266 573
+#
+name: 566
+type: parsed
+protocol: SIRC20
+address: 5A 1C 00 00
+command: 15 00 00 00
+#
+name: 572
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 9072 4364 664 1566 664 451 663 1567 663 453 661 454 660 478 636 1594 636 479 635 1595 635 480 635 1596 634 481 634 1597 633 1597 634 482 633 1598 632 482 633 482 633 482 633 482 633 482 633 482 633 1597 633 1598 632 1598 632 1598 632 1598 632 1598 632 1598 632 1598 632 482 633 482 633 39968 9043 2203 634 95675 9067 2203 634 95675 9067 2203 634
+#
+name: 574
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 03 00 00 00
+#
+name: 575
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 10 00 00 00
+#
+name: 2554
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 07 00 00 00
+#
+name: 2693
+type: parsed
+protocol: RC5
+address: 19 00 00 00
+command: 0C 00 00 00
+#
+name: 2693
+type: parsed
+protocol: RC5X
+address: 19 00 00 00
+command: 7B 00 00 00
+#
+name: 2693
+type: parsed
+protocol: RC5X
+address: 19 00 00 00
+command: 7C 00 00 00
+#
+name: 3001
+type: parsed
+protocol: RC5
+address: 0C 00 00 00
+command: 02 00 00 00
+#
+name: 3001
+type: parsed
+protocol: RC5
+address: 0C 00 00 00
+command: 0E 00 00 00
+#
+name: 3001
+type: parsed
+protocol: RC5
+address: 0C 00 00 00
+command: 0F 00 00 00
+#
+name: 3002
+type: parsed
+protocol: NEC
+address: 07 00 00 00
+command: 01 00 00 00
+#
+name: 3054
+type: parsed
+protocol: RC5
+address: 17 00 00 00
+command: 00 00 00 00
+#
+name: 3084
+type: parsed
+protocol: RC6
+address: 04 00 00 00
+command: 97 00 00 00
+#
+name: 3158
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 12 00 00 00
+#
+name: 3168
+type: raw
+frequency: 38500
+duty_cycle: 0.330000
+data: 8000 4000 500 1500 500 500 500 1500 500 500 500 1500 500 500 500 500 500 500 500 4000 500 1500 500 500 500 1500 500 500 500 1500 500 500 500 500 500 500 500
+#
+name: 3191
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 59 00 00 00
+#
+name: 3225
+type: raw
+frequency: 37000
+duty_cycle: 0.330000
+data: 3456 1728 432 432 432 432 432 1296 432 432 432 1296 432 432 432 1296 432 432 432 432 432 1296 432 432 432 432 432 1296 432 1296 432 432 432 432 432 432 432 432 432 432 432 432 432 432 432 1296 432 432 432 432 432 1296 432 432 432 432 432 432 432 432 432 432 432 432 432 1296 432 432 432 1296 432 432 432 432 432 432 432 432 432 432 432 432 432 1296 432 1296 432 432 432 432 432 432 432 1296 432 432 432 1296 432
+#
+name: 3225
+type: raw
+frequency: 37000
+duty_cycle: 0.330000
+data: 3456 1728 432 432 432 432 432 1296 432 432 432 1296 432 432 432 1296 432 432 432 432 432 1296 432 432 432 432 432 1296 432 1296 432 432 432 432 432 432 432 432 432 432 432 432 432 432 432 1296 432 432 432 432 432 1296 432 432 432 432 432 432 432 1296 432 432 432 432 432 1296 432 432 432 1296 432 432 432 432 432 432 432 432 432 432 432 432 432 1296 432 1296 432 432 432 432 432 1296 432 1296 432 432 432 1296 432
+#
+name: 3227
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 264 792 264 1848 264 1848 264 792 264 792 264 792 264 792 264 792 264 792 264 792 264 792 264 1848 264 1848 264 792 264 792 264 43560 264 792 264 1848 264 1848 264 792 264 792 264 1848 264 1848 264 1848 264 1848 264 1848 264 1848 264 792 264 792 264 1848 264 1848 264
+#
+name: 3228
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 264 792 264 792 264 792 264 1848 264 792 264 1848 264 792 264 792 264 792 264 1848 264 1848 264 792 264 1848 264 792 264 792 264 43560 264 792 264 792 264 792 264 1848 264 792 264 792 264 1848 264 1848 264 1848 264 792 264 792 264 1848 264 792 264 1848 264 1848 264
+#
+name: 3291
+type: parsed
+protocol: NECext
+address: 00 DF 00 00
+command: 0F F0 00 00
+#
+name: 3302
+type: parsed
+protocol: RC5
+address: 0F 00 00 00
+command: 0C 00 00 00
+#
+name: 3331
+type: raw
+frequency: 36000
+duty_cycle: 0.330000
+data: 2664 888 444 444 444 444 444 888 444 888 1332 888 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 888 888 888 444 444 888 444 444 444 444 444 444 444 444 444 444 444 444 444 444 888 888 444 444 444 444 444 444 888 444 444 444 444 444 444
+#
+name: 3331
+type: raw
+frequency: 36000
+duty_cycle: 0.330000
+data: 2664 888 444 444 444 444 444 888 444 888 1332 888 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 888 888 888 444 444 888 444 444 444 444 444 444 444 444 444 444 444 444 444 444 888 888 888 888 444 444 444 444 444 444 444 444 888
+#
+name: 3331
+type: raw
+frequency: 36000
+duty_cycle: 0.330000
+data: 2664 888 444 444 444 444 444 888 444 888 1332 888 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 888 888 888 444 444 888 444 444 444 444 444 444 444 444 444 444 444 444 444 444 888 888 888 888 444 444 444 444 444 444 888 888 444
+#
+name: 3332
+type: raw
+frequency: 36000
+duty_cycle: 0.330000
+data: 2664 888 444 444 444 444 444 888 444 888 1332 888 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 888 888 888 444 444 888 444 444 444 444 444 444 444 444 444 444 444 444 888 888 444 444 444 444 444 444 444 444 888 444 444 444 444 444 444
+#
+name: 3332
+type: raw
+frequency: 36000
+duty_cycle: 0.330000
+data: 2664 888 444 444 444 444 444 888 444 888 1332 888 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 888 888 888 444 444 888 444 444 444 444 444 444 444 444 444 444 444 444 888 888 444 444 888 888 444 444 444 444 444 444 444 444 888
+#
+name: 3332
+type: raw
+frequency: 36000
+duty_cycle: 0.330000
+data: 2664 888 444 444 444 444 444 888 444 888 1332 888 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 888 888 888 444 444 888 444 444 444 444 444 444 444 444 444 444 444 444 888 888 444 444 888 888 444 444 444 444 444 444 888 888 444
+#
+name: 3333
+type: raw
+frequency: 36000
+duty_cycle: 0.330000
+data: 2664 888 444 444 444 444 444 888 444 888 1332 888 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 888 888 888 444 444 888 444 444 444 444 444 444 444 444 444 444 444 444 888 444 444 888 888 888 444 444 444 444 444 444 444 444 888
+#
+name: 3333
+type: raw
+frequency: 36000
+duty_cycle: 0.330000
+data: 2664 888 444 444 444 444 444 888 444 888 1332 888 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 888 888 888 444 444 888 444 444 444 444 444 444 444 444 444 444 444 444 888 444 444 888 888 888 444 444 444 444 444 444 888 888 444
+#
+name: 3334
+type: raw
+frequency: 36000
+duty_cycle: 0.330000
+data: 2664 888 444 444 444 444 444 888 444 888 1332 888 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 888 888 888 444 444 888 444 444 444 444 444 444 444 444 444 444 888 888 444 444 444 444 444 444 444 444 444 444 888 444 444 444 444 444 444
+#
+name: 3334
+type: raw
+frequency: 36000
+duty_cycle: 0.330000
+data: 2664 888 444 444 444 444 444 888 444 888 1332 888 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 888 888 888 444 444 888 444 444 444 444 444 444 444 444 444 444 888 888 444 444 444 444 888 888 444 444 444 444 444 444 444 444 888
+#
+name: 3334
+type: raw
+frequency: 36000
+duty_cycle: 0.330000
+data: 2664 888 444 444 444 444 444 888 444 888 1332 888 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 888 888 888 444 444 888 444 444 444 444 444 444 444 444 444 444 888 888 444 444 444 444 888 888 444 444 444 444 444 444 888 888 444
+#
+name: 3355
+type: raw
+frequency: 36000
+duty_cycle: 0.330000
+data: 2664 888 444 444 444 444 444 888 444 888 1332 888 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 444 888 444 444 444 444 444 444 888 444 444 444 444 444 444 444 444 888 888 444 444 444 444 444 444 444 444 444 444 888 444 444 888 444 444 444
+#
+name: 3564
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 8800 4400 550 550 550 1650 550 1650 550 550 550 550 550 1650 550 1650 550 550 550 550 550 550 550 550 550 550 550 550 550 1650 550 550 550 550 550 1650 550 1650 550 550 550 550 550 1650 550 1650 550 1650 550 1650 550 1650 550 1650 550 1650 550 550 550 550 550 550 550 1650 550 550 550 550 550 1650 550 550 550 1650 550 1650 550 1650 550 550 550 1650 550 1650 550 550 550
+#
+name: 3597
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 01 00 00 00
+#
+name: 3635
+type: parsed
+protocol: NECext
+address: 08 E6 00 00
+command: 43 BC 00 00
+#
+name: 3679
+type: parsed
+protocol: NECext
+address: D2 2B 00 00
+command: 8C 73 00 00
+#
+name: 3679
+type: parsed
+protocol: NECext
+address: D2 2B 00 00
+command: 99 66 00 00
+#
+name: 3730
+type: parsed
+protocol: JVC
+address: EF 00 00 00
+command: 4C 00 00 00
+#
+name: 3732
+type: parsed
+protocol: JVC
+address: 6F 00 00 00
+command: 0B 00 00 00
+#
+name: 3836
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: F3 00 00 00
+#
+name: 3859
+type: parsed
+protocol: NECext
+address: B6 58 00 00
+command: 80 7F 00 00
+#
+name: 3859
+type: parsed
+protocol: NECext
+address: B6 58 00 00
+command: 81 7E 00 00
+#
+name: 3914
+type: parsed
+protocol: RC5
+address: 1B 00 00 00
+command: 0C 00 00 00
+#
+name: 3933
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: F8 00 00 00
+#
+name: 3933
+type: parsed
+protocol: Samsung32
+address: 10 00 00 00
+command: F9 00 00 00
+#
+name: 3934
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 1E 00 00 00
+#
+name: 3935
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 31 00 00 00
+#
+name: 3935
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 75 00 00 00
+#
+name: 3935
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 76 00 00 00
+#
+name: 4019
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 02 00 00 00
+#
+name: 4036
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 16 00 00 00
+#
+name: 4046
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 57 00 00 00
+#
+name: 4047
+type: parsed
+protocol: RC5
+address: 1D 00 00 00
+command: 0D 00 00 00
+#
+name: 4146
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: C5 00 00 00
+#
+name: 4151
+type: parsed
+protocol: RC5
+address: 13 00 00 00
+command: 0C 00 00 00
+#
+name: 4337
+type: parsed
+protocol: NECext
+address: 5C A2 00 00
+command: 13 EC 00 00
+#
+name: 4444
+type: parsed
+protocol: Kaseikyo
+address: AC 02 20 00
+command: D1 03 00 00
+#
+name: 4447
+type: parsed
+protocol: Kaseikyo
+address: B0 02 20 02
+command: 30 01 00 00
+#
+name: 4539
+type: parsed
+protocol: SIRC20
+address: 5A 13 00 00
+command: 15 00 00 00
+#
+name: 4543
+type: parsed
+protocol: NECext
+address: 40 2F 00 00
+command: 03 FC 00 00
+#
+name: 4602
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: 4644
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 0C 00 00 00
+#
+name: 4645
+type: parsed
+protocol: NECext
+address: 00 99 00 00
+command: 53 AC 00 00
+#
+name: 4651
+type: raw
+frequency: 58000
+duty_cycle: 0.330000
+data: 3680 3680 460 920 460 1840 460 920 460 1840 460 920 460 920 460 1840 460 920 460 1840 460 920 460 1840 460 920 460 1840 460 920 460 1840 460 920 460 1840 460 1840 460 920 460 1840 460 920 460 1840 460 920 460 1840 460
+#
+name: 4651
+type: raw
+frequency: 58000
+duty_cycle: 0.330000
+data: 3680 3680 460 920 460 1840 460 920 460 1840 460 920 460 920 460 1840 460 1840 460 1840 460 920 460 1840 460 920 460 1840 460 920 460 1840 460 920 460 1840 460 1840 460 920 460 920 460 920 460 1840 460 920 460 1840 460
+#
+name: 4770
+type: parsed
+protocol: Samsung32
+address: 05 00 00 00
+command: 02 00 00 00
+#
+name: 4838
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 00 00 00 00
+#
+name: 4892
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 03 00 00 00
+#
+name: 4892
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 2E 00 00 00
+#
+name: 4892
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 2F 00 00 00
+#
+name: 4893
+type: parsed
+protocol: SIRC20
+address: 7A 0A 00 00
+command: 15 00 00 00
+#
+name: 4960
+type: parsed
+protocol: SIRC20
+address: 5A 02 00 00
+command: 15 00 00 00
+#
+name: 5181
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 16 00 00 00
+#
+name: 5381
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 0B 00 00 00

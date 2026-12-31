@@ -1,0 +1,128 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: CC 00 00 00
+#
+name: Vol up
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 1E 00 00 00
+#
+name: Vol dn
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 1F 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 9C 00 00 00
+#
+name: BassUp
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 4C 00 00 00
+#
+name: BassDown
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 4D 00 00 00
+#
+name: Alexa
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: CA 00 00 00
+#
+name: HDMI
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 4A 00 00 00
+#
+name: TV
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: DF 00 00 00
+#
+name: Bluetooth
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 29 00 00 00
+#
+name: NET
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: BC 00 00 00
+#
+name: ClearVoice
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 5C 00 00 00
+#
+name: 3DSurround
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: C9 00 00 00
+#
+name: Sound Movie
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: D9 00 00 00
+#
+name: Sound TV
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: F1 00 00 00
+#
+name: Sound Music
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: DA 00 00 00
+#
+name: Sound Sports
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: DB 00 00 00
+#
+name: Sound Game
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: DC 00 00 00
+#
+name: Sound Stereo
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 50 00 00 00
+#
+name: Bass EXT
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 8B 00 00 00
+#
+name: Info
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 4E 00 00 00

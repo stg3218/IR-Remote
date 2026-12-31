@@ -1,0 +1,20 @@
+Filetype: IR signals file
+Version: 1
+#
+name: MULTI CHANEL INPUT
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 04 FB 00 00
+#
+name: DVD
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 8C 73 00 00
+#
+name: Code 140
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 8C 73 00 00

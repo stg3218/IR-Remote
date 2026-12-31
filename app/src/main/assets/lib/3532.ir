@@ -1,0 +1,260 @@
+Filetype: IR signals file
+Version: 1
+#
+name: OPEN
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 20 DF 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 21 DE 00 00
+#
+name: Power off
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 22 DD 00 00
+#
+name: TITLE
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 23 DC 00 00
+#
+name: MENU
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 24 DB 00 00
+#
+name: ENTER
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 25 DA 00 00
+#
+name: UP
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 26 D9 00 00
+#
+name: DOWN
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 27 D8 00 00
+#
+name: LEFT
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 28 D7 00 00
+#
+name: RIGHT
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 29 D6 00 00
+#
+name: ENTER 2
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 2A D5 00 00
+#
+name: PLAY
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 2B D4 00 00
+#
+name: PAUSE
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 2C D3 00 00
+#
+name: STOP
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 2D D2 00 00
+#
+name: SearchBack
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 2E D1 00 00
+#
+name: SearchForward
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 2F D0 00 00
+#
+name: Prev.
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 30 CF 00 00
+#
+name: NEXT
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 31 CE 00 00
+#
+name: SUBTITLE
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 33 CC 00 00
+#
+name: SUBTITLE 2
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 34 CB 00 00
+#
+name: AUDIO
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 35 CA 00 00
+#
+name: ANGLE
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 36 C9 00 00
+#
+name: Status
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 39 C6 00 00
+#
+name: SlowBack
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 3A C5 00 00
+#
+name: SlowForward
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 3B C4 00 00
+#
+name: StepBack
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 3C C3 00 00
+#
+name: StepForward
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 3D C2 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 60 9F 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 61 9E 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 62 9D 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 63 9C 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 64 9B 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 65 9A 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 66 99 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 67 98 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 68 97 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 69 96 00 00
+#
+name: Prog.
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 6A 95 00 00
+#
+name: Check
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 6B 94 00 00
+#
+name: CLEAR
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 6C 93 00 00
+#
+name: Random
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 6D 92 00 00
+#
+name: AGAIN
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 6E 91 00 00
+#
+name: A-B
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 6F 90 00 00

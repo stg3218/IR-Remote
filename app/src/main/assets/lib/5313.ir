@@ -1,0 +1,164 @@
+Filetype: IR signals file
+Version: 1
+#
+name: tape play
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 00 00 00 00
+#
+name: tape bwd
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 01 00 00 00
+#
+name: tape fwd
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 02 00 00 00
+#
+name: tape stop
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 03 00 00 00
+#
+name: RECORD
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 04 00 00 00
+#
+name: deck a/b
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 06 00 00 00
+#
+name: tape dir a
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 07 00 00 00
+#
+name: cd play
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 08 00 00 00
+#
+name: cd pause/stop
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 09 00 00 00
+#
+name: cd fwd
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 0A 00 00 00
+#
+name: cd bwd
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 0B 00 00 00
+#
+name: cd searc fwd
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 0C 00 00 00
+#
+name: cd search bwd
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 0D 00 00 00
+#
+name: tuner preset+
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 10 00 00 00
+#
+name: tuner preset-
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 11 00 00 00
+#
+name: tuner abcde
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 12 00 00 00
+#
+name: phono
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 14 00 00 00
+#
+name: cd/dvd
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 15 00 00 00
+#
+name: TUNER
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 16 00 00 00
+#
+name: AUX
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 17 00 00 00
+#
+name: TAPE
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 18 00 00 00
+#
+name: md
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 19 00 00 00
+#
+name: Vol up
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1A 00 00 00
+#
+name: Vol dn
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1B 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1F 00 00 00
+#
+name: tape dir b
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 40 00 00 00
+#
+name: cd disc skip
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 4F 00 00 00
