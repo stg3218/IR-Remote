@@ -7,6 +7,9 @@ An offline Android remote control for phones with an infrared blaster, made with
 - **Find a device:** pick a type and brand, then step through power codes until it responds, or let the app send them for you.
 - **Your own remotes:** mix buttons from different devices, and set the labels, colors, order and room.
 - **Macros:** one tap sends several codes in order, with a wait you choose after each.
+- **Import:** open `.ir` files or text files of codes, paste Pronto or raw codes, or type a protocol, device and command. Try a code
+  and change its frequency before saving it.
+- **Backup:** copies your remotes and macros as `.ir` files to a folder a PC can open.
 - **Favorites**, volume-key control, and a built-in big-key keyboard.
 - **5,394 remotes from 1,426 brands**, including 61 brands of display boards.
 - No scrolling, no ads, no internet permission. It can also be the phone's home screen.

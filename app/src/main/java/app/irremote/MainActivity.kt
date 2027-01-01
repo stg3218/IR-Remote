@@ -1,17 +1,26 @@
 package app.irremote
 
 import android.app.Activity
+import android.content.ActivityNotFoundException
+import android.content.ClipboardManager
 import android.content.Intent
 import android.content.pm.PackageManager
+import android.media.MediaScannerConnection
+import android.net.Uri
 import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
+import android.provider.OpenableColumns
 import android.view.KeyEvent
 import android.view.View
 import android.view.WindowManager
 import android.widget.LinearLayout
 import app.irremote.ir.Blaster
+import app.irremote.ir.CodeReader
+import app.irremote.ir.Imported
+import app.irremote.ir.IrCode
 import app.irremote.ir.NamedCode
+import app.irremote.ir.Protocol
 import java.io.File
 import java.util.concurrent.Executors
 
@@ -170,17 +179,16 @@ class MainActivity : Activity() {
             })
             b.fill(row().apply {
                 fill(big("Find a device", ACCENT) { chooseType(::openRemote) })
-                fill(big("Make new", small = "Remote or macro") { push(makeNew()) })
+                fill(big("Make new", small = "or import") { push(makeNew()) })
             })
         }
     }
 
     private fun item(r: Store.SavedRemote) = if (r.macro) Item(r.title, "Macro", MACRO) { openSaved(r) } else Item(r.title) { openSaved(r) }
 
-    private fun contents(l: List<Store.SavedRemote>): String {
-        fun count(n: Int, what: String) = if (n == 0) null else if (n == 1) "1 $what" else "$n ${what}s"
-        return listOfNotNull(count(l.count { !it.macro }, "remote"), count(l.count { it.macro }, "macro")).joinToString(", ")
-    }
+    private fun count(n: Int, what: String) = if (n == 1) "1 $what" else "$n ${what}s"
+    private fun contents(l: List<Store.SavedRemote>) = listOf("remote" to l.count { !it.macro }, "macro" to l.count { it.macro })
+        .filter { it.second > 0 }.joinToString(", ") { (what, n) -> count(n, what) }
 
     private fun room(name: String): Screen {
         var page = 0
@@ -309,7 +317,7 @@ class MainActivity : Activity() {
         fun item(b: String) = Item(b) { scan(type, b, pick) }
         if (brands.size <= 14) push(list(type.label, listOf(any) + brands.map(::item)))
         else push(list(type.label, listOf(any, Item("${brands.size} brands", "Pick a letter") {}) +
-            Library.letterGroups(brands).map { (label, names) -> Item(label, "${names.size} brands") { push(list("$label brands", names.map(::item))) } }, 2, 5))
+            Library.letterGroups(brands).map { (label, names) -> Item(label, count(names.size, "brand")) { push(list("$label brands", names.map(::item))) } }, 2, 5))
     }
 
     private fun scan(type: DeviceType, brand: String?, pick: (Remote) -> Unit): Unit = load({ library.powerCodes(type, brand) }) { codes ->
@@ -373,7 +381,7 @@ class MainActivity : Activity() {
         code.remoteIds.mapNotNull { library.remote(it) }.map { it to runCatching { library.buttons(it.id).size }.getOrDefault(0) }.sortedByDescending { it.second }
     }) { found ->
         if (found.size == 1) pick(found[0].first)
-        else push(list("Pick a remote to try", found.map { (r, n) -> Item(r.title, "$n buttons") { pick(r) } }, rows = 4))
+        else push(list("Pick a remote to try", found.map { (r, n) -> Item(r.title, count(n, "button")) { pick(r) } }, rows = 4))
     }
 
     private fun openRemote(r: Remote): Unit = load({ library.buttons(r.id) }) { push(remote(r.title, it)) }
@@ -443,6 +451,171 @@ class MainActivity : Activity() {
                 macro(r.file, run = false)
             }
         })
+        b.fill(big("Import", GREEN, 32f, "Files, codes and backup") { push(importMenu()) })
+    }
+
+    // ---- importing
+
+    /** The app's own folder on the phone's storage. A PC can reach it over USB, and no permission is needed. */
+    private fun folder(): File? = getExternalFilesDir(null)?.also { dir ->
+        val note = File(dir, NOTE)
+        if (!note.exists()) runCatching {
+            note.writeText("Put .ir or .txt files here. Then in IR Remote: Make new > Import > Files from a PC.\r\n")
+            showToPc(listOf(note))
+        }
+    }
+    private fun showToPc(files: List<File>) = MediaScannerConnection.scanFile(this, files.map { it.path }.toTypedArray(), null, null)
+    /** The files put there from a PC, and the app's own backup copies. */
+    private fun waiting(): Pair<List<File>, List<File>> = folder()?.walkTopDown()?.maxDepth(3)
+        ?.filter { it.isFile && it.extension.lowercase() in setOf("ir", "txt") && it.name != NOTE }?.sortedBy { it.path.lowercase() }?.toList().orEmpty().partition { it.parentFile?.name != BACKUP }
+
+    private fun importMenu(): Screen {
+        var status = ""
+        return Screen("Import") { b ->
+            if (status.isNotEmpty()) b.fixed(text(status, 18f), dp(104))
+            b.fill(big("Files from a PC", ACCENT, small = count(waiting().first.size, "file")) { push(pcFiles()) })
+            b.fill(big("Choose a file", small = "With the phone's own file list") {
+                try {
+                    @Suppress("DEPRECATION")
+                    startActivityForResult(Intent(Intent.ACTION_OPEN_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType("*/*")
+                        .putExtra("android.content.extra.SHOW_ADVANCED", true), PICK_FILE) // or Android 4.4 hides the internal storage
+                } catch (e: ActivityNotFoundException) { status = "This phone has no file list."; render() }
+            })
+            b.fill(row().apply {
+                fill(big("Paste a code") { paste { status = it; render() } })
+                fill(big("Type a code") { typeCode() })
+            })
+            b.fill(big("Back up", small = "Copies your remotes for a PC", enabled = store.remotes().isNotEmpty()) {
+                val to = folder()?.let { File(it, BACKUP) }
+                load({ runCatching { store.backUp(to!!) }.getOrNull() }) { done ->
+                    if (done != null) showToPc(done)
+                    status = if (done == null) "The phone's storage can't be used right now." else "Copied ${contents(store.remotes())} to\n$PC_PATH > $BACKUP"
+                    render()
+                }
+            })
+        }
+    }
+
+    private fun pcFiles(): Screen {
+        var page = 0
+        return Screen("Files from a PC") { b ->
+            val (files, backup) = waiting()
+            if (files.isEmpty() && backup.isEmpty()) {
+                b.fill(text("No files yet.\n\n1. Plug the phone into a PC and choose Media sync (MTP).\n\n2. Copy .ir or .txt files into this folder on the phone:\n$PC_PATH", 20f, MUTED), 3f)
+                b.fill(big("Look again", GREEN) { render() })
+                return@Screen
+            }
+            val all = Item("Import all ${files.size}", color = ACCENT) { open(files) }
+            val restore = Item("Restore backup", count(backup.size, "file"), GREEN) { open(backup) }
+            grid(b, listOfNotNull(all.takeIf { files.size > 1 }, restore.takeIf { backup.isNotEmpty() }) + files.map { f ->
+                Item(f.nameWithoutExtension, f.parentFile?.takeIf { it != folder() }?.name) { open(listOf(f)) }
+            }, 1, rows, page) { page = it; render() }
+        }
+    }
+
+    private fun open(files: List<File>): Unit = load({
+        files.map { f -> runCatching { require(f.length() <= CodeReader.MAX_BYTES) { "That file is too big to be a remote." }; CodeReader.read(f.readBytes(), f.nameWithoutExtension) } }
+    }, ::show)
+
+    @Deprecated("Deprecated in Java")
+    override fun onActivityResult(request: Int, result: Int, data: Intent?) {
+        val uri = data?.data
+        if (request == PICK_FILE && result == RESULT_OK && uri != null) load({ listOf(runCatching { read(uri) }) }, ::show)
+    }
+
+    private fun read(uri: Uri): Imported {
+        val name = contentResolver.query(uri, arrayOf(OpenableColumns.DISPLAY_NAME), null, null, null)?.use { if (it.moveToFirst()) it.getString(0) else null } ?: "Imported"
+        val bytes = contentResolver.openInputStream(uri)!!.use { s ->
+            val out = java.io.ByteArrayOutputStream()
+            val part = ByteArray(16384)
+            while (out.size() <= CodeReader.MAX_BYTES) { val n = s.read(part); if (n < 0) break; out.write(part, 0, n) }
+            out.toByteArray()
+        }
+        return CodeReader.read(bytes, name.substringBeforeLast('.'))
+    }
+
+    private fun paste(problem: (String) -> Unit) {
+        val clip = (getSystemService(CLIPBOARD_SERVICE) as ClipboardManager).primaryClip
+        val s = if (clip == null || clip.itemCount == 0) "" else clip.getItemAt(0).coerceToText(this)?.toString().orEmpty()
+        if (s.isBlank()) problem("There's nothing to paste. Copy a code in another app first.")
+        else if (s.length > CodeReader.MAX_BYTES) problem("That's too long to be a code.")
+        else load({ listOf(runCatching { CodeReader.read(s, "Pasted") }) }, ::show)
+    }
+
+    /** Shows what was read before anything is saved. */
+    private fun show(read: List<Result<Imported>>) {
+        val good = read.mapNotNull { it.getOrNull() }
+        val one = good.singleOrNull()
+        if (one != null && read.size == 1 && one.loose && one.codes.size == 1) { push(checkCode(one.codes[0].code)); return }
+        push(Screen(if (read.size == 1) one?.title ?: "Import" else "Import all") { b ->
+            if (good.isEmpty()) {
+                val why = if (read.size == 1) (read[0].exceptionOrNull() as? IllegalArgumentException)?.message ?: "The file couldn't be opened." else "None of the files could be read."
+                b.fill(text(why, 24f), 2f)
+                b.fill(big("Back") { pop() })
+                return@Screen
+            }
+            val skipped = good.sumOf { it.skipped }
+            b.fill(text(listOfNotNull(
+                if (one != null) count(one.codes.size, if (one.macro) "step" else "button") else count(good.size, "file"),
+                if (skipped > 0) "${count(skipped, "code")} couldn't be read" else null,
+                if (good.size < read.size) "${count(read.size - good.size, "file")} couldn't be read" else null,
+                if (one == null) "A name that's already in use gets a number." else null,
+            ).joinToString("\n\n"), 24f))
+            if (one != null && !one.macro) b.fill(big("Look at it first") { push(remote(one.title, one.codes)) })
+            b.fill(big(if (one == null) "Save them all" else if (one.macro) "Save macro" else "Save remote", GREEN, 28f) { good.forEach { store.add(it) }; goHome() })
+        })
+    }
+
+    /** A single code: try it, change its frequency, then put it on a remote. */
+    private fun checkCode(start: IrCode): Screen {
+        var code = start
+        var status = "Point the phone at the device"
+        lateinit var screen: Screen
+        screen = Screen("Check the code") { b ->
+            b.fixed(text(code.summary(), 20f), dp(64))
+            b.fill(big("Try it", ACCENT, 32f, status) {
+                blaster.send(code) { error -> status = error ?: "Sent. Did anything happen?"; if (stack.lastOrNull() === screen) render() }
+            }, 1.5f)
+            b.fill(big("Frequency", small = khz(code.effectiveCarrier)) {
+                push(list("Pick a frequency", FREQUENCIES.map { f -> Item(khz(f), color = if (f == code.effectiveCarrier) GREEN else SURFACE) { code = code.copy(carrierHz = f); pop() } }, 2, 5))
+            })
+            b.fill(big("Add to a remote", GREEN, 28f) {
+                chooseText("Label the button", "", BUTTON_NAMES) { label ->
+                    val button = NamedCode(label, code)
+                    push(list("Add it to", listOf(Item("New remote", color = ACCENT) {
+                        chooseText("Name the remote", "", REMOTE_NAMES) { name -> val r = store.create(name, listOf(button)); back(1); openSaved(r) }
+                    }) + store.remotes().filter { !it.macro }.map { r -> Item(r.title, r.room.ifEmpty { null }) { store.addButton(r, button); back(1); openSaved(r) } }))
+                }
+            })
+        }
+        return screen
+    }
+
+    private fun khz(hz: Int) = "%.1f kHz".format(java.util.Locale.US, hz / 1000.0)
+
+    /** Short codes as remote lists give them: a protocol, a device number and a command number, in hex. */
+    private fun typeCode() = push(list("Which protocol?", (Protocol.entries - Protocol.RAW).map { p ->
+        Item(p.label) {
+            val depth = stack.size
+            push(hexPad("${p.label} device", p.addressBits) { device ->
+                push(hexPad("${p.label} command", p.commandBits) { command -> back(depth); push(checkCode(IrCode(p, device, command))) })
+            })
+        }
+    }, 2, 5))
+
+    private fun hexPad(title: String, bits: Int, done: (Long) -> Unit): Screen {
+        var s = ""
+        val top = (1L shl bits) - 1
+        return Screen(title) { b ->
+            b.fixed(text(if (s.isEmpty()) "Hex, 0 to %X".format(top) else s, if (s.isEmpty()) 22f else 32f, if (s.isEmpty()) MUTED else TEXT), dp(56))
+            for (line in "123456789ABCDEF0".chunked(4)) b.fill(row().apply {
+                for (c in line) fill(big(c.toString(), size = 30f, pad = 0, enabled = (s + c).toLong(16) <= top && s.length < 8) { s = if (s == "0") c.toString() else s + c; render() })
+            })
+            b.fixed(row().apply {
+                fill(big("Delete", enabled = s.isNotEmpty()) { s = s.dropLast(1); render() })
+                fill(big("Next", GREEN, enabled = s.isNotEmpty()) { done(s.toLong(16)) })
+            }, dp(80))
+        }
     }
 
     private fun edit(file: File) = Screen("Edit") { b ->
@@ -450,7 +623,7 @@ class MainActivity : Activity() {
         val n = store.buttons(r).size
         val (what, part) = if (r.macro) "macro" to "step" else "remote" to "button"
         b.fill(big("Add ${part}s", GREEN) { addButtons(file) })
-        b.fill(big("Change ${part}s", small = if (n == 1) "1 $part" else "$n ${part}s", enabled = n > 0) { push(changeButtons(file)) })
+        b.fill(big("Change ${part}s", small = count(n, part), enabled = n > 0) { push(changeButtons(file)) })
         b.fill(big("Name", small = r.title) { chooseText("Name the $what", r.title, if (r.macro) MACRO_NAMES else REMOTE_NAMES) { store.rename(r, it); render() } })
         b.fill(big("Room", small = r.room.ifEmpty { "None" }) {
             chooseText("Which room?", r.room, (store.rooms() + ROOM_NAMES).distinct(), none = "No room") { store.setRoom(r, it); render() }
@@ -585,6 +758,11 @@ class MainActivity : Activity() {
     private fun key(label: String, size: Float, tap: () -> Unit) = big(label, size = size, pad = 0, tap = tap)
 
     private companion object {
+        const val PICK_FILE = 1
+        const val BACKUP = "Backup"
+        const val NOTE = "Put remotes here.txt"
+        const val PC_PATH = "Internal storage > Android > data > app.irremote > files"
+        val FREQUENCIES = listOf(30000, 33000, 35000, 36000, 37000, 38000, 39000, 40000, 56000, 58000)
         val ROOM = BUTTON_COLORS.getValue("Blue")
         val MACRO = BUTTON_COLORS.getValue("Purple")
         /** Seconds. Devices often need a moment after being turned on. */

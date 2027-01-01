@@ -61,6 +61,25 @@ class IrTest {
         assertEquals(0, r.codes.size); assertEquals(1, r.skipped)
     }
 
+    @Test fun `text files of codes`() {
+        val pronto = "0000 006D 0002 0000 0157 00AC 0016 0016"
+        fun names(s: String) = CodeReader.read(s, "My_TV").codes.map { it.name }
+        assertEquals(listOf("Power", "HDMI 1"), names("# my codes\nPower: $pronto\r\nHDMI 1 = 9000 4500 560\n"))
+        assertEquals(listOf("Code 1", "Code 2"), names("$pronto\n$pronto\n"))
+        val wrapped = CodeReader.read("+9000 -4500\n+560 -560\n+560", "My_TV")
+        assertEquals(listOf(9000, 4500, 560, 560, 560), wrapped.codes.single().code.raw)
+        assertTrue(wrapped.loose)
+        assertEquals("My TV", wrapped.title)
+        assertEquals(4, CodeReader.read("0000 006D 0002 0000\n0157 00AC 0016 0016", "x").codes.single().code.raw.size)
+        assertEquals(1, CodeReader.read("Good: $pronto\nBad: 0000 006D 0022 0000 0157", "x").skipped)
+        assertEquals(listOf("Power"), CodeReader.read("\uFEFFPower: $pronto".toByteArray(Charsets.UTF_16LE), "x").codes.map { it.name })
+        val ir = CodeReader.read("Filetype: IR signals file\nVersion: 1\n#\nname: On\ntype: parsed\nprotocol: NEC\naddress: 04 00 00 00\ncommand: 08 00 00 00\n", "Lamp")
+        assertEquals("Lamp" to IrCode(Protocol.NEC, 4, 8), ir.title to ir.codes.single().code)
+        assertFalse(ir.loose)
+        for (bad in listOf("", "hello there", "Filetype: IR signals file\nVersion: 1\n", "<html>\n<p>name: x</p>")) assertThrows(bad, IllegalArgumentException::class.java) { CodeReader.read(bad, "x") }
+        assertEquals(6, CodeText.parse("0000 0067 0000 0001 0060 0018", 0).raw.size) // repeat part only
+    }
+
     @Test fun `pasted pronto and raw`() {
         val p = CodeText.parse("0000 006D 0002 0000 0157 00AC 0016 0016", 0)
         assertEquals(38029, p.carrierHz)

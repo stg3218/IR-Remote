@@ -1,6 +1,7 @@
 package app.irremote
 
 import app.irremote.ir.IrCode
+import app.irremote.ir.Imported
 import app.irremote.ir.IrFile
 import app.irremote.ir.NamedCode
 import java.io.File
@@ -37,9 +38,24 @@ class Store(private val dir: File) {
     fun rooms(): List<String> = remotes().map { it.room }.filter { it.isNotEmpty() }.distinct().sortedBy { it.lowercase() }
 
     /** Saves a new remote or macro. Its name gets a number if another remote has that name. */
-    fun create(title: String, buttons: List<NamedCode>, macro: Boolean = false): SavedRemote {
+    fun create(title: String, buttons: List<NamedCode>, macro: Boolean = false, room: String = ""): SavedRemote {
         val next = (remotes().lastOrNull()?.file?.name?.removeSuffix(".ir")?.toIntOrNull() ?: 0) + 1
-        return put(SavedRemote(freeName(title, remotes().map { it.title }), "", File(remotesDir, "%05d.ir".format(next)), macro), buttons)
+        return put(SavedRemote(freeName(title, remotes().map { it.title }), oneLine(room), File(remotesDir, "%05d.ir".format(next)), macro), buttons)
+    }
+
+    fun add(i: Imported) = create(i.title, i.codes, i.macro, i.room)
+
+    /** Adds a button unless the remote already sends that code. */
+    fun addButton(r: SavedRemote, b: NamedCode) { if (buttons(r).none { it.code == b.code }) toggleButton(r, b) }
+
+    /** Copies every remote and macro to [folder] under its own name, and returns the copies. */
+    fun backUp(folder: File): List<File> {
+        val used = mutableSetOf<String>()
+        return remotes().map { r ->
+            val name = r.title.replace(Regex("[^\\p{L}\\p{N} ._()+&-]"), "_").trim().trimEnd('.').ifEmpty { "Remote" }
+            val free = generateSequence(1) { it + 1 }.map { if (it == 1) name else "$name ($it)" }.first { used.add(it.lowercase()) }
+            File(folder, "$free.ir").also { write(it, r.file.readText()) }
+        }
     }
 
     fun remove(r: SavedRemote) { r.file.delete(); parsed.remove(r.file) }

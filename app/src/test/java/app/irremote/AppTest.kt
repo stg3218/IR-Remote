@@ -139,6 +139,24 @@ class AppTest {
         assertNull(again.find("Watch | TV"))
     }
 
+    @Test fun `backed up remotes and macros import the same`() {
+        val dir = tmp.newFolder()
+        val out = tmp.newFolder()
+        val power = NamedCode("Power", IrCode(Protocol.NEC, 4, 8), "Red")
+        val files = Store(dir).run {
+            create("TV: den/2", listOf(power), room = "Den"); create("tv_ den_2", listOf(power))
+            addStep(create("Watch", emptyList(), macro = true), "TV", power)
+            backUp(out)
+        }
+        assertEquals(3, files.map { it.name.lowercase() }.toSet().size)
+        val fresh = Store(tmp.newFolder())
+        for (f in files) fresh.add(CodeReader.read(f.readBytes(), f.nameWithoutExtension))
+        assertEquals(listOf(Triple("TV: den/2", "Den", false), Triple("tv_ den_2", "", false), Triple("Watch", "", true)), fresh.remotes().map { Triple(it.title, it.room, it.macro) })
+        assertEquals(listOf(power), fresh.buttons(fresh.find("TV: den/2")!!))
+        fresh.addButton(fresh.find("TV: den/2")!!, power)
+        assertEquals(1, fresh.buttons(fresh.find("TV: den/2")!!).size)
+    }
+
     @Test fun `helper line pairs on and off times`() {
         assertEquals("38000 9000 4500 560 40000\n", RootSender.line(IrSignal(38000, intArrayOf(9000, 4500, 560))))
         assertNull(RootSender.explain("0"))

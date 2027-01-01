@@ -191,7 +191,8 @@ object CodeText {
         val once = n[2] * 2
         val rep = n[3] * 2
         require(once + rep > 0 && n.size >= 4 + once + rep) { "The Pronto code is cut short." }
-        val body = if (once > 0) n.subList(4, 4 + once) else n.subList(4, 4 + rep)
+        // A code with only a repeat part is sent three times, as a remote would; Sony devices ignore a single frame.
+        val body = if (once > 0) n.subList(4, 4 + once) else n.subList(4, 4 + rep).let { it + it + it }
         return IrCode(Protocol.RAW, carrierHz = (1_000_000 / unit).roundToInt(), raw = body.map { (it * unit).roundToInt().coerceAtLeast(1) })
     }
 }
