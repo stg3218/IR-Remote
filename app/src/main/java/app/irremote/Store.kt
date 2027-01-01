@@ -9,10 +9,10 @@ import java.util.concurrent.ConcurrentHashMap
 /**
  * The owner's remotes and favorites, as .ir files in the app's own folder. They hold the codes themselves,
  * so they keep working when the bundled library changes, and other IR apps can read them.
- * A remote's name and room are comment lines at the top of its file.
+ * A remote's name and room are comment lines at the top of its file. A macro is kept the same way: its buttons are its steps.
  */
 class Store(private val dir: File) {
-    class SavedRemote(val title: String, val room: String, val file: File)
+    class SavedRemote(val title: String, val room: String, val file: File, val macro: Boolean = false)
     data class Favorite(val label: String, val from: String, val button: NamedCode)
 
     private val remotesDir = File(dir, "remotes")
@@ -26,26 +26,26 @@ class Store(private val dir: File) {
     private fun read(f: File): SavedRemote {
         val top = f.useLines { l -> l.takeWhile { it.startsWith("# ") }.toList() }
         fun value(key: String) = top.firstOrNull { it.startsWith(key) }?.removePrefix(key)?.trim().orEmpty()
-        return SavedRemote(value(TITLE), value(ROOM), f)
+        return SavedRemote(value(TITLE), value(ROOM), f, top.any { it.startsWith(MACRO) })
     }
 
     fun buttons(r: SavedRemote): List<NamedCode> = parsed.getOrPut(r.file) { IrFile.parse(r.file.readText()).codes }
 
-    fun find(title: String) = remotes().firstOrNull { it.title == title }
+    fun find(title: String) = remotes().firstOrNull { it.title == title && !it.macro }
 
     /** Rooms in use, A to Z. */
     fun rooms(): List<String> = remotes().map { it.room }.filter { it.isNotEmpty() }.distinct().sortedBy { it.lowercase() }
 
-    /** Saves a new remote. Its name gets a number if another remote has that name. */
-    fun create(title: String, buttons: List<NamedCode>): SavedRemote {
+    /** Saves a new remote or macro. Its name gets a number if another remote has that name. */
+    fun create(title: String, buttons: List<NamedCode>, macro: Boolean = false): SavedRemote {
         val next = (remotes().lastOrNull()?.file?.name?.removeSuffix(".ir")?.toIntOrNull() ?: 0) + 1
-        return put(SavedRemote(freeName(title, remotes().map { it.title }), "", File(remotesDir, "%05d.ir".format(next))), buttons)
+        return put(SavedRemote(freeName(title, remotes().map { it.title }), "", File(remotesDir, "%05d.ir".format(next)), macro), buttons)
     }
 
     fun remove(r: SavedRemote) { r.file.delete(); parsed.remove(r.file) }
 
     fun setButtons(r: SavedRemote, buttons: List<NamedCode>) = put(r, buttons)
-    fun setRoom(r: SavedRemote, room: String) = put(SavedRemote(r.title, oneLine(room), r.file), buttons(r))
+    fun setRoom(r: SavedRemote, room: String) = put(SavedRemote(r.title, oneLine(room), r.file, r.macro), buttons(r))
 
     /** Favorites show which remote they came from, so they follow a new name. */
     fun rename(r: SavedRemote, title: String): SavedRemote {
@@ -53,7 +53,7 @@ class Store(private val dir: File) {
         val mine = buttons(r).map { named(r.title, it).key() }.toSet()
         val now = favorites()
         if (now.any { it.button.key() in mine }) writeFavorites(now.map { if (it.button.key() in mine) named(new, NamedCode(it.label, it.button.code, it.button.color)) else it.button })
-        return put(SavedRemote(new, r.room, r.file), buttons(r))
+        return put(SavedRemote(new, r.room, r.file, r.macro), buttons(r))
     }
 
     /** Changes one button, and the favorite made from it. */
@@ -71,8 +71,15 @@ class Store(private val dir: File) {
         put(r, if (now.any { it.code == b.code }) now.filter { it.code != b.code } else now + b.copy(name = freeName(b.name, now.map { it.name })))
     }
 
+    /** Adds a step to the end of a macro. The same code can be sent more than once. */
+    fun addStep(macro: SavedRemote, from: String, b: NamedCode) = put(macro, buttons(macro) + named(from, b).copy(color = null))
+
+    /** What a step or favorite sends, and the remote it came from. */
+    fun label(b: NamedCode) = b.name.substringBeforeLast(SPLIT)
+    fun from(b: NamedCode) = b.name.substringAfterLast(SPLIT, "")
+
     fun favorites(): List<Favorite> = if (!favoritesFile.exists()) emptyList() else IrFile.parse(favoritesFile.readText()).codes.map {
-        Favorite(it.name.substringBeforeLast(SPLIT), it.name.substringAfterLast(SPLIT, ""), it)
+        Favorite(label(it), from(it), it)
     }
 
     /** Those of a remote's [buttons] that are favorites. */
@@ -101,7 +108,7 @@ class Store(private val dir: File) {
     }
 
     private fun put(r: SavedRemote, buttons: List<NamedCode>): SavedRemote {
-        write(r.file, TITLE + r.title + "\n" + (if (r.room.isEmpty()) "" else ROOM + r.room + "\n") + IrFile.write(buttons))
+        write(r.file, TITLE + r.title + "\n" + (if (r.room.isEmpty()) "" else ROOM + r.room + "\n") + (if (r.macro) MACRO + "yes\n" else "") + IrFile.write(buttons))
         parsed[r.file] = buttons
         return r
     }
@@ -114,5 +121,5 @@ class Store(private val dir: File) {
         if (!tmp.renameTo(f)) { f.delete(); check(tmp.renameTo(f)) { "Couldn't save ${f.name}" } }
     }
 
-    private companion object { const val TITLE = "# title: "; const val ROOM = "# room: "; const val SPLIT = " | " }
+    private companion object { const val TITLE = "# title: "; const val ROOM = "# room: "; const val MACRO = "# macro: "; const val SPLIT = " | " }
 }

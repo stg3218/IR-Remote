@@ -2,10 +2,11 @@
 
 An offline Android remote control for phones with an infrared blaster, made with big buttons for worn touchscreens.
 
-<img src="docs/home.png" width="230" alt="First screen"> <img src="docs/finder.png" width="230" alt="Finding a device"> <img src="docs/remote.png" width="230" alt="A custom remote">
+<img src="docs/home.png" width="230" alt="First screen"> <img src="docs/finder.png" width="230" alt="Finding a device"> <img src="docs/remote.png" width="230" alt="A custom remote"> <img src="docs/macro.png" width="230" alt="A macro running">
 
 - **Find a device:** pick a type and brand, then step through power codes until it responds, or let the app send them for you.
 - **Your own remotes:** mix buttons from different devices, and set the labels, colors, order and room.
+- **Macros:** one tap sends several codes in order, with a wait you choose after each.
 - **Favorites**, volume-key control, and a built-in big-key keyboard.
 - **5,394 remotes from 1,426 brands**, including 61 brands of display boards.
 - No scrolling, no ads, no internet permission. It can also be the phone's home screen.

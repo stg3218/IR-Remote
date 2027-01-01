@@ -1,7 +1,7 @@
 package app.irremote.ir
 
-/** [color] is the name of a button color, or null for the plain one. */
-data class NamedCode(val name: String, val code: IrCode, val color: String? = null)
+/** [color] is the name of a button color, or null for the plain one. [wait] is for a macro's step: seconds before the next one. */
+data class NamedCode(val name: String, val code: IrCode, val color: String? = null, val wait: Int? = null)
 
 /** Reads and writes Flipper Zero .ir files, the format the big open code libraries use. */
 object IrFile {
@@ -11,23 +11,23 @@ object IrFile {
         val out = mutableListOf<NamedCode>()
         var skipped = 0
         var fields = mutableMapOf<String, String>()
-        var color: String? = null
+        val notes = mutableMapOf<String, String>() // comments that belong to the next button
         fun flush() {
             val name = fields["name"]
             if (name != null) {
                 val code = runCatching { toCode(fields) }.getOrNull()
-                if (code != null) out.add(NamedCode(name, code, fields[COLOR])) else skipped++
+                if (code != null) out.add(NamedCode(name, code, fields[COLOR], fields[WAIT]?.toIntOrNull())) else skipped++
             }
             fields = mutableMapOf()
         }
         for (line in text.lineSequence()) {
             val t = line.trim()
-            if (t.startsWith(COLOR)) color = t.removePrefix(COLOR).trim()
+            for (key in listOf(COLOR, WAIT)) if (t.startsWith(key)) notes[key] = t.removePrefix(key).trim()
             if (t.isEmpty() || t.startsWith("#")) continue
             val i = t.indexOf(':')
             if (i < 0) continue
             val key = t.substring(0, i).trim().lowercase()
-            if (key == "name") { flush(); color?.let { fields[COLOR] = it }; color = null }
+            if (key == "name") { flush(); fields.putAll(notes); notes.clear() }
             fields[key] = t.substring(i + 1).trim()
         }
         flush()
@@ -35,6 +35,7 @@ object IrFile {
     }
 
     private const val COLOR = "# color:"
+    private const val WAIT = "# wait:"
 
     private fun toCode(f: Map<String, String>): IrCode? = when (f["type"]) {
         "parsed" -> Protocol.find(f.getValue("protocol"))?.takeIf { it != Protocol.RAW }?.let {
@@ -55,9 +56,10 @@ object IrFile {
 
     fun write(codes: List<NamedCode>): String = buildString {
         append("Filetype: IR signals file\nVersion: 1\n")
-        for ((name, c, color) in codes) {
+        for ((name, c, color, wait) in codes) {
             append("#\n")
             if (color != null) append("$COLOR $color\n")
+            if (wait != null) append("$WAIT $wait\n")
             append("name: ").append(name.replace('\n', ' ')).append('\n')
             if (c.protocol == Protocol.RAW) {
                 append("type: raw\nfrequency: ${c.effectiveCarrier}\nduty_cycle: 0.330000\ndata: ${c.raw.joinToString(" ")}\n")

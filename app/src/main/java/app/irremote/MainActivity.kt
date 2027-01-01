@@ -34,6 +34,7 @@ class MainActivity : Activity() {
     private val loader = Executors.newSingleThreadExecutor()
     private val main = Handler(Looper.getMainLooper())
     private val stack = ArrayList<Screen>()
+    private var macroRunning = false
     private var irStatus: String? = "Getting the IR blaster ready…"
 
     override fun onCreate(state: Bundle?) {
@@ -92,7 +93,7 @@ class MainActivity : Activity() {
     /** Not on the first screen: as the home screen, that would stop the phone from ever sleeping. */
     private fun keepScreenOn() {
         val on = WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON
-        if (settings.keepScreenOn && stack.size > 1) window.addFlags(on) else window.clearFlags(on)
+        if (macroRunning || settings.keepScreenOn && stack.size > 1) window.addFlags(on) else window.clearFlags(on)
     }
 
     // ---- navigation
@@ -159,9 +160,9 @@ class MainActivity : Activity() {
         return Screen("IR Remote") { b ->
             irStatus?.let { b.fixed(text(it, 18f, MUTED), dp(96)) }
             val all = store.remotes()
-            val items = store.rooms().map { room -> Item(room, all.count { it.room == room }.let { if (it == 1) "1 remote" else "$it remotes" }, ROOM) { push(room(room)) } } +
-                all.filter { it.room.isEmpty() }.map { r -> Item(r.title) { openSaved(r) } }
-            if (items.isEmpty()) b.fill(text("Find a device and save it,\nor make a new remote.", 22f, MUTED), 3f)
+            val items = store.rooms().map { room -> Item(room, contents(all.filter { it.room == room }), ROOM) { push(room(room)) } } +
+                all.filter { it.room.isEmpty() }.map(::item)
+            if (items.isEmpty()) b.fill(text("Find a device and save it,\nor make your own remote.", 22f, MUTED), 3f)
             else b.fill(column().apply { grid(this, items, 1, 3, page) { page = it; render() } }, 3f)
             b.fill(row().apply {
                 fill(big("★ Favorites", GREEN) { push(favorites()) })
@@ -169,20 +170,82 @@ class MainActivity : Activity() {
             })
             b.fill(row().apply {
                 fill(big("Find a device", ACCENT) { chooseType(::openRemote) })
-                fill(big("New remote") { newRemote() })
+                fill(big("Make new", small = "Remote or macro") { push(makeNew()) })
             })
         }
+    }
+
+    private fun item(r: Store.SavedRemote) = if (r.macro) Item(r.title, "Macro", MACRO) { openSaved(r) } else Item(r.title) { openSaved(r) }
+
+    private fun contents(l: List<Store.SavedRemote>): String {
+        fun count(n: Int, what: String) = if (n == 0) null else if (n == 1) "1 $what" else "$n ${what}s"
+        return listOfNotNull(count(l.count { !it.macro }, "remote"), count(l.count { it.macro }, "macro")).joinToString(", ")
     }
 
     private fun room(name: String): Screen {
         var page = 0
         return Screen(name) { b ->
             val here = store.remotes().filter { it.room == name }
-            if (here.isEmpty()) b.fill(text("No remotes in this room now.", 22f, MUTED))
-            else grid(b, here.map { r -> Item(r.title) { openSaved(r) } }, 1, 4, page) { page = it; render() }
+            if (here.isEmpty()) b.fill(text("Nothing in this room now.", 22f, MUTED))
+            else grid(b, here.map(::item), 1, 4, page) { page = it; render() }
         }
     }
-    private fun openSaved(r: Store.SavedRemote): Unit = load({ store.buttons(r) }) { push(remote(r.title, it, r.file)) }
+    private fun openSaved(r: Store.SavedRemote): Unit = load({ store.buttons(r) }) {
+        if (r.macro) macro(r.file, run = it.isNotEmpty()) else push(remote(r.title, it, r.file))
+    }
+
+    /** Runs a macro: sends its steps in order, each followed by its wait. Leaving the screen stops it. */
+    private fun macro(file: File, run: Boolean) {
+        var at = -1
+        var turn = 0 // so a late answer from a stopped run can't carry it on
+        var status = ""
+        lateinit var screen: Screen
+        lateinit var next: Runnable
+        fun steps() = store.get(file)?.let { store.buttons(it) }.orEmpty()
+        fun end(s: String) { turn++; macroRunning = false; main.removeCallbacks(next); status = s }
+        fun send(i: Int) {
+            val all = steps()
+            val step = all.getOrNull(i) ?: return
+            val mine = turn
+            at = i
+            status = "Step ${i + 1} of ${all.size}"
+            render()
+            blaster.send(step.code) { error ->
+                if (mine != turn) return@send
+                if (error != null) end("Stopped at step ${i + 1}.\n$error")
+                else if (i == all.lastIndex) end("Done. Everything was sent.")
+                else { main.postDelayed(next, waitMillis(step)); return@send }
+                render()
+            }
+        }
+        next = Runnable { send(at + 1) }
+        fun start() { end(""); macroRunning = true; send(0) }
+        fun stop() { end("Stopped after step ${at + 1}."); render() }
+        screen = Screen("", remote = file, volume = { if (macroRunning) stop(); true }, leave = { if (macroRunning) end("Stopped after step ${at + 1}.") }) { b ->
+            val m = store.get(file) ?: return@Screen
+            val all = store.buttons(m)
+            screen.title = m.title
+            if (all.isEmpty()) {
+                b.fill(text("This macro has no steps yet.\n\nAdd the buttons it should press, in order.", 22f, MUTED), 2f)
+                b.fill(big("Add steps", GREEN, 28f) { addButtons(file) })
+                b.fill(big("Edit") { push(edit(file)) })
+            } else if (macroRunning) {
+                b.fill(text("$status\n${store.label(all[at])}", 26f))
+                b.fill(big("STOP", ACCENT, 44f, "or a volume key") { stop() }, 3f)
+            } else {
+                val shown = all.take(7).mapIndexed { i, s -> "${i + 1}. ${store.label(s)}" } + listOfNotNull(if (all.size > 7) "and ${all.size - 7} more" else null)
+                b.fixed(text(status, 20f), dp(76))
+                b.fill(text(shown.joinToString("\n"), 20f, MUTED), 1.5f)
+                b.fill(big(if (at < 0) "Run" else "Run again", GREEN, 36f) { start() }, 1.5f)
+                b.fixed(big("Edit") { push(edit(file)) }, dp(88))
+            }
+        }
+        push(screen)
+        if (run) start()
+    }
+
+    private fun waitMillis(step: NamedCode) = maxOf(300L, (step.wait ?: DEFAULT_WAIT) * 1000L)
+    private fun waitText(step: NamedCode) = when (val s = step.wait ?: DEFAULT_WAIT) { 0 -> "No wait"; 1 -> "1 second"; else -> "$s seconds" }
 
     private fun settingsScreen() = Screen("Settings") { b ->
         fun option(label: String, value: String, change: () -> Unit) =
@@ -358,29 +421,42 @@ class MainActivity : Activity() {
     }
 
     private fun confirmRemove(r: Store.SavedRemote) = push(Screen("Remove?") { b ->
-        b.fill(text("Remove ${r.title} and its buttons?\nIts favorites stay.", 24f))
+        b.fill(text(if (r.macro) "Remove the macro ${r.title}?\nThe remotes it uses stay." else "Remove ${r.title} and its buttons?\nIts favorites stay.", 24f))
         b.fill(big("Keep it", GREEN) { pop() })
         b.fill(big("Remove", ACCENT) { store.remove(r); goHome() })
     })
 
     // ---- making and editing the owner's remotes; every change is saved as it is made
 
-    private fun newRemote() = chooseText("Name the remote", "", REMOTE_NAMES) { name ->
-        val r = store.create(name, emptyList())
-        push(remote(r.title, emptyList(), r.file))
+    private fun makeNew() = Screen("Make new") { b ->
+        b.fill(big("Remote", ACCENT, 32f, "Your own choice of buttons") {
+            chooseText("Name the remote", "", REMOTE_NAMES) { name ->
+                val r = store.create(name, emptyList())
+                back(1)
+                push(remote(r.title, emptyList(), r.file))
+            }
+        })
+        b.fill(big("Macro", MACRO, 32f, "One tap sends several codes") {
+            chooseText("Name the macro", "", MACRO_NAMES) { name ->
+                val r = store.create(name, emptyList(), macro = true)
+                back(1)
+                macro(r.file, run = false)
+            }
+        })
     }
 
     private fun edit(file: File) = Screen("Edit") { b ->
         val r = store.get(file) ?: return@Screen
         val n = store.buttons(r).size
-        b.fill(big("Add buttons", GREEN) { addButtons(file) })
-        b.fill(big("Change buttons", small = if (n == 1) "1 button" else "$n buttons", enabled = n > 0) { push(changeButtons(file)) })
-        b.fill(big("Name", small = r.title) { chooseText("Name the remote", r.title, REMOTE_NAMES) { store.rename(r, it); render() } })
+        val (what, part) = if (r.macro) "macro" to "step" else "remote" to "button"
+        b.fill(big("Add ${part}s", GREEN) { addButtons(file) })
+        b.fill(big("Change ${part}s", small = if (n == 1) "1 $part" else "$n ${part}s", enabled = n > 0) { push(changeButtons(file)) })
+        b.fill(big("Name", small = r.title) { chooseText("Name the $what", r.title, if (r.macro) MACRO_NAMES else REMOTE_NAMES) { store.rename(r, it); render() } })
         b.fill(big("Room", small = r.room.ifEmpty { "None" }) {
             chooseText("Which room?", r.room, (store.rooms() + ROOM_NAMES).distinct(), none = "No room") { store.setRoom(r, it); render() }
         })
         b.fill(row().apply {
-            fill(big("Remove remote", size = 20f) { confirmRemove(r) })
+            fill(big("Remove $what", size = 20f) { confirmRemove(r) })
             fill(big("Done", size = 20f) { backTo(file) })
         })
     }
@@ -389,30 +465,34 @@ class MainActivity : Activity() {
         val find = Item("Find a device", "Buttons from the library", ACCENT) {
             chooseType { r -> load({ library.buttons(r.id) }) { push(picker(file, r.title, it)) } }
         }
-        push(list("Add buttons from", listOf(find) + store.remotes().filter { it.file != file }.map { r ->
+        push(list(if (store.get(file)?.macro == true) "Add steps from" else "Add buttons from", listOf(find) + store.remotes().filter { it.file != file && !it.macro }.map { r ->
             Item(r.title, r.room.ifEmpty { null }) { load({ store.buttons(r) }) { push(picker(file, r.title, it)) } }
         }))
     }
 
-    /** Copies buttons from another remote. They can be tried first. */
+    /** Copies buttons from another remote. They can be tried first. In a macro every tap adds a step, so one can repeat. */
     private fun picker(file: File, from: String, source: List<NamedCode>): Screen {
         var page = 0
         var trying = false
         var status = ""
+        var added = 0 // steps added here, which Undo can take back
         lateinit var screen: Screen
         screen = Screen(from) { b ->
             val r = store.get(file) ?: return@Screen
-            val has = store.buttons(r).map { it.code }.toSet()
-            b.fixed(text(if (trying) status.ifEmpty { "Tap a button to send it." } else "Tap buttons to add them to ${r.title}.", 18f, MUTED), dp(52))
+            val mine = store.buttons(r)
+            val has = mine.groupingBy { it.code }.eachCount()
+            b.fixed(text(if (trying) status.ifEmpty { "Tap a button to send it." } else if (r.macro) "Tap them in the order to send. Steps so far: ${mine.size}"
+                else "Tap buttons to add them to ${r.title}.", 18f, MUTED), dp(52))
             grid(b, source.map { one ->
-                val added = one.code in has
-                Item(if (added) "✓ ${one.name}" else one.name, color = if (added) GREEN else SURFACE) {
+                val times = has[one.code] ?: 0
+                Item(if (times == 0) one.name else if (times == 1) "✓ ${one.name}" else "✓ ${one.name} ×$times", color = if (times > 0) GREEN else SURFACE) {
                     if (trying) blaster.send(one.code) { error -> status = error ?: "Sent ${one.name}"; if (stack.lastOrNull() === screen) render() }
-                    else { store.toggleButton(r, one); render() }
+                    else { if (r.macro) { store.addStep(r, from, one); added++ } else store.toggleButton(r, one); render() }
                 }
             }, 2, rows, page) { page = it; render() }
             b.fixed(row().apply {
                 fill(big(if (trying) "Back to adding" else "Try them first", size = 20f) { trying = !trying; status = ""; render() })
+                if (r.macro) fill(big("Undo", size = 20f, enabled = added > 0 && mine.isNotEmpty()) { added--; store.setButtons(r, mine.dropLast(1)); render() })
                 fill(big("Done", GREEN, 20f) { backTo(file) })
             }, dp(80))
         }
@@ -422,8 +502,12 @@ class MainActivity : Activity() {
     private fun changeButtons(file: File): Screen {
         var page = 0
         return Screen("Tap one to change") { b ->
-            val all = store.get(file)?.let { store.buttons(it) }.orEmpty()
-            if (all.isEmpty()) b.fill(text("No buttons left.", 22f, MUTED))
+            val r = store.get(file)
+            val all = r?.let { store.buttons(it) }.orEmpty()
+            if (all.isEmpty()) b.fill(text("Nothing left.", 22f, MUTED))
+            else if (r?.macro == true) grid(b, all.mapIndexed { i, s ->
+                Item("${i + 1}. ${store.label(s)}", if (i == all.lastIndex) store.from(s) else "${store.from(s)}, then ${waitText(s).lowercase()}") { push(changeButton(file, i)) }
+            }, 1, rows, page) { page = it; render() }
             else grid(b, all.mapIndexed { i, one -> Item(one.name, color = buttonColor(one.color)) { push(changeButton(file, i)) } }, 2, rows, page) { page = it; render() }
         }
     }
@@ -436,12 +520,16 @@ class MainActivity : Activity() {
             val r = store.get(file) ?: return@Screen
             val all = store.buttons(r)
             val one = all.getOrNull(at) ?: return@Screen
-            screen.title = "Button ${at + 1} of ${all.size}"
+            screen.title = "${if (r.macro) "Step" else "Button"} ${at + 1} of ${all.size}"
             fun move(to: Int) { store.setButtons(r, all.toMutableList().apply { add(to, removeAt(at)) }); at = to; render() }
-            b.fill(big(one.name, buttonColor(one.color), 28f, status) {
+            b.fill(big(if (r.macro) store.label(one) else one.name, buttonColor(one.color), 28f, status) {
                 blaster.send(one.code) { error -> status = error ?: "Sent"; if (stack.lastOrNull() === screen) render() }
             }, 1.3f)
-            b.fill(row().apply {
+            if (r.macro) b.fill(big("Then wait", small = waitText(one)) {
+                push(list("Wait after this step", WAITS.map { w -> one.copy(wait = w) }.map { s ->
+                    Item(waitText(s)) { store.setButtons(r, all.mapIndexed { i, x -> if (i == at) s else x }); pop() }
+                }, 2, 5))
+            }) else b.fill(row().apply {
                 fill(big("Label") { chooseText("Label the button", one.name, BUTTON_NAMES) { store.setButton(r, at, one.copy(name = it)); render() } })
                 fill(big("Color", small = one.color ?: "Plain") {
                     push(list("Pick a color", (listOf<String?>(null) + BUTTON_COLORS.keys).map { c ->
@@ -454,7 +542,7 @@ class MainActivity : Activity() {
                 fill(big("Move later", enabled = at < all.lastIndex) { move(at + 1) })
             })
             b.fill(row().apply {
-                fill(big("Remove button", size = 20f) { store.setButtons(r, all.filterIndexed { i, _ -> i != at }); pop() })
+                fill(big(if (r.macro) "Remove step" else "Remove button", size = 20f) { store.setButtons(r, all.filterIndexed { i, _ -> i != at }); pop() })
                 fill(big("Done", GREEN, 20f) { pop() })
             })
         }
@@ -498,6 +586,11 @@ class MainActivity : Activity() {
 
     private companion object {
         val ROOM = BUTTON_COLORS.getValue("Blue")
+        val MACRO = BUTTON_COLORS.getValue("Purple")
+        /** Seconds. Devices often need a moment after being turned on. */
+        const val DEFAULT_WAIT = 1
+        val WAITS = listOf(0, 1, 2, 3, 5, 8, 10, 15, 20, 30)
+        val MACRO_NAMES = listOf("All on", "All off", "Watch TV", "Movie night", "Music", "Game time", "Start meeting", "End meeting", "Open up", "Close up", "Good night", "Show slides")
         val REMOTE_NAMES = listOf("TV", "Display board", "Projector", "Soundbar", "Receiver", "Cable box", "Streaming box", "DVD player", "Air conditioner", "Fan", "Lights", "Fireplace", "Everything")
         val ROOM_NAMES = listOf("Living room", "Bedroom", "Kitchen", "Office", "Garage", "Basement", "Dining room", "Meeting room", "Classroom", "Shop", "Lobby", "Outside")
         val BUTTON_NAMES = listOf("Power", "On", "Off", "Vol up", "Vol dn", "Mute", "Source", "HDMI 1", "HDMI 2", "Menu", "Home", "Back", "OK", "Up", "Down", "Left", "Right", "Ch next", "Ch prev",

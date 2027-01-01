@@ -117,6 +117,28 @@ class AppTest {
         assertTrue(Store(dir).rooms().isEmpty() && Store(dir).find("Big TV")!!.room.isEmpty())
     }
 
+    @Test fun `macros keep their steps, order and waits after a restart`() {
+        val dir = tmp.newFolder()
+        val power = NamedCode("Power", IrCode(Protocol.NEC, 4, 8), "Red")
+        val source = NamedCode("Source", IrCode(Protocol.NEC, 4, 9))
+        Store(dir).apply {
+            create("TV", listOf(power, source))
+            val m = create("TV", emptyList(), macro = true)
+            assertEquals("TV 2", m.title)
+            addStep(m, "TV", power); addStep(m, "TV", source); addStep(m, "TV", source)
+            setButtons(m, buttons(m).mapIndexed { i, s -> if (i == 0) s.copy(wait = 8) else s })
+            rename(setRoom(m, "Den"), "Watch | TV")
+        }
+        val again = Store(dir)
+        val m = again.remotes().single { it.macro }
+        assertEquals("Watch | TV" to "Den", m.title to m.room)
+        assertEquals(listOf("Power" to 8, "Source" to null, "Source" to null), again.buttons(m).map { again.label(it) to it.wait })
+        assertEquals(listOf(power.code, source.code, source.code), again.buttons(m).map { it.code })
+        assertTrue(again.buttons(m).all { again.from(it) == "TV" })
+        assertEquals("TV", again.find("TV")!!.title)
+        assertNull(again.find("Watch | TV"))
+    }
+
     @Test fun `helper line pairs on and off times`() {
         assertEquals("38000 9000 4500 560 40000\n", RootSender.line(IrSignal(38000, intArrayOf(9000, 4500, 560))))
         assertNull(RootSender.explain("0"))
